@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="REDACTED">
+    <title>Open data about train disruptions</title>
+    <link rel="preconnect" href="https://tags.refinery89.com">
+    <link rel="preconnect" href="https://cdn.consentmanager.net">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <script src="https://tags.refinery89.com/rijdendetreinennl.js" async></script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-87Z06NTS2T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-87Z06NTS2T');
+        gtag('set', 'content_group', "open-data");    </script>
+    
+    <meta name="theme-color" content="#0284c7">
+<meta property="fb:app_id" content="1549540421752101">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open data about train disruptions">
+<meta property="og:description" content="Open data sets about the Dutch railway network.">
+<meta property="og:image" content="https://www.rijdendetreinen.nl/en/images/opengraph-image.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.rijdendetreinen.nl/en/open-data/disruptions">
+<meta property="twitter:card" content="summary">
+<meta property="twitter:site" content="@rijdendetreinen">
+<meta name="description" content="Open data sets about the Dutch railway network.">
+<link href="/manifest.json" rel="manifest">
+<link href="/apple-touch-icon.png" rel="apple-touch-icon">
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32">
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16">
+<link href="https://www.rijdendetreinen.nl/open-data/treinstoringen" rel="alternate" hreflang="nl">
+<link href="https://www.rijdendetreinen.nl/en/open-data/disruptions" rel="alternate" hreflang="en">
+<link href="https://www.rijdendetreinen.nl/en/open-data/disruptions" rel="alternate" hreflang="x-default">
+<link href="/dist/assets/app-DC0UHIwv.css" rel="stylesheet" media="print" onload="this.media=&#039;all&#039;">
+<style>.banner-broad{width:320px;height:100px;margin-top:1rem;margin-bottom:1rem}.banner-square{width:320px;height:320px;margin-top:1rem;margin-bottom:1rem}@media (width>=500px){.banner-broad{width:468px;height:60px}}@media (width>=800px){.banner-broad{width:728px;height:90px}}@media (width>=1000px){.banner-broad{width:970px;height:90px;max-height:250px}}.banner ins{height:100%}.debug-ads .r89-desktop-billboard-atf,.debug-ads .r89-desktop-billboard-btf,.debug-ads .r89-desktop-hpa-atf,.debug-ads .r89-desktop-hpa-btf,.debug-ads .r89-desktop-leaderboard-atf,.debug-ads .r89-desktop-leaderboard-atf-stations,.debug-ads .r89-desktop-leaderboard-btf,.debug-ads .r89-desktop-leaderboard-btf-stations,.debug-ads .r89-desktop-leaderboard-btf-low,.debug-ads .r89-desktop-InContent,.debug-ads .r89-desktop-rectangle-atf,.debug-ads .r89-desktop-rectangle-btf,.debug-ads .r89-desktop-billboard-atf-stations,.debug-ads .r89-mobile-billboard-top,.debug-ads .r89-mobile-billboard-top-stations,.debug-ads .r89-mobile-rectangle-infinite,.debug-ads .r89-mobile-rectangle-infinite,.debug-ads .r89-mobile-rectangle-low,.debug-ads .r89-mobile-rectangle-low-stations,.debug-ads .r89-mobile-rectangle-mid,.debug-ads .r89-mobile-rectangle-mid-stations,.debug-ads .r89-Mobile-Rectangle-Mid-300x600,.debug-ads .r89-Mobile-Rectangle-Mid-300x600-stations,.debug-ads .r89-Video-Outstream{background-image:linear-gradient(to right, var(--tw-gradient-stops));--tw-gradient-from:#38bdf8 var(--tw-gradient-from-position);--tw-gradient-to:#a3e635 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fb7185 var(--tw-gradient-via-position), var(--tw-gradient-to)}.debug-ads .r89-desktop-leaderboard-atf,.debug-ads .r89-desktop-leaderboard-btf,.debug-ads .r89-desktop-leaderboard-atf-stations,.debug-ads .r89-desktop-leaderboard-btf-stations{height:90px}.debug-ads .r89-desktop-billboard-btf,.debug-ads .r89-desktop-billboard-atf-stations{height:250px}.debug-ads .r89-desktop-hpa-atf,.debug-ads .r89-desktop-hpa-atf-stations,.debug-ads .r89-desktop-hpa-btf{width:300px;height:600px}.debug-ads .r89-Mobile-Rectangle-Mid-300x600,.debug-ads .r89-Mobile-Rectangle-Mid-300x600-stations{height:600px}.debug-ads .r89-mobile-rectangle-mid,.debug-ads .r89-mobile-rectangle-mid-stations{height:300px}.debug-ads .r89-mobile-rectangle-low,.debug-ads .r89-mobile-rectangle-low-stations{width:336px;height:280px}.debug-ads .r89-desktop-rectangle-atf,.debug-ads .r89-desktop-rectangle-btf{height:300px}.debug-ads .r89-Video-Outstream{width:336px;height:250px}@media (width>=800px){.debug-ads .r89-Video-Outstream{width:728px;height:250px}}*,:before,:after,::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#3f83f880;--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }*,:before,:after{box-sizing:border-box;border:0 solid #e5e7eb}:before,:after{--tw-content:""}html,:host{-webkit-text-size-adjust:100%;tab-size:4;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent;font-family:Inter,Arial,sans-serif;line-height:1.5}body{line-height:inherit;margin:0}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-feature-settings:normal;font-variation-settings:normal;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-feature-settings:inherit;font-variation-settings:inherit;font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:#0000;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{margin:0;padding:0;list-style:none}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder{opacity:1;color:#9ca3af}textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button,[role=button]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.tooltip-arrow,.tooltip-arrow:before{background:inherit;width:8px;height:8px;position:absolute}.tooltip-arrow{visibility:hidden}.tooltip-arrow:before{content:"";visibility:visible;transform:rotate(45deg)}[data-tooltip-style^=light]+.tooltip>.tooltip-arrow:before{border-style:solid;border-color:#e5e7eb}[data-tooltip-style^=light]+.tooltip[data-popper-placement^=top]>.tooltip-arrow:before{border-bottom-width:1px;border-right-width:1px}[data-tooltip-style^=light]+.tooltip[data-popper-placement^=right]>.tooltip-arrow:before{border-bottom-width:1px;border-left-width:1px}[data-tooltip-style^=light]+.tooltip[data-popper-placement^=bottom]>.tooltip-arrow:before{border-top-width:1px;border-left-width:1px}[data-tooltip-style^=light]+.tooltip[data-popper-placement^=left]>.tooltip-arrow:before{border-top-width:1px;border-right-width:1px}.tooltip[data-popper-placement^=top]>.tooltip-arrow{bottom:-4px}.tooltip[data-popper-placement^=bottom]>.tooltip-arrow{top:-4px}.tooltip[data-popper-placement^=left]>.tooltip-arrow{right:-4px}.tooltip[data-popper-placement^=right]>.tooltip-arrow{left:-4px}.tooltip.invisible>.tooltip-arrow:before{visibility:hidden}[data-popper-arrow],[data-popper-arrow]:before{background:inherit;width:8px;height:8px;position:absolute}[data-popper-arrow]{visibility:hidden}[data-popper-arrow]:before{content:"";visibility:visible;transform:rotate(45deg)}[data-popper-arrow]:after{content:"";visibility:visible;background:inherit;width:9px;height:9px;position:absolute;transform:rotate(45deg)}[role=tooltip]>[data-popper-arrow]:before{border-style:solid;border-color:#e5e7eb}.dark [role=tooltip]>[data-popper-arrow]:before{border-style:solid;border-color:#4b5563}[role=tooltip]>[data-popper-arrow]:after{border-style:solid;border-color:#e5e7eb}.dark [role=tooltip]>[data-popper-arrow]:after{border-style:solid;border-color:#4b5563}[data-popover][role=tooltip][data-popper-placement^=top]>[data-popper-arrow]:before,[data-popover][role=tooltip][data-popper-placement^=top]>[data-popper-arrow]:after{border-bottom-width:1px;border-right-width:1px}[data-popover][role=tooltip][data-popper-placement^=right]>[data-popper-arrow]:before,[data-popover][role=tooltip][data-popper-placement^=right]>[data-popper-arrow]:after{border-bottom-width:1px;border-left-width:1px}[data-popover][role=tooltip][data-popper-placement^=bottom]>[data-popper-arrow]:before,[data-popover][role=tooltip][data-popper-placement^=bottom]>[data-popper-arrow]:after{border-top-width:1px;border-left-width:1px}[data-popover][role=tooltip][data-popper-placement^=left]>[data-popper-arrow]:before,[data-popover][role=tooltip][data-popper-placement^=left]>[data-popper-arrow]:after{border-top-width:1px;border-right-width:1px}[data-popover][role=tooltip][data-popper-placement^=top]>[data-popper-arrow]{bottom:-5px}[data-popover][role=tooltip][data-popper-placement^=bottom]>[data-popper-arrow]{top:-5px}[data-popover][role=tooltip][data-popper-placement^=left]>[data-popper-arrow]{right:-5px}[data-popover][role=tooltip][data-popper-placement^=right]>[data-popper-arrow]{left:-5px}[role=tooltip].invisible>[data-popper-arrow]:before,[role=tooltip].invisible>[data-popper-arrow]:after{visibility:hidden}[type=text],[type=email],[type=url],[type=password],[type=number],[type=date],[type=datetime-local],[type=month],[type=search],[type=tel],[type=time],[type=week],[multiple],textarea,select{appearance:none;--tw-shadow:0 0 #0000;background-color:#fff;border-width:1px;border-color:#6b7280;border-radius:0;padding:.5rem .75rem;font-size:1rem;line-height:1.5rem}[type=text]:focus,[type=email]:focus,[type=url]:focus,[type=password]:focus,[type=number]:focus,[type=date]:focus,[type=datetime-local]:focus,[type=month]:focus,[type=search]:focus,[type=tel]:focus,[type=time]:focus,[type=week]:focus,[multiple]:focus,textarea:focus,select:focus{outline-offset:2px;--tw-ring-inset:var(--tw-empty, );--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#1c64f2;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#1c64f2;outline:2px solid #0000}input::-moz-placeholder{color:#6b7280;opacity:1}textarea::-moz-placeholder{color:#6b7280;opacity:1}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em}select:not([size]){-webkit-print-color-adjust:exact;print-color-adjust:exact;background-image:url("data:image/svg+xml,%3csvg aria-hidden='true' xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 10 6'%3e %3cpath stroke='%236B7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m1 1 4 4 4-4'/%3e %3c/svg%3e");background-position:right .75rem center;background-repeat:no-repeat;background-size:.75em .75em;padding-right:2.5rem}[multiple]{background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;-webkit-print-color-adjust:unset;print-color-adjust:unset;padding-right:.75rem}[type=checkbox],[type=radio]{appearance:none;-webkit-print-color-adjust:exact;print-color-adjust:exact;vertical-align:middle;-webkit-user-select:none;user-select:none;color:#1c64f2;--tw-shadow:0 0 #0000;background-color:#fff;background-origin:border-box;border-width:1px;border-color:#6b7280;flex-shrink:0;width:1rem;height:1rem;padding:0;display:inline-block}[type=checkbox]{border-radius:0}[type=radio]{border-radius:100%}[type=checkbox]:focus,[type=radio]:focus{outline-offset:2px;--tw-ring-inset:var(--tw-empty, );--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#1c64f2;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);outline:2px solid #0000}[type=checkbox]:checked,[type=radio]:checked,.dark [type=checkbox]:checked,.dark [type=radio]:checked{background-color:currentColor;background-position:50%;background-repeat:no-repeat;background-size:.55em .55em;border-color:#0000}[type=checkbox]:checked{-webkit-print-color-adjust:exact;print-color-adjust:exact;background-image:url("data:image/svg+xml,%3csvg aria-hidden='true' xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 12'%3e %3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M1 5.917 5.724 10.5 15 1.5'/%3e %3c/svg%3e");background-repeat:no-repeat;background-size:.55em .55em}[type=radio]:checked,.dark [type=radio]:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");background-size:1em 1em}[type=checkbox]:indeterminate{-webkit-print-color-adjust:exact;print-color-adjust:exact;background-color:currentColor;background-image:url("data:image/svg+xml,%3csvg aria-hidden='true' xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 12'%3e %3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M1 5.917 5.724 10.5 15 1.5'/%3e %3c/svg%3e");background-position:50%;background-repeat:no-repeat;background-size:.55em .55em;border-color:#0000}[type=checkbox]:indeterminate:hover,[type=checkbox]:indeterminate:focus{background-color:currentColor;border-color:#0000}[type=file]{background:unset;border-color:inherit;font-size:unset;line-height:inherit;border-width:0;border-radius:0;padding:0}[type=file]:focus{outline:1px auto inherit}input[type=file]::file-selector-button{color:#fff;cursor:pointer;background:#1f2937;border:0;margin-inline:-1rem 1rem;padding:.625rem 1rem .625rem 2rem;font-size:.875rem;font-weight:500}input[type=file]::file-selector-button:hover{background:#374151}.dark input[type=file]::file-selector-button{color:#fff;background:#4b5563}.dark input[type=file]::file-selector-button:hover{background:#6b7280}input[type=range]::-webkit-slider-thumb{appearance:none;cursor:pointer;background:#1c64f2;border:0;border-radius:9999px;width:1.25rem;height:1.25rem}input[type=range]:disabled::-webkit-slider-thumb{background:#9ca3af}.dark input[type=range]:disabled::-webkit-slider-thumb{background:#6b7280}input[type=range]:focus::-webkit-slider-thumb{outline-offset:2px;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000);--tw-ring-opacity:1px;--tw-ring-color:rgb(164 202 254/var(--tw-ring-opacity));outline:2px solid #0000}input[type=range]::-moz-range-thumb{appearance:none;cursor:pointer;background:#1c64f2;border:0;border-radius:9999px;width:1.25rem;height:1.25rem}input[type=range]:disabled::-moz-range-thumb{background:#9ca3af}.dark input[type=range]:disabled::-moz-range-thumb{background:#6b7280}input[type=range]::-moz-range-progress{background:#3f83f8}input[type=range]::-ms-fill-lower{background:#3f83f8}.toggle-bg:after{content:"";width:1.25rem;height:1.25rem;box-shadow:var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);background:#fff;border-width:1px;border-color:#d1d5db;border-radius:9999px;transition-property:background-color,border-color,color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter,backdrop-filter;transition-duration:.15s;position:absolute;top:.125rem;left:.125rem}input:checked+.toggle-bg:after{border-color:#fff;transform:translate(100%)}input:checked+.toggle-bg{background:#1c64f2;border-color:#1c64f2}html{scroll-behavior:smooth}.container{width:100%}@media (width>=640px){.container{max-width:640px}}@media (width>=768px){.container{max-width:768px}}@media (width>=1024px){.container{max-width:1024px}}@media (width>=1280px){.container{max-width:1280px}}@media (width>=1536px){.container{max-width:1536px}}.prose{color:var(--tw-prose-body);max-width:65ch}.prose :where(p):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em;margin-bottom:1.25em}.prose :where([class~=lead]):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-lead);margin-top:1.2em;margin-bottom:1.2em;font-size:1.25em;line-height:1.6}.prose :where(a):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-links);font-weight:500;text-decoration:underline}.prose :where(strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-bold);font-weight:600}.prose :where(a strong):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(blockquote strong):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(thead th strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit}.prose :where(ol):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em;margin-bottom:1.25em;padding-inline-start:1.625em;list-style-type:decimal}.prose :where(ol[type=A]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:upper-alpha}.prose :where(ol[type=a]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:lower-alpha}.prose :where(ol[type=A s]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:upper-alpha}.prose :where(ol[type=a s]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:lower-alpha}.prose :where(ol[type=I]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:upper-roman}.prose :where(ol[type=i]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:lower-roman}.prose :where(ol[type=I s]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:upper-roman}.prose :where(ol[type=i s]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:lower-roman}.prose :where(ol[type="1"]):not(:where([class~=not-prose],[class~=not-prose] *)){list-style-type:decimal}.prose :where(ul):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em;margin-bottom:1.25em;padding-inline-start:1.625em;list-style-type:disc}.prose :where(ol>li):not(:where([class~=not-prose],[class~=not-prose] *))::marker{color:var(--tw-prose-counters);font-weight:400}.prose :where(ul>li):not(:where([class~=not-prose],[class~=not-prose] *))::marker{color:var(--tw-prose-bullets)}.prose :where(dt):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);margin-top:1.25em;font-weight:600}.prose :where(hr):not(:where([class~=not-prose],[class~=not-prose] *)){border-color:var(--tw-prose-hr);border-top-width:1px;margin-top:3em;margin-bottom:3em}.prose :where(blockquote):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-quotes);border-inline-start-width:.25rem;border-inline-start-color:var(--tw-prose-quote-borders);quotes:"“""”""‘""’";margin-top:1.6em;margin-bottom:1.6em;padding-inline-start:1em;font-style:italic;font-weight:500}.prose :where(blockquote p:first-of-type):not(:where([class~=not-prose],[class~=not-prose] *)):before{content:open-quote}.prose :where(blockquote p:last-of-type):not(:where([class~=not-prose],[class~=not-prose] *)):after{content:close-quote}.prose :where(h1):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);margin-top:0;margin-bottom:.888889em;font-size:2.25em;font-weight:800;line-height:1.11111}.prose :where(h1 strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-weight:900}.prose :where(h2):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);margin-top:2em;margin-bottom:1em;font-size:1.5em;font-weight:700;line-height:1.33333}.prose :where(h2 strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-weight:800}.prose :where(h3):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);margin-top:1.6em;margin-bottom:.6em;font-size:1.25em;font-weight:600;line-height:1.6}.prose :where(h3 strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-weight:700}.prose :where(h4):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);margin-top:1.5em;margin-bottom:.5em;font-weight:600;line-height:1.5}.prose :where(h4 strong):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-weight:700}.prose :where(img):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:2em;margin-bottom:2em}.prose :where(picture):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:2em;margin-bottom:2em;display:block}.prose :where(video):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:2em;margin-bottom:2em}.prose :where(kbd):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-kbd);box-shadow:0 0 0 1px var(--tw-prose-kbd-shadows), 0 3px 0 var(--tw-prose-kbd-shadows);padding-top:.1875em;padding-inline-end:.375em;padding-bottom:.1875em;border-radius:.3125rem;padding-inline-start:.375em;font-family:inherit;font-size:.875em;font-weight:500}.prose :where(code):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-code);font-size:.875em;font-weight:600}.prose :where(code):not(:where([class~=not-prose],[class~=not-prose] *)):before,.prose :where(code):not(:where([class~=not-prose],[class~=not-prose] *)):after{content:"`"}.prose :where(a code):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(h1 code):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit}.prose :where(h2 code):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-size:.875em}.prose :where(h3 code):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit;font-size:.9em}.prose :where(h4 code):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(blockquote code):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(thead th code):not(:where([class~=not-prose],[class~=not-prose] *)){color:inherit}.prose :where(pre):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-pre-code);background-color:var(--tw-prose-pre-bg);padding-top:.857143em;padding-inline-end:1.14286em;padding-bottom:.857143em;border-radius:.375rem;margin-top:1.71429em;margin-bottom:1.71429em;padding-inline-start:1.14286em;font-size:.875em;font-weight:400;line-height:1.71429;overflow-x:auto}.prose :where(pre code):not(:where([class~=not-prose],[class~=not-prose] *)){font-weight:inherit;color:inherit;font-size:inherit;font-family:inherit;line-height:inherit;background-color:#0000;border-width:0;border-radius:0;padding:0}.prose :where(pre code):not(:where([class~=not-prose],[class~=not-prose] *)):before,.prose :where(pre code):not(:where([class~=not-prose],[class~=not-prose] *)):after{content:none}.prose :where(table):not(:where([class~=not-prose],[class~=not-prose] *)){table-layout:auto;width:100%;margin-top:2em;margin-bottom:2em;font-size:.875em;line-height:1.71429}.prose :where(thead):not(:where([class~=not-prose],[class~=not-prose] *)){border-bottom-width:1px;border-bottom-color:var(--tw-prose-th-borders)}.prose :where(thead th):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-headings);vertical-align:bottom;padding-inline-end:.571429em;padding-bottom:.571429em;padding-inline-start:.571429em;font-weight:600}.prose :where(tbody tr):not(:where([class~=not-prose],[class~=not-prose] *)){border-bottom-width:1px;border-bottom-color:var(--tw-prose-td-borders)}.prose :where(tbody tr:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){border-bottom-width:0}.prose :where(tbody td):not(:where([class~=not-prose],[class~=not-prose] *)){vertical-align:baseline}.prose :where(tfoot):not(:where([class~=not-prose],[class~=not-prose] *)){border-top-width:1px;border-top-color:var(--tw-prose-th-borders)}.prose :where(tfoot td):not(:where([class~=not-prose],[class~=not-prose] *)){vertical-align:top}.prose :where(th,td):not(:where([class~=not-prose],[class~=not-prose] *)){text-align:start}.prose :where(figure>*):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:0;margin-bottom:0}.prose :where(figcaption):not(:where([class~=not-prose],[class~=not-prose] *)){color:var(--tw-prose-captions);margin-top:.857143em;font-size:.875em;line-height:1.42857}.prose{--tw-prose-body:#374151;--tw-prose-headings:#111827;--tw-prose-lead:#4b5563;--tw-prose-links:#111827;--tw-prose-bold:#111827;--tw-prose-counters:#6b7280;--tw-prose-bullets:#d1d5db;--tw-prose-hr:#e5e7eb;--tw-prose-quotes:#111827;--tw-prose-quote-borders:#e5e7eb;--tw-prose-captions:#6b7280;--tw-prose-kbd:#111827;--tw-prose-kbd-shadows:#1118271a;--tw-prose-code:#111827;--tw-prose-pre-code:#e5e7eb;--tw-prose-pre-bg:#1f2937;--tw-prose-th-borders:#d1d5db;--tw-prose-td-borders:#e5e7eb;--tw-prose-invert-body:#d1d5db;--tw-prose-invert-headings:#fff;--tw-prose-invert-lead:#9ca3af;--tw-prose-invert-links:#fff;--tw-prose-invert-bold:#fff;--tw-prose-invert-counters:#9ca3af;--tw-prose-invert-bullets:#4b5563;--tw-prose-invert-hr:#374151;--tw-prose-invert-quotes:#f3f4f6;--tw-prose-invert-quote-borders:#374151;--tw-prose-invert-captions:#9ca3af;--tw-prose-invert-kbd:#fff;--tw-prose-invert-kbd-shadows:#ffffff1a;--tw-prose-invert-code:#fff;--tw-prose-invert-pre-code:#d1d5db;--tw-prose-invert-pre-bg:#00000080;--tw-prose-invert-th-borders:#4b5563;--tw-prose-invert-td-borders:#374151;font-size:1rem;line-height:1.75}.prose :where(picture>img):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:0;margin-bottom:0}.prose :where(li):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:.5em;margin-bottom:.5em}.prose :where(ol>li):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(ul>li):not(:where([class~=not-prose],[class~=not-prose] *)){padding-inline-start:.375em}.prose :where(.prose>ul>li p):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:.75em;margin-bottom:.75em}.prose :where(.prose>ul>li>p:first-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em}.prose :where(.prose>ul>li>p:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-bottom:1.25em}.prose :where(.prose>ol>li>p:first-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em}.prose :where(.prose>ol>li>p:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-bottom:1.25em}.prose :where(ul ul,ul ol,ol ul,ol ol):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:.75em;margin-bottom:.75em}.prose :where(dl):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:1.25em;margin-bottom:1.25em}.prose :where(dd):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:.5em;padding-inline-start:1.625em}.prose :where(hr+*):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(h2+*):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(h3+*):not(:where([class~=not-prose],[class~=not-prose] *)),.prose :where(h4+*):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:0}.prose :where(thead th:first-child):not(:where([class~=not-prose],[class~=not-prose] *)){padding-inline-start:0}.prose :where(thead th:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){padding-inline-end:0}.prose :where(tbody td,tfoot td):not(:where([class~=not-prose],[class~=not-prose] *)){padding-top:.571429em;padding-inline-end:.571429em;padding-bottom:.571429em;padding-inline-start:.571429em}.prose :where(tbody td:first-child,tfoot td:first-child):not(:where([class~=not-prose],[class~=not-prose] *)){padding-inline-start:0}.prose :where(tbody td:last-child,tfoot td:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){padding-inline-end:0}.prose :where(figure):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:2em;margin-bottom:2em}.prose :where(.prose>:first-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-top:0}.prose :where(.prose>:last-child):not(:where([class~=not-prose],[class~=not-prose] *)){margin-bottom:0}.sr-only{clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.invisible{visibility:hidden}.collapse{visibility:collapse}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.inset-y-0{top:0;bottom:0}.-left-1\.5{left:-.375rem}.-left-2{left:-.5rem}.-left-3{left:-.75rem}.-left-\[0\.42rem\]{left:-.42rem}.bottom-0{bottom:0}.bottom-\[60px\]{bottom:60px}.left-0{left:0}.left-4{left:1rem}.right-0{right:0}.right-4{right:1rem}.top-0{top:0}.top-4{top:1rem}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.order-1{order:1}.order-2{order:2}.order-3{order:3}.order-4{order:4}.col-span-12{grid-column:span 12/span 12}.col-span-2{grid-column:span 2/span 2}.col-span-3{grid-column:span 3/span 3}.col-span-4{grid-column:span 4/span 4}.-m-1{margin:-.25rem}.-m-2{margin:-.5rem}.m-1{margin:.25rem}.m-4{margin:1rem}.-mx-0\.5{margin-left:-.125rem;margin-right:-.125rem}.-mx-4{margin-left:-1rem;margin-right:-1rem}.-mx-6{margin-left:-1.5rem;margin-right:-1.5rem}.-mx-8{margin-left:-2rem;margin-right:-2rem}.mx-0{margin-left:0;margin-right:0}.mx-1{margin-left:.25rem;margin-right:.25rem}.mx-auto{margin-left:auto;margin-right:auto}.my-1{margin-top:.25rem;margin-bottom:.25rem}.my-12{margin-top:3rem;margin-bottom:3rem}.my-16{margin-top:4rem;margin-bottom:4rem}.my-2{margin-top:.5rem;margin-bottom:.5rem}.my-24{margin-top:6rem;margin-bottom:6rem}.my-4{margin-top:1rem;margin-bottom:1rem}.my-5{margin-top:1.25rem;margin-bottom:1.25rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}.my-8{margin-top:2rem;margin-bottom:2rem}.-mb-1{margin-bottom:-.25rem}.-ml-12{margin-left:-3rem}.-ml-2{margin-left:-.5rem}.-mr-1{margin-right:-.25rem}.-mr-2{margin-right:-.5rem}.-mr-4{margin-right:-1rem}.-mt-1{margin-top:-.25rem}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:.25rem}.ml-1\.5{margin-left:.375rem}.ml-12{margin-left:3rem}.ml-14{margin-left:3.5rem}.ml-2{margin-left:.5rem}.ml-3{margin-left:.75rem}.ml-4{margin-left:1rem}.ml-6{margin-left:1.5rem}.ml-auto{margin-left:auto}.mr-1{margin-right:.25rem}.mr-1\.5{margin-right:.375rem}.mr-2{margin-right:.5rem}.mr-3{margin-right:.75rem}.mr-4{margin-right:1rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-12{margin-top:3rem}.mt-16{margin-top:4rem}.mt-2{margin-top:.5rem}.mt-24{margin-top:6rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mt-\[270px\]{margin-top:270px}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-0{height:0}.h-1{height:.25rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:.5rem}.h-20{height:5rem}.h-24{height:6rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-auto{height:auto}.h-fit{height:fit-content}.h-full{height:100%}.h-screen{height:100vh}.max-h-\[calc\(100vh-7rem\)\]{max-height:calc(100vh - 7rem)}.min-h-\[170px\]{min-height:170px}.w-0{width:0}.w-0\.5{width:.125rem}.w-1\/2{width:50%}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:.5rem}.w-24{width:6rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-auto{width:auto}.w-fit{width:fit-content}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-none{max-width:none}.max-w-screen-lg{max-width:1024px}.max-w-screen-xl{max-width:1280px}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1}.flex-shrink{flex-shrink:1}.flex-shrink-0,.shrink-0{flex-shrink:0}.flex-grow,.grow{flex-grow:1}.-translate-x-\[110\%\]{--tw-translate-x:-110%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-full{--tw-translate-x:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-full{--tw-translate-y:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-\[110\%\]{--tw-translate-x:110%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-full{--tw-translate-x:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-full{--tw-translate-y:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform-none{transform:none}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:2s cubic-bezier(.4,0,.6,1) infinite pulse}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:1s linear infinite spin}.cursor-default{cursor:default}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.resize{resize:both}.list-disc{list-style-type:disc}.list-none{list-style-type:none}.columns-2{-moz-columns:2;columns:2}.break-inside-avoid{-moz-column-break-inside:avoid;break-inside:avoid}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}.grid-cols-7{grid-template-columns:repeat(7,minmax(0,1fr))}.flex-row{flex-direction:row}.flex-col{flex-direction:column}.flex-col-reverse{flex-direction:column-reverse}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-start{justify-content:flex-start}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:.5rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.gap-y-4{row-gap:1rem}.gap-y-8{row-gap:2rem}.space-x-1>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.25rem * var(--tw-space-x-reverse));margin-left:calc(.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.5rem * var(--tw-space-x-reverse));margin-left:calc(.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem * var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(243 244 246/var(--tw-divide-opacity,1))}.self-end{align-self:flex-end}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.overflow-x-scroll{overflow-x:scroll}.whitespace-normal{white-space:normal}.whitespace-nowrap{white-space:nowrap}.break-words{overflow-wrap:break-word}.break-all{word-break:break-all}.break-keep{word-break:keep-all}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-e-lg{border-start-end-radius:.5rem;border-end-end-radius:.5rem}.rounded-l-lg{border-top-left-radius:.5rem;border-bottom-left-radius:.5rem}.rounded-r-lg{border-top-right-radius:.5rem;border-bottom-right-radius:.5rem}.rounded-r-md{border-top-right-radius:.375rem;border-bottom-right-radius:.375rem}.rounded-s-lg{border-start-start-radius:.5rem;border-end-start-radius:.5rem}.rounded-t-lg{border-top-left-radius:.5rem;border-top-right-radius:.5rem}.border{border-width:1px}.border-0{border-width:0}.border-y{border-top-width:1px;border-bottom-width:1px}.border-y-2{border-top-width:2px;border-bottom-width:2px}.border-y-8{border-top-width:8px;border-bottom-width:8px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l{border-left-width:1px}.border-l-2{border-left-width:2px}.border-l-4{border-left-width:4px}.border-l-8{border-left-width:8px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-blue-200{--tw-border-opacity:1;border-color:rgb(195 221 253/var(--tw-border-opacity,1))}.border-blue-300{--tw-border-opacity:1;border-color:rgb(164 202 254/var(--tw-border-opacity,1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(28 100 242/var(--tw-border-opacity,1))}.border-blue-700{--tw-border-opacity:1;border-color:rgb(26 86 219/var(--tw-border-opacity,1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246/var(--tw-border-opacity,1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235/var(--tw-border-opacity,1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219/var(--tw-border-opacity,1))}.border-gray-900{--tw-border-opacity:1;border-color:rgb(17 24 39/var(--tw-border-opacity,1))}.border-green-200{--tw-border-opacity:1;border-color:rgb(188 240 218/var(--tw-border-opacity,1))}.border-green-300{--tw-border-opacity:1;border-color:rgb(132 225 188/var(--tw-border-opacity,1))}.border-green-600{--tw-border-opacity:1;border-color:rgb(5 122 85/var(--tw-border-opacity,1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(251 213 213/var(--tw-border-opacity,1))}.border-red-300{--tw-border-opacity:1;border-color:rgb(248 180 180/var(--tw-border-opacity,1))}.border-red-600{--tw-border-opacity:1;border-color:rgb(224 36 36/var(--tw-border-opacity,1))}.border-red-800{--tw-border-opacity:1;border-color:rgb(155 28 28/var(--tw-border-opacity,1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252/var(--tw-border-opacity,1))}.border-sky-500{--tw-border-opacity:1;border-color:rgb(14 165 233/var(--tw-border-opacity,1))}.border-sky-600{--tw-border-opacity:1;border-color:rgb(2 132 199/var(--tw-border-opacity,1))}.border-sky-700{--tw-border-opacity:1;border-color:rgb(3 105 161/var(--tw-border-opacity,1))}.border-sky-900{--tw-border-opacity:1;border-color:rgb(12 74 110/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-y-amber-500{--tw-border-opacity:1;border-top-color:rgb(245 158 11/var(--tw-border-opacity,1));border-bottom-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-y-sky-700{--tw-border-opacity:1;border-top-color:rgb(3 105 161/var(--tw-border-opacity,1));border-bottom-color:rgb(3 105 161/var(--tw-border-opacity,1))}.border-y-transparent{border-top-color:#0000;border-bottom-color:#0000}.border-b-gray-900{--tw-border-opacity:1;border-bottom-color:rgb(17 24 39/var(--tw-border-opacity,1))}.border-b-neutral-200{--tw-border-opacity:1;border-bottom-color:rgb(229 229 229/var(--tw-border-opacity,1))}.border-b-sky-100{--tw-border-opacity:1;border-bottom-color:rgb(224 242 254/var(--tw-border-opacity,1))}.border-b-slate-200{--tw-border-opacity:1;border-bottom-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-l-sky-600{--tw-border-opacity:1;border-left-color:rgb(2 132 199/var(--tw-border-opacity,1))}.border-l-sky-700{--tw-border-opacity:1;border-left-color:rgb(3 105 161/var(--tw-border-opacity,1))}.border-l-slate-100{--tw-border-opacity:1;border-left-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-l-transparent{border-left-color:#0000}.border-t-sky-200{--tw-border-opacity:1;border-top-color:rgb(186 230 253/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-200{--tw-bg-opacity:1;background-color:rgb(253 230 138/var(--tw-bg-opacity,1))}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(225 239 254/var(--tw-bg-opacity,1))}.bg-blue-200{--tw-bg-opacity:1;background-color:rgb(195 221 253/var(--tw-bg-opacity,1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(235 245 255/var(--tw-bg-opacity,1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(63 131 248/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(28 100 242/var(--tw-bg-opacity,1))}.bg-blue-700{--tw-bg-opacity:1;background-color:rgb(26 86 219/var(--tw-bg-opacity,1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246/var(--tw-bg-opacity,1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235/var(--tw-bg-opacity,1))}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175/var(--tw-bg-opacity,1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251/var(--tw-bg-opacity,1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99/var(--tw-bg-opacity,1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55/var(--tw-bg-opacity,1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39/var(--tw-bg-opacity,1))}.bg-gray-900\/50{background-color:#11182780}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(222 247 236/var(--tw-bg-opacity,1))}.bg-green-200{--tw-bg-opacity:1;background-color:rgb(188 240 218/var(--tw-bg-opacity,1))}.bg-green-400{--tw-bg-opacity:1;background-color:rgb(49 196 141/var(--tw-bg-opacity,1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(243 250 247/var(--tw-bg-opacity,1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(14 159 110/var(--tw-bg-opacity,1))}.bg-green-700{--tw-bg-opacity:1;background-color:rgb(4 108 78/var(--tw-bg-opacity,1))}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(255 90 31/var(--tw-bg-opacity,1))}.bg-pink-50{--tw-bg-opacity:1;background-color:rgb(253 242 248/var(--tw-bg-opacity,1))}.bg-pink-500{--tw-bg-opacity:1;background-color:rgb(231 70 148/var(--tw-bg-opacity,1))}.bg-pink-600{--tw-bg-opacity:1;background-color:rgb(214 31 105/var(--tw-bg-opacity,1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(253 232 232/var(--tw-bg-opacity,1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(253 242 242/var(--tw-bg-opacity,1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(240 82 82/var(--tw-bg-opacity,1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(224 36 36/var(--tw-bg-opacity,1))}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(200 30 30/var(--tw-bg-opacity,1))}.bg-red-800{--tw-bg-opacity:1;background-color:rgb(155 28 28/var(--tw-bg-opacity,1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.bg-sky-200{--tw-bg-opacity:1;background-color:rgb(186 230 253/var(--tw-bg-opacity,1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.bg-sky-900{--tw-bg-opacity:1;background-color:rgb(12 74 110/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-transparent{background-color:#0000}.bg-violet-800{--tw-bg-opacity:1;background-color:rgb(91 33 182/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/50{background-color:#ffffff80}.bg-yellow-100{--tw-bg-opacity:1;background-color:rgb(253 246 178/var(--tw-bg-opacity,1))}.bg-yellow-300{--tw-bg-opacity:1;background-color:rgb(250 202 21/var(--tw-bg-opacity,1))}.bg-opacity-50{--tw-bg-opacity:.5}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-black\/75{--tw-gradient-from:#000000bf var(--tw-gradient-from-position);--tw-gradient-to:#0000 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-400{--tw-gradient-from:#ff8a4c var(--tw-gradient-from-position);--tw-gradient-to:#ff8a4c00 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:50%}.bg-no-repeat{background-repeat:no-repeat}.fill-sky-500{fill:#0ea5e9}.fill-sky-600{fill:#0284c7}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-12{padding-left:3rem;padding-right:3rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-0{padding-bottom:0}.pb-0\.5{padding-bottom:.125rem}.pb-1{padding-bottom:.25rem}.pb-12{padding-bottom:3rem}.pb-16{padding-bottom:4rem}.pb-2{padding-bottom:.5rem}.pb-32{padding-bottom:8rem}.pb-4{padding-bottom:1rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pl-1{padding-left:.25rem}.pl-10{padding-left:2.5rem}.pl-2{padding-left:.5rem}.pl-3{padding-left:.75rem}.pl-4{padding-left:1rem}.pl-5{padding-left:1.25rem}.pl-8{padding-left:2rem}.pr-1{padding-right:.25rem}.pr-2{padding-right:.5rem}.pr-3{padding-right:.75rem}.pr-4{padding-right:1rem}.pr-8{padding-right:2rem}.pt-0{padding-top:0}.pt-0\.5{padding-top:.125rem}.pt-12{padding-top:3rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-end{text-align:end}.align-middle{vertical-align:middle}.align-text-top{vertical-align:text-top}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-light{font-weight:300}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.italic{font-style:italic}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-5{line-height:1.25rem}.leading-6{line-height:1.5rem}.leading-7{line-height:1.75rem}.leading-9{line-height:2.25rem}.leading-none{line-height:1}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.text-blue-600{--tw-text-opacity:1;color:rgb(28 100 242/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 66 159/var(--tw-text-opacity,1))}.text-gray-100{--tw-text-opacity:1;color:rgb(243 244 246/var(--tw-text-opacity,1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235/var(--tw-text-opacity,1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219/var(--tw-text-opacity,1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175/var(--tw-text-opacity,1))}.text-gray-50{--tw-text-opacity:1;color:rgb(249 250 251/var(--tw-text-opacity,1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128/var(--tw-text-opacity,1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81/var(--tw-text-opacity,1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55/var(--tw-text-opacity,1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.text-green-400{--tw-text-opacity:1;color:rgb(49 196 141/var(--tw-text-opacity,1))}.text-green-600{--tw-text-opacity:1;color:rgb(5 122 85/var(--tw-text-opacity,1))}.text-green-700{--tw-text-opacity:1;color:rgb(4 108 78/var(--tw-text-opacity,1))}.text-green-800{--tw-text-opacity:1;color:rgb(3 84 63/var(--tw-text-opacity,1))}.text-neutral-700{--tw-text-opacity:1;color:rgb(64 64 64/var(--tw-text-opacity,1))}.text-pink-600{--tw-text-opacity:1;color:rgb(214 31 105/var(--tw-text-opacity,1))}.text-red-50{--tw-text-opacity:1;color:rgb(253 242 242/var(--tw-text-opacity,1))}.text-red-500{--tw-text-opacity:1;color:rgb(240 82 82/var(--tw-text-opacity,1))}.text-red-600{--tw-text-opacity:1;color:rgb(224 36 36/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(200 30 30/var(--tw-text-opacity,1))}.text-red-800{--tw-text-opacity:1;color:rgb(155 28 28/var(--tw-text-opacity,1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253/var(--tw-text-opacity,1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133/var(--tw-text-opacity,1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-yellow-700{--tw-text-opacity:1;color:rgb(142 75 16/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.line-through{text-decoration-line:line-through}.opacity-0{opacity:0}.opacity-100{opacity:1}.opacity-50{opacity:.5}.shadow{--tw-shadow:0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 #0000000d;--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}.outline{outline-style:solid}.ring-8{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(8px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000)}.ring-white{--tw-ring-opacity:1;--tw-ring-color:rgb(255 255 255/var(--tw-ring-opacity,1))}.blur{--tw-blur:blur(8px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-md{--tw-drop-shadow:drop-shadow(0 4px 3px #00000012) drop-shadow(0 2px 2px #0000000f);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter,backdrop-filter;transition-duration:.15s;transition-timing-function:cubic-bezier(.4,0,.2,1)}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-duration:.15s;transition-timing-function:cubic-bezier(.4,0,.2,1)}.transition-opacity{transition-property:opacity;transition-duration:.15s;transition-timing-function:cubic-bezier(.4,0,.2,1)}.transition-transform{transition-property:transform;transition-duration:.15s;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-300{transition-duration:.3s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/dist/assets/inter_400-DwMxL0mc.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/dist/assets/inter_400-DwMxL0mc.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/dist/assets/inter_400-DwMxL0mc.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}div.fc-consent-root .fc-dialog-container{font-family:Inter,Arial,sans-serif!important}.service-message-markdown a{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1));font-weight:500}.service-message-markdown a:hover{text-decoration-line:underline}.service-message-markdown p{padding-bottom:1rem}.service-message-markdown ul{padding-bottom:1rem;padding-left:1.25rem;list-style-type:disc}.service-message-markdown li{padding-bottom:.25rem;padding-left:.25rem}.service-message-markdown h2{padding-top:1rem;padding-bottom:.5rem;font-size:1.125rem;font-weight:700;line-height:1.75rem}.service-message-markdown ul+h2{padding-top:0}.cause-markdown a{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1));font-weight:500}.cause-markdown a:hover{text-decoration-line:underline}.cause-markdown p{margin-bottom:1rem}.info-page.prose a{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1));font-weight:500;text-decoration-line:none}.info-page.prose a:hover{text-decoration-line:underline}.info-page a.btn.btn-success{--tw-bg-opacity:1;background-color:rgb(14 159 110/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));border-radius:.25rem;padding:1rem;text-decoration-line:none;display:inline-block}.info-page a.btn.btn-success:hover{--tw-bg-opacity:1;background-color:rgb(5 122 85/var(--tw-bg-opacity,1))}.info-page a.btn.btn-primary{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1));text-align:center;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));border-radius:.25rem;padding:1rem;text-decoration-line:none;display:inline-block}.info-page a.btn.btn-primary:hover{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.info-page img.image-right{float:right;max-width:28rem;margin-left:2rem}.info-page img.image-content{width:100%}@media (width>=768px){.info-page img.image-content{max-width:640px}}@media (width>=1024px){.info-page img.image-content{max-width:768px}}.info-page img.image-center{max-width:640px;margin-left:auto;margin-right:auto}.info-page .table-responsive{position:relative;overflow-x:auto}.info-page .destination-block{border-bottom-width:1px;margin-bottom:4rem;padding-bottom:4rem}.info-page .destination-block .row{flex-direction:row;align-items:flex-start;gap:2rem;display:flex}.info-page .destination-block .row>div:first-child{width:25%;display:none}@media (width>=768px){.info-page .destination-block .row>div:first-child{display:block}}.info-page .destination-block .row div:first-child img{border-radius:.75rem;margin-top:0}.info-page .destination-block .row>div:nth-child(2){order:2;width:25%}@media (width>=768px){.info-page .destination-block .row>div:nth-child(2){order:3;width:25%}}.info-page .destination-block .row>div:nth-child(3){order:1;width:75%}@media (width>=768px){.info-page .destination-block .row>div:nth-child(3){order:2;width:50%}}.info-page .destination-block a.destination{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1));font-size:1.5rem;line-height:2rem;text-decoration-line:none}.info-page .destination-block a.destination:hover{text-decoration-line:underline}.info-page .destination-block .cta{text-align:right;width:100%}.info-page .destination-block .cta a{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1));text-decoration-line:none}.info-page .destination-block .cta a:hover{text-decoration-line:underline}.info-page .price a{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));font-weight:700;text-decoration-line:none}.info-page .price a:hover{text-decoration-line:underline}.info-page .destination-block .start-price{background-image:linear-gradient(to right, var(--tw-gradient-stops));--tw-gradient-from:#771d1de6 var(--tw-gradient-from-position);--tw-gradient-to:#c81e1ee6 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to);text-align:center;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1));border-bottom-right-radius:1rem;border-bottom-left-radius:1rem;margin-left:auto;padding:1rem;width:fit-content!important}.group:hover .info-page .destination-block .start-price{--tw-gradient-from:#9b1c1ce6 var(--tw-gradient-from-position);--tw-gradient-to:#e02424e6 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.info-page .destination-block .price{font-size:1.125rem;line-height:1.75rem;display:block}@media (width>=768px){.info-page .destination-block .price{font-size:2.25rem;line-height:2.5rem}}.info-page .price-explanation{font-size:.875rem;line-height:1.25rem}svg .disruption-line{stroke-width:20px;opacity:0;transition:stroke-width .5s,opacity .5s,stroke .5s}svg .disruption-line.disruption-critical{stroke:#f85f5f}svg .disruption-line.disruption-warning{stroke:#ffef60}svg .disruption-line.highlight{stroke-width:24px;opacity:.3;transition:stroke-width .1s,opacity .1s,stroke .1s}a.map-highlight{--tw-border-opacity:1;border-color:rgb(2 132 199/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.help-block{--tw-text-opacity:1;color:rgb(200 30 30/var(--tw-text-opacity,1));font-weight:600}@media (width>=1024px){.lg\:container{width:100%}@media (width>=640px){.lg\:container{max-width:640px}}@media (width>=768px){.lg\:container{max-width:768px}}@media (width>=1024px){.lg\:container{max-width:1024px}}@media (width>=1280px){.lg\:container{max-width:1280px}}@media (width>=1536px){.lg\:container{max-width:1536px}}}.after\:absolute:after{content:var(--tw-content);position:absolute}.after\:left-\[2px\]:after{content:var(--tw-content);left:2px}.after\:top-\[2px\]:after{content:var(--tw-content);top:2px}.after\:h-5:after{content:var(--tw-content);height:1.25rem}.after\:w-5:after{content:var(--tw-content);width:1.25rem}.after\:rounded-full:after{content:var(--tw-content);border-radius:9999px}.after\:border:after{content:var(--tw-content);border-width:1px}.after\:border-gray-300:after{content:var(--tw-content);--tw-border-opacity:1;border-color:rgb(209 213 219/var(--tw-border-opacity,1))}.after\:bg-white:after{content:var(--tw-content);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.after\:transition-all:after{content:var(--tw-content);transition-property:all;transition-duration:.15s;transition-timing-function:cubic-bezier(.4,0,.2,1)}.after\:content-\[\'\'\]:after{--tw-content:"";content:var(--tw-content)}.last\:border-b-0:last-child{border-bottom-width:0}.hover\:border-gray-300:hover{--tw-border-opacity:1;border-color:rgb(209 213 219/var(--tw-border-opacity,1))}.hover\:border-sky-600:hover{--tw-border-opacity:1;border-color:rgb(2 132 199/var(--tw-border-opacity,1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(26 86 219/var(--tw-bg-opacity,1))}.hover\:bg-blue-800:hover{--tw-bg-opacity:1;background-color:rgb(30 66 159/var(--tw-bg-opacity,1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246/var(--tw-bg-opacity,1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235/var(--tw-bg-opacity,1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251/var(--tw-bg-opacity,1))}.hover\:bg-red-900:hover{--tw-bg-opacity:1;background-color:rgb(119 29 29/var(--tw-bg-opacity,1))}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.hover\:bg-sky-200:hover{--tw-bg-opacity:1;background-color:rgb(186 230 253/var(--tw-bg-opacity,1))}.hover\:bg-sky-50:hover{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.hover\:bg-sky-600:hover{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.hover\:bg-sky-800:hover{--tw-bg-opacity:1;background-color:rgb(7 89 133/var(--tw-bg-opacity,1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(28 100 242/var(--tw-text-opacity,1))}.hover\:text-gray-600:hover{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.hover\:text-gray-900:hover{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.hover\:text-neutral-700:hover{--tw-text-opacity:1;color:rgb(64 64 64/var(--tw-text-opacity,1))}.hover\:text-sky-100:hover{--tw-text-opacity:1;color:rgb(224 242 254/var(--tw-text-opacity,1))}.hover\:text-sky-500:hover{--tw-text-opacity:1;color:rgb(14 165 233/var(--tw-text-opacity,1))}.hover\:text-sky-600:hover{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1))}.hover\:text-sky-700:hover{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.hover\:outline:hover{outline-style:solid}.hover\:outline-sky-600:hover{outline-color:#0284c7}.hover\:outline-white:hover{outline-color:#fff}.hover\:drop-shadow-xl:hover{--tw-drop-shadow:drop-shadow(0 20px 13px #00000008) drop-shadow(0 8px 5px #00000014);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.focus\:z-10:focus{z-index:10}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(63 131 248/var(--tw-border-opacity,1))}.focus\:border-sky-500:focus{--tw-border-opacity:1;border-color:rgb(14 165 233/var(--tw-border-opacity,1))}.focus\:text-sky-700:focus{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.focus\:outline-none:focus{outline-offset:2px;outline:2px solid #0000}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000)}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000)}.focus\:ring-blue-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(164 202 254/var(--tw-ring-opacity,1))}.focus\:ring-blue-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(63 131 248/var(--tw-ring-opacity,1))}.focus\:ring-gray-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(229 231 235/var(--tw-ring-opacity,1))}.focus\:ring-red-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(248 180 180/var(--tw-ring-opacity,1))}.focus\:ring-sky-200:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(186 230 253/var(--tw-ring-opacity,1))}.focus\:ring-sky-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(125 211 252/var(--tw-ring-opacity,1))}.focus\:ring-sky-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(14 165 233/var(--tw-ring-opacity,1))}.focus\:ring-sky-700:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(3 105 161/var(--tw-ring-opacity,1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-50:disabled{opacity:.5}.group:hover .group-hover\:border-b-sky-200{--tw-border-opacity:1;border-bottom-color:rgb(186 230 253/var(--tw-border-opacity,1))}.group:hover .group-hover\:border-l-sky-100{--tw-border-opacity:1;border-left-color:rgb(224 242 254/var(--tw-border-opacity,1))}.group:hover .group-hover\:border-l-sky-600{--tw-border-opacity:1;border-left-color:rgb(2 132 199/var(--tw-border-opacity,1))}.group:hover .group-hover\:bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.group:hover .group-hover\:bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.group:hover .group-hover\:bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.group:hover .group-hover\:text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.group:hover .group-hover\:text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1))}.group:hover .group-hover\:text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.peer:checked~.peer-checked\:bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.peer:checked~.peer-checked\:text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199/var(--tw-text-opacity,1))}.peer:checked~.peer-checked\:after\:translate-x-full:after{content:var(--tw-content);--tw-translate-x:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.peer:checked~.peer-checked\:after\:border-white:after{content:var(--tw-content);--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.peer:focus~.peer-focus\:outline-none{outline-offset:2px;outline:2px solid #0000}.peer:focus~.peer-focus\:ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000)}.peer:focus~.peer-focus\:ring-sky-300{--tw-ring-opacity:1;--tw-ring-color:rgb(125 211 252/var(--tw-ring-opacity,1))}.dark\:border:is(.dark *){border-width:1px}.dark\:border-blue-500:is(.dark *){--tw-border-opacity:1;border-color:rgb(63 131 248/var(--tw-border-opacity,1))}.dark\:border-gray-600:is(.dark *){--tw-border-opacity:1;border-color:rgb(75 85 99/var(--tw-border-opacity,1))}.dark\:border-gray-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(55 65 81/var(--tw-border-opacity,1))}.dark\:border-green-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(3 84 63/var(--tw-border-opacity,1))}.dark\:border-transparent:is(.dark *){border-color:#0000}.dark\:bg-blue-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(28 100 242/var(--tw-bg-opacity,1))}.dark\:bg-gray-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(75 85 99/var(--tw-bg-opacity,1))}.dark\:bg-gray-700:is(.dark *){--tw-bg-opacity:1;background-color:rgb(55 65 81/var(--tw-bg-opacity,1))}.dark\:bg-gray-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(31 41 55/var(--tw-bg-opacity,1))}.dark\:bg-gray-800\/50:is(.dark *){background-color:#1f293780}.dark\:bg-gray-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(17 24 39/var(--tw-bg-opacity,1))}.dark\:bg-gray-900\/80:is(.dark *){background-color:#111827cc}.dark\:bg-green-200:is(.dark *){--tw-bg-opacity:1;background-color:rgb(188 240 218/var(--tw-bg-opacity,1))}.dark\:bg-red-200:is(.dark *){--tw-bg-opacity:1;background-color:rgb(251 213 213/var(--tw-bg-opacity,1))}.dark\:bg-sky-200:is(.dark *){--tw-bg-opacity:1;background-color:rgb(186 230 253/var(--tw-bg-opacity,1))}.dark\:bg-sky-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.dark\:bg-yellow-200:is(.dark *){--tw-bg-opacity:1;background-color:rgb(252 233 106/var(--tw-bg-opacity,1))}.dark\:bg-opacity-80:is(.dark *){--tw-bg-opacity:.8}.dark\:text-blue-500:is(.dark *){--tw-text-opacity:1;color:rgb(63 131 248/var(--tw-text-opacity,1))}.dark\:text-gray-400:is(.dark *){--tw-text-opacity:1;color:rgb(156 163 175/var(--tw-text-opacity,1))}.dark\:text-gray-500:is(.dark *){--tw-text-opacity:1;color:rgb(107 114 128/var(--tw-text-opacity,1))}.dark\:text-gray-600:is(.dark *){--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.dark\:text-green-400:is(.dark *){--tw-text-opacity:1;color:rgb(49 196 141/var(--tw-text-opacity,1))}.dark\:text-green-800:is(.dark *){--tw-text-opacity:1;color:rgb(3 84 63/var(--tw-text-opacity,1))}.dark\:text-red-400:is(.dark *){--tw-text-opacity:1;color:rgb(249 128 128/var(--tw-text-opacity,1))}.dark\:text-red-800:is(.dark *){--tw-text-opacity:1;color:rgb(155 28 28/var(--tw-text-opacity,1))}.dark\:text-red-900:is(.dark *){--tw-text-opacity:1;color:rgb(119 29 29/var(--tw-text-opacity,1))}.dark\:text-sky-400:is(.dark *){--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.dark\:text-sky-800:is(.dark *){--tw-text-opacity:1;color:rgb(7 89 133/var(--tw-text-opacity,1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.dark\:text-yellow-900:is(.dark *){--tw-text-opacity:1;color:rgb(99 49 18/var(--tw-text-opacity,1))}.dark\:placeholder-gray-400:is(.dark *)::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(156 163 175/var(--tw-placeholder-opacity,1))}.dark\:placeholder-gray-400:is(.dark *)::placeholder{--tw-placeholder-opacity:1;color:rgb(156 163 175/var(--tw-placeholder-opacity,1))}.dark\:ring-offset-gray-800:is(.dark *){--tw-ring-offset-color:#1f2937}.dark\:hover\:bg-blue-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(26 86 219/var(--tw-bg-opacity,1))}.dark\:hover\:bg-gray-600:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(75 85 99/var(--tw-bg-opacity,1))}.dark\:hover\:bg-gray-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(55 65 81/var(--tw-bg-opacity,1))}.dark\:hover\:bg-gray-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(31 41 55/var(--tw-bg-opacity,1))}.dark\:hover\:bg-sky-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.dark\:hover\:text-blue-500:hover:is(.dark *){--tw-text-opacity:1;color:rgb(63 131 248/var(--tw-text-opacity,1))}.dark\:hover\:text-gray-300:hover:is(.dark *){--tw-text-opacity:1;color:rgb(209 213 219/var(--tw-text-opacity,1))}.dark\:hover\:text-white:hover:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.dark\:focus\:border-blue-500:focus:is(.dark *){--tw-border-opacity:1;border-color:rgb(63 131 248/var(--tw-border-opacity,1))}.dark\:focus\:ring-blue-500:focus:is(.dark *){--tw-ring-opacity:1;--tw-ring-color:rgb(63 131 248/var(--tw-ring-opacity,1))}.dark\:focus\:ring-sky-600:focus:is(.dark *){--tw-ring-opacity:1;--tw-ring-color:rgb(2 132 199/var(--tw-ring-opacity,1))}.dark\:focus\:ring-sky-800:focus:is(.dark *){--tw-ring-opacity:1;--tw-ring-color:rgb(7 89 133/var(--tw-ring-opacity,1))}@media (width>=640px){.sm\:ml-auto{margin-left:auto}.sm\:mt-0{margin-top:0}.sm\:min-h-0{min-height:0}.sm\:w-auto{width:auto}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-center{justify-content:center}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}}@media (width>=768px){.md\:order-none{order:0}.md\:col-span-1{grid-column:span 1/span 1}.md\:col-span-2{grid-column:span 2/span 2}.md\:col-span-3{grid-column:span 3/span 3}.md\:col-span-4{grid-column:span 4/span 4}.md\:col-span-5{grid-column:span 5/span 5}.md\:col-span-8{grid-column:span 8/span 8}.md\:row-span-4{grid-row:span 4/span 4}.md\:-mx-4{margin-left:-1rem;margin-right:-1rem}.md\:mx-0{margin-left:0;margin-right:0}.md\:mb-0{margin-bottom:0}.md\:mb-1{margin-bottom:.25rem}.md\:ml-2{margin-left:.5rem}.md\:ml-24{margin-left:6rem}.md\:ml-8{margin-left:2rem}.md\:mr-4{margin-right:1rem}.md\:mt-0{margin-top:0}.md\:mt-8{margin-top:2rem}.md\:block{display:block}.md\:inline{display:inline}.md\:flex{display:flex}.md\:inline-flex{display:inline-flex}.md\:grid{display:grid}.md\:hidden{display:none}.md\:h-16{height:4rem}.md\:h-2{height:.5rem}.md\:h-24{height:6rem}.md\:h-4{height:1rem}.md\:h-5{height:1.25rem}.md\:h-64{height:16rem}.md\:w-1\/12{width:8.33333%}.md\:w-2\/12{width:16.6667%}.md\:w-24{width:6rem}.md\:w-3\/12{width:25%}.md\:w-3\/5{width:60%}.md\:w-4\/12{width:33.3333%}.md\:w-6{width:1.5rem}.md\:w-9\/12{width:75%}.md\:w-auto{width:auto}.md\:w-full{width:100%}.md\:max-w-full{max-width:100%}.md\:max-w-xl{max-width:36rem}.md\:columns-2{-moz-columns:2;columns:2}.md\:grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.md\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}.md\:grid-cols-9{grid-template-columns:repeat(9,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}.md\:gap-16{gap:4rem}.md\:gap-8{gap:2rem}.md\:space-x-1>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.25rem * var(--tw-space-x-reverse));margin-left:calc(.25rem * calc(1 - var(--tw-space-x-reverse)))}.md\:divide-x>:not([hidden])~:not([hidden]){--tw-divide-x-reverse:0;border-right-width:calc(1px * var(--tw-divide-x-reverse));border-left-width:calc(1px * calc(1 - var(--tw-divide-x-reverse)))}.md\:divide-y-0>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(0px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(0px * var(--tw-divide-y-reverse))}.md\:overflow-x-auto{overflow-x:auto}.md\:overflow-x-hidden{overflow-x:hidden}.md\:rounded-lg{border-radius:.5rem}.md\:rounded-r-none{border-top-right-radius:0;border-bottom-right-radius:0}.md\:border{border-width:1px}.md\:border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.md\:p-8{padding:2rem}.md\:px-4{padding-left:1rem;padding-right:1rem}.md\:px-6{padding-left:1.5rem;padding-right:1.5rem}.md\:py-2{padding-top:.5rem;padding-bottom:.5rem}.md\:py-4{padding-top:1rem;padding-bottom:1rem}.md\:py-8{padding-top:2rem;padding-bottom:2rem}.md\:pb-2{padding-bottom:.5rem}.md\:pl-4{padding-left:1rem}.md\:pl-8{padding-left:2rem}.md\:pr-0{padding-right:0}.md\:pr-2{padding-right:.5rem}.md\:pr-8{padding-right:2rem}.md\:pt-0{padding-top:0}.md\:pt-3{padding-top:.75rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}.md\:leading-none{line-height:1}}@media (width>=1024px){.lg\:pointer-events-auto{pointer-events:auto}.lg\:static{position:static}.lg\:absolute{position:absolute}.lg\:relative{position:relative}.lg\:left-1\/2{left:50%}.lg\:top-full{top:100%}.lg\:col-span-2{grid-column:span 2/span 2}.lg\:mx-0{margin-left:0;margin-right:0}.lg\:mx-auto{margin-left:auto;margin-right:auto}.lg\:-ml-48{margin-left:-12rem}.lg\:-mt-2{margin-top:-.5rem}.lg\:mb-0{margin-bottom:0}.lg\:mb-7{margin-bottom:1.75rem}.lg\:ml-4{margin-left:1rem}.lg\:ml-8{margin-left:2rem}.lg\:ml-auto{margin-left:auto}.lg\:mr-0{margin-right:0}.lg\:mr-2{margin-right:.5rem}.lg\:mt-0{margin-top:0}.lg\:mt-16{margin-top:4rem}.lg\:mt-24{margin-top:6rem}.lg\:mt-36{margin-top:9rem}.lg\:block{display:block}.lg\:inline{display:inline}.lg\:flex{display:flex}.lg\:inline-flex{display:inline-flex}.lg\:grid{display:grid}.lg\:hidden{display:none}.lg\:h-auto{height:auto}.lg\:w-128{width:32rem}.lg\:w-4\/5{width:80%}.lg\:w-auto{width:auto}.lg\:w-full{width:100%}.lg\:max-w-lg{max-width:32rem}.lg\:max-w-screen-md{max-width:768px}.lg\:max-w-screen-xl{max-width:1280px}.lg\:flex-1{flex:1}.lg\:flex-\[2\]{flex:2}.lg\:-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.lg\:translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-start{justify-content:flex-start}.lg\:justify-end{justify-content:flex-end}.lg\:gap-8{gap:2rem}.lg\:rounded-full{border-radius:9999px}.lg\:rounded-lg{border-radius:.5rem}.lg\:border{border-width:1px}.lg\:border-0{border-width:0}.lg\:bg-transparent{background-color:#0000}.lg\:p-6{padding:1.5rem}.lg\:px-0{padding-left:0;padding-right:0}.lg\:px-4{padding-left:1rem;padding-right:1rem}.lg\:py-2{padding-top:.5rem;padding-bottom:.5rem}.lg\:py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.lg\:pb-0{padding-bottom:0}.lg\:pb-1{padding-bottom:.25rem}.lg\:pb-6{padding-bottom:1.5rem}.lg\:pl-0{padding-left:0}.lg\:pt-0{padding-top:0}.lg\:pt-6{padding-top:1.5rem}.lg\:text-2xl{font-size:1.5rem;line-height:2rem}.lg\:text-3xl{font-size:1.875rem;line-height:2.25rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}.lg\:text-sm{font-size:.875rem;line-height:1.25rem}.lg\:text-xl{font-size:1.25rem;line-height:1.75rem}.lg\:font-extrabold{font-weight:800}.lg\:leading-none{line-height:1}.lg\:leading-normal{line-height:1.5}.lg\:opacity-100{opacity:1}.lg\:shadow{--tw-shadow:0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}.lg\:shadow-lg{--tw-shadow:0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}.lg\:ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow,0 0 #0000)}.lg\:ring-black{--tw-ring-opacity:1;--tw-ring-color:rgb(0 0 0/var(--tw-ring-opacity,1))}.lg\:ring-opacity-5{--tw-ring-opacity:.05}.group:hover .lg\:group-hover\:block{display:block}}@media (width>=1280px){.xl\:w-2\/3{width:66.6667%}.xl\:w-3\/4{width:75%}.xl\:px-36{padding-left:9rem;padding-right:9rem}.xl\:px-5{padding-left:1.25rem;padding-right:1.25rem}}.rtl\:rotate-180:where([dir=rtl],[dir=rtl] *){--tw-rotate:180deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rtl\:space-x-reverse:where([dir=rtl],[dir=rtl] *)>:not([hidden])~:not([hidden]){--tw-space-x-reverse:1}@media print{.print\:hidden{display:none}.print\:border{border-width:1px}.print\:border-gray-900{--tw-border-opacity:1;border-color:rgb(17 24 39/var(--tw-border-opacity,1))}.print\:bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.print\:shadow-none{--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}}
+</style></head>
+<body>
+
+<div class="flex flex-col h-screen">
+    <header>
+        <div class="border-b border-b-slate-200">
+            <div class="container max-w-screen-xl mx-auto py-2 px-4 text-xs">
+                <ul class="flex flex-wrap items-center text-gray-900">
+                    <li class="mr-2 md:mr-4">
+                        <a class="hover:underline" href="/en/disruptions" title="Disruptions">No disruptions</a>                    </li>
+                    <li class="mr-2 md:mr-4">
+                        <a class="hover:underline" href="/en/engineering-works" title="Engineering works"><strong>5</strong> engineering works</a>                    </li>
+                                            <li class="md:ml-2 mr-1">
+                            <img src="/images/weather/cloudy.svg"
+                                 alt="Overcast"
+                                 title="Overcast" class="w-7 h-7 -mb-1">
+                        </li>
+                        <li class="mr-2 md:mr-4">
+                            <strong>7</strong> °C
+                        </li>
+                                        </ul>
+            </div>
+        </div>
+
+        
+<nav class="sticky top-0 w-full z-40 bg-white" style="z-index: 99999">
+    <div class="container max-w-screen-xl mx-auto lg:px-4">
+        <div class="relative z-10 lg:container bg-white border-b border-slate-100">
+            <div class="h-20 flex justify-between lg:flex-row pl-4 lg:pl-0">
+                <!-- Hamburger button -->
+                <div class="flex items-center mr-1.5 lg:hidden lg:flex-1 order-4">
+                    <div>
+                        <button class="inline-flex items-center justify-center p-2 text-sm text-gray-500 rounded-lg cursor-pointer hover:text-gray-900 hover:bg-gray-100 dark:hover:bg-gray-700 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-gray-200 navbar-burger"
+                                title="Open menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 -m-1" viewBox="0 0 20 20"
+                                 fill="currentColor">
+                                <path fill-rule="evenodd"
+                                      d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                                      clip-rule="evenodd"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Logo -->
+                <div class="lg:flex-1 flex items-center order-1 grow">
+                    <a href="/en"
+                       class="flex items-center hover:text-sky-600 transition-colors">
+                        <img src="/images/rdt-logo.svg" class="h-9 mr-3 rounded-full" alt="logo">
+                        <span class="self-center text-xl font-semibold whitespace-nowrap">Rijden de Treinen</span>
+                    </a>
+                </div>
+
+                <!-- Main nav -->
+                <div class="lg:flex-[2] flex justify-start bg-white translate-x-[110%] fixed inset-0 whitespace-nowrap px-3 lg:justify-end lg:px-0 mx-0 lg:ml-4 lg:relative lg:static lg:translate-x-0 order-2"
+                     id="main-nav">
+                    <div class="lg:hidden">
+                        <button class="p-2.5 rounded-lg text-neutral-700 focus:outline-none flex items-center justify-center navbar-close absolute top-0 right-0 m-4"
+                                title="Close menu">
+                            <svg fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"
+                                 aria-hidden="true" class="ml-1 -mr-1 h-6 w-6">
+                                <path clip-rule="evenodd" fill-rule="evenodd"
+                                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <ul class="items-start lg:items-center flex mt-6 pt-8 lg:pt-0 lg:mt-0 flex-col lg:flex-row w-full lg:w-auto">
+                                                        <li class="menu-item menu-dropdown relative group w-full lg:w-auto border-b border-b-neutral-200 lg:border-0"
+                                    data-submenu="0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                        <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 group-hover:bg-sky-50 group-hover:text-sky-600 transition-colors">
+                                            Service disruptions                                            <span class="hidden lg:inline">
+                                                        <svg fill="currentColor" viewBox="0 0 20 20"
+                                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                             class="ml-1 -mr-1 h-6 w-6 group-hover:text-sky-600">
+                                                            <path clip-rule="evenodd" fill-rule="evenodd"
+                                                                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"></path>
+                                                        </svg>
+                                                    </span>
+                                            <span class="inline lg:hidden">
+                                                    <svg fill="currentColor" viewBox="0 0 20 20"
+                                                         xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                         class="ml-1 -mr-1 h-6 w-6 group-hover:text-sky-600">
+                                                        <path clip-rule="evenodd" fill-rule="evenodd"
+                                                              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"></path>
+                                                    </svg>
+                                                </span>
+                                        </a>
+                                    </div>
+                                    <div class="sub-menu pointer-events-none lg:pointer-events-auto mt-16 lg:-mt-2 lg:-ml-48 fixed lg:absolute transform z-50 w-full h-screen lg:h-auto lg:w-128 top-0 left-0 lg:top-full translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out opacity-0 lg:opacity-100 lg:hidden lg:group-hover:block bg-white lg:bg-transparent"
+                                         id="sub-menu-0">
+                                        <div class="lg:rounded-lg lg:shadow-lg lg:ring-1 lg:ring-black lg:ring-opacity-5 text-lg lg:text-sm relative bg-white flex lg:block font-normal text-neutral-6000 hover:text-neutral-700">
+                                            <button class="p-2.5 flex w-full border-b border-b-neutral-200 text-neutral-700 gap-4 focus:outline-none items-center justify-start navbar-back absolute top-0 left-0 lg:hidden">
+                                                <svg fill="currentColor" viewBox="0 0 20 20"
+                                                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                     class="w-8 h-8">
+                                                    <path clip-rule="evenodd" fill-rule="evenodd"
+                                                          d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"></path>
+                                                </svg>
+                                                <span class="text-lg">Back</span>
+                                            </button>
+                                            <ul class="py-1 grid space-y-1 mt-12 lg:mt-0 w-full lg:w-auto max-h-[calc(100vh-7rem)] pb-16 lg:pb-1 overflow-y-auto whitespace-normal">
+                                                                                                    <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/disruptions"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Disruptions                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Disruptions and major delays on the railway network                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/engineering-works"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Engineering works                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Maintenance on the railways                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/engineering-works/upcoming"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Upcoming engineering works                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Overview of upcoming engineering works                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/statistics"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Statistics                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Most common disruption causes and lines                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/train-archive"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Train archive                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Check whether your train was on-time                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/disruptions-map"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Disruptions map                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Live map of all service disruptions on the Dutch railway network                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                                                <li class="menu-item relative group w-full border-b border-b-neutral-200 lg:border-0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                                                                    <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium text-slate-900 py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 transition-colors"
+                                               href="/en/journey-planner">
+                                                Journey planner                                            </a>
+                                                                                </div>
+                                </li>
+
+                                                                <li class="menu-item relative group w-full border-b border-b-neutral-200 lg:border-0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                                                                    <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium text-slate-900 py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 transition-colors"
+                                               href="/en/departures">
+                                                Departures                                            </a>
+                                                                                </div>
+                                </li>
+
+                                                                <li class="menu-item relative group w-full border-b border-b-neutral-200 lg:border-0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                                                                    <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium text-slate-900 py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 transition-colors"
+                                               href="/en/tickets">
+                                                Train tickets                                            </a>
+                                                                                </div>
+                                </li>
+
+                                                                <li class="menu-item relative group w-full border-b border-b-neutral-200 lg:border-0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                                                                    <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium text-slate-900 py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 transition-colors"
+                                               href="/en/international">
+                                                International                                            </a>
+                                                                                </div>
+                                </li>
+
+                                                                <li class="menu-item menu-dropdown relative group w-full lg:w-auto border-b border-b-neutral-200 lg:border-0"
+                                    data-submenu="5">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                        <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 group-hover:bg-sky-50 group-hover:text-sky-600 transition-colors">
+                                            Information                                            <span class="hidden lg:inline">
+                                                        <svg fill="currentColor" viewBox="0 0 20 20"
+                                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                             class="ml-1 -mr-1 h-6 w-6 group-hover:text-sky-600">
+                                                            <path clip-rule="evenodd" fill-rule="evenodd"
+                                                                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"></path>
+                                                        </svg>
+                                                    </span>
+                                            <span class="inline lg:hidden">
+                                                    <svg fill="currentColor" viewBox="0 0 20 20"
+                                                         xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                         class="ml-1 -mr-1 h-6 w-6 group-hover:text-sky-600">
+                                                        <path clip-rule="evenodd" fill-rule="evenodd"
+                                                              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"></path>
+                                                    </svg>
+                                                </span>
+                                        </a>
+                                    </div>
+                                    <div class="sub-menu pointer-events-none lg:pointer-events-auto mt-16 lg:-mt-2 lg:-ml-48 fixed lg:absolute transform z-50 w-full h-screen lg:h-auto lg:w-128 top-0 left-0 lg:top-full translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out opacity-0 lg:opacity-100 lg:hidden lg:group-hover:block bg-white lg:bg-transparent"
+                                         id="sub-menu-5">
+                                        <div class="lg:rounded-lg lg:shadow-lg lg:ring-1 lg:ring-black lg:ring-opacity-5 text-lg lg:text-sm relative bg-white flex lg:block font-normal text-neutral-6000 hover:text-neutral-700">
+                                            <button class="p-2.5 flex w-full border-b border-b-neutral-200 text-neutral-700 gap-4 focus:outline-none items-center justify-start navbar-back absolute top-0 left-0 lg:hidden">
+                                                <svg fill="currentColor" viewBox="0 0 20 20"
+                                                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+                                                     class="w-8 h-8">
+                                                    <path clip-rule="evenodd" fill-rule="evenodd"
+                                                          d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"></path>
+                                                </svg>
+                                                <span class="text-lg">Back</span>
+                                            </button>
+                                            <ul class="py-1 grid space-y-1 mt-12 lg:mt-0 w-full lg:w-auto max-h-[calc(100vh-7rem)] pb-16 lg:pb-1 overflow-y-auto whitespace-normal">
+                                                                                                    <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/information"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Information                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Travelling by train in the Netherlands: general information                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/information/passenger-rights-train"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Passenger rights                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Delayed or not reached your destination? Check your passenger rights                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                        <li class="px-2 border-b border-b-neutral-200 last:border-b-0 pb-1">
+                                                                                                                    <a href="/en/information/customer-service"
+                                                               class="block py-3 px-4 rounded-lg hover:bg-sky-50 hover:text-sky-600">
+                                                                <div class="font-semibold pb-0.5">
+                                                                    Customer service                                                                </div>
+                                                                <div class="text-sm font-light text-slate-700 leading-5">
+                                                                    Questions or complaints? Contact the customer service of your train company                                                                </div>
+                                                            </a>
+                                                                                                            </li>
+                                                                                                </ul>
+                                        </div>
+                                    </div>
+                                </li>
+                                                                <li class="menu-item relative group w-full border-b border-b-neutral-200 lg:border-0">
+                                    <div class="h-20 flex-shrink-0 flex items-center w-full lg:w-auto">
+                                                                                    <a class="flex justify-between w-full cursor-pointer lg:w-auto lg:justify-start lg:inline-flex items-center text-base lg:text-sm font-medium text-slate-900 py-4 lg:py-2.5 px-4 xl:px-5 rounded-xl lg:rounded-full hover:text-sky-600 hover:bg-sky-50 transition-colors"
+                                               href="/en/about">
+                                                About                                            </a>
+                                                                                </div>
+                                </li>
+
+                                                    </ul>
+                </div>
+
+                <!-- Language switcher -->
+                <div class="flex items-center pl-1 mr-2 lg:mr-0 order-3">
+                        <button type="button" data-dropdown-toggle="language-dropdown-menu"
+            aria-label="Switch language"
+            class="inline-flex items-center justify-center p-2 text-sm text-gray-500 rounded-lg cursor-pointer hover:text-gray-900 hover:bg-gray-100 dark:hover:bg-gray-700 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-gray-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                 class="h-5 w-5 rounded-full lg:mr-2" aria-hidden="true">
+                <path fill="#012169" d="M0 0h512v512H0z"/>
+                <path fill="#FFF"
+                      d="M512 0v64L322 256l190 187v69h-67L254 324 68 512H0v-68l186-187L0 74V0h62l192 188L440 0z"/>
+                <path fill="#C8102E"
+                      d="m184 324 11 34L42 512H0v-3l184-185zm124-12 54 8 150 147v45L308 312zM512 0 320 196l-4-44L466 0h46zM0 1l193 189-59-8L0 49V1z"/>
+                <path fill="#FFF" d="M176 0v512h160V0H176zM0 176v160h512V176H0z"/>
+                <path fill="#C8102E" d="M0 208v96h512v-96H0zM208 0v512h96V0h-96z"/>
+            </svg>
+            <span class="hidden lg:inline">
+                EN
+            </span>
+                </button>
+
+    <!-- Dropdown -->
+    <div class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow dark:bg-gray-700"
+         id="language-dropdown-menu">
+        <ul class="py-1" role="none">
+            <li><a class="block px-4 py-3 lg:py-2 text-base lg:text-sm text-slate-700 hover:bg-sky-50" href="/open-data/treinstoringen"><div class="inline-flex items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="h-3.5 w-3.5 rounded-full mr-2" aria-hidden="true">
+                            <path fill="#21468b" d="M0 0h512v512H0z"/>
+                            <path fill="#fff" d="M0 0h512v341.3H0z"/>
+                            <path fill="#ae1c28" d="M0 0h512v170.7H0z"/>
+                        </svg> Nederlands</div></a></li><li><a class="block px-4 py-3 lg:py-2 text-base lg:text-sm text-slate-700 hover:bg-sky-50" href="/en/open-data/disruptions"><div class="inline-flex items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                             class="h-3.5 w-3.5 rounded-full mr-2" aria-hidden="true">
+                            <path fill="#012169" d="M0 0h512v512H0z"/>
+                            <path fill="#FFF"
+                                  d="M512 0v64L322 256l190 187v69h-67L254 324 68 512H0v-68l186-187L0 74V0h62l192 188L440 0z"/>
+                            <path fill="#C8102E"
+                                  d="m184 324 11 34L42 512H0v-3l184-185zm124-12 54 8 150 147v45L308 312zM512 0 320 196l-4-44L466 0h46zM0 1l193 189-59-8L0 49V1z"/>
+                            <path fill="#FFF" d="M176 0v512h160V0H176zM0 176v160h512V176H0z"/>
+                            <path fill="#C8102E" d="M0 208v96h512v-96H0zM208 0v512h96V0h-96z"/>
+                        </svg> English</div></a></li>        </ul>
+    </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+        
+        <div id="attention-bar" class="attention-bar">
+                                    <div class="bg-amber-300">
+                            <div class="container max-w-screen-xl mx-auto py-3 px-4 flex">
+                                <svg class="w-8 h-6 md:w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                          d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div class="ml-2">
+                                    <a class="font-bold hover:underline"href="/en/service-messages/37584-wednesday-september-9-nationwide-public-transit-strike">Wednesday, September 9: Nationwide public transit strike</a>                                </div>
+                            </div>
+                        </div>
+                                </div>
+
+        <!-- Breadcrumbs -->
+                    <nav class="flex" aria-label="Breadcrumbs">
+                <div class="container max-w-screen-xl mx-auto my-4 px-4">
+                    <ol class="inline-flex items-center space-x-1 md:space-x-1">
+                        <li class="inline-flex items-center">
+                            <a href="/en" title="Home"
+                               class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-gray-900">
+                                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path>
+                                </svg>
+                            </a>
+                        </li>
+                                                    <li class="">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd"
+                                              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                              clip-rule="evenodd"></path>
+                                    </svg>
+
+                                    <a class="ml-1 text-sm font-medium text-gray-700 hover:text-gray-900 md:ml-2" href="/en/open-data">Open data</a>                                </div>
+                            </li>
+                                                        <li class="hidden md:inline-flex">
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd"
+                                              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                              clip-rule="evenodd"></path>
+                                    </svg>
+
+                                                                            <span class="ml-1 text-sm font-medium text-gray-500 md:ml-2">Disruptions</span>                                </div>
+                            </li>
+                                                </ol>
+                </div>
+            </nav>
+
+                </header>
+
+    <main class="grow">
+        
+<div class="container max-w-screen-xl mx-auto mt-6 px-4 mb-6">
+    <h1 class="mb-4 text-2xl font-extrabold tracking-tight leading-none text-gray-900 md:text-3xl lg:text-4xl">
+        Open data about train disruptions    </h1>
+
+    <p class="mb-8">
+        Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.    </p>
+
+    <p class="mb-2 font-medium">
+        Go to:    </p>
+
+    <ul class="mb-4 list-disc text-gray-400 pl-8">
+        <li class="mb-2">
+            <a href="#description" class="font-medium text-sky-600 hover:underline">
+                Description of the data            </a>
+        </li>
+        <li class="mb-2">
+            <a href="#downloads" class="font-medium text-sky-600 hover:underline">
+                Downloads            </a>
+        </li>
+        <li class="mb-2">
+            <a href="#license" class="font-medium text-sky-600 hover:underline">
+                License and attribution            </a>
+        </li>
+        <li class="mb-2">
+            <a href="#related" class="font-medium text-sky-600 hover:underline">
+                Related data            </a>
+        </li>
+    </ul>
+
+    <div class="hidden lg:block mb-8">
+        <div class="r89-desktop-billboard-atf"></div>
+    </div>
+</div>
+
+<div class="lg:hidden">
+    <div class="r89-mobile-billboard-top"></div>
+</div>
+
+<div class="container max-w-screen-xl mx-auto mt-6 px-4 mb-6">
+    <h2 id="description"
+        class="mb-4 text-xl font-extrabold tracking-tight leading-none text-gray-900 md:text-2xl lg:text-3xl">
+        Description of the data    </h2>
+
+    <p class="mb-4">
+        When you use this dataset, it is important to realize that this data is about disruptions which have been communicated by NS.        Not every train that is delayed or cancelled is communicated by NS as a disruption; the rule of thumb that NS uses is that a disruption is communicated when multiple trains are delayed or cancelled (i.e. a major impact of the train service).    </p>
+
+    <p class="mb-4">
+        It is also important to realize that since 2017, more disruptions have been communicated, because NS introduced a new system which allowed them to announce disruptions more timely (which resulted in more disruptions with a short duration).        Comparing the number of disruptions from 2017 with the number of disruptions in the years before is therefore not possible (unless you account for the increase in short disruptions).    </p>
+
+    <p class="mb-4">
+        The source for the disruptions is always NS; the department for travel information at NS monitors the train service 24 hours a day to see if there are any disruptions.        The disruption messages in the open data are the same as the messages on the boards at the station, the station PA and on the Rijden de Treinen website and app.    </p>
+
+    <h3 class="text-xl md:text-2xl font-semibold mb-4 mt-8">
+        Columns    </h3>
+
+    <p class="mb-4">
+        This dataset contains the following columns:    </p>
+
+    <div class="max-w-xl">
+        <ul class="mb-8">
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            rdt_id        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Unique identifier        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        This is the ID that Rijden de Treinen uses for a disruption. When you open a disruption in the disruption archive, you can find the ID in the URL of the disruption page. For example, the ID for <a class="text-sky-600 font-medium hover:underline" href="/en/disruptions/12345" target="_blank">this disruption</a> between Amsterdam Zuid and Schiphol is 12345.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            ns_lines        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Affected lines (from disruption message)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        These are the lines linked to a disruption by NS. For the disruption in the example, this is Schiphol-Almere C./Hilversum/Utrecht C.    </div>
+
+            <div class="ml-12 mt-4 flex p-4 mb-4 text-sm text-gray-900 bg-amber-100 rounded-lg w-fit" role="alert">
+            <svg aria-hidden="true" class="flex-shrink-0 inline w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 20 20"
+                 xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd"
+                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z"
+                      clip-rule="evenodd"></path>
+            </svg>
+            <span class="sr-only">
+                Attention:            </span>
+            <div>
+                A problem with the lines in this column (when you want to analyze the data) is that they are not standardized. This column is therefore less suitable for analysis. Use the <code>rdt_lines</code> column instead.            </div>
+        </div>
+        </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            rdt_lines        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Affected lines (linked by Rijden de Treinen)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        These are the lines linked to a disruption by Rijden de Treinen. This is always based on the list of lines of Rijden de Treinen, and the link is based on the stations where a disruption is located.<br><br>In the example, the disruption is between Amsterdam Zuid and Schiphol. Rijden de Treinen then links the lines Amersfoort-Schiphol, Lelystad-Schiphol and Utrecht-Schiphol. The lines are always linked in alphabetical order, separated by a comma.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            rdt_lines_id        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Line IDs of affected lines        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        These are the IDs of the lines linked to a disruption by Rijden de Treinen, separated by a comma.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            rdt_station_names        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Affected stations (linked by Rijden de Treinen)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        Based on the link with the lines, Rijden de Treinen also calculates which stations are affected by a disruption. In this column you can find the station names of the affected stations, separated by a comma.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            rdt_station_codes        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Station codes of affected stations        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        These are the codes (abbreviations) of the affected stations, separated by a comma. The station codes can be found in the <a class="text-sky-600 font-medium hover:underline" href="/en/open-data/stations">dataset with railway stations</a>.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            cause_nl        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Disruption cause (in Dutch)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        This is the cause of a disruption, in Dutch. When the cause of a disruption is changed by NS during a disruption, the last used cause is shown in this column.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            cause_en        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Disruption cause (in English)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The disruption cause translated into English.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            statistical_cause_nl        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Statistical disruption cause (in Dutch)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        For statistical purposes, Rijden de Treinen also keeps track of a <em>statistical cause</em>. When the cause of a disruptions is changed, information about the actual cause of a disruption is sometimes lost.<br><br>For example, sometimes a disruption cause is changed to the generic <em>an earlier disruption</em> or <em>repair works</em>. When a more descriptive disruption cause is available, this cause is stored as the <em>statistical cause</em>.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            statistical_cause_en        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Statistical disruption cause (in English)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The statistical disruption cause, but then translated into English.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            cause_group        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Disruption cause group        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The group in which the disruption is classified (in English). You can find the groups in the <a class="text-sky-600 font-medium hover:underline" href="/en/statistics/causes">list with disruption causes</a>.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            start_time        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Start time        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The time when the disruption started.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            end_time        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            End time        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The time when the disruption ended.    </div>
+
+    </li>
+
+            
+<li class="mb-8">
+    <div class="bg-pink-50 rounded-lg">
+        <code class="inline-block bg-pink-600 text-white text-xs font-semibold rounded-lg p-1.5 h-full">
+            duration_minutes        </code>
+
+        <div class="inline-block ml-2 text-pink-600 font-bold p-1.5">
+            Duration (in minutes)        </div>
+    </div>
+
+    <div class="text-sm mt-4 ml-12">
+        The duration of the disruption in minutes.    </div>
+
+    </li>
+        </ul>
+    </div>
+
+    <div class="lg:hidden -mx-4 mb-12">
+        <div class="r89-mobile-rectangle-mid mx-auto"></div>
+    </div>
+
+    <div class="hidden lg:block mb-8">
+        <div class="r89-desktop-billboard-btf"></div>
+    </div>
+
+    <h2 id="downloads"
+        class="mt-16 mb-4 text-xl font-extrabold tracking-tight leading-none text-gray-900 md:text-2xl lg:text-3xl">
+        Downloads    </h2>
+
+    <p class="mb-4">
+        The following datasets are available:    </p>
+
+    <ul class="mb-4 list-disc text-gray-400 pl-8">
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2011.csv">disruptions-2011.csv</a>                <span class="text-sm text-gray-700">
+                    (400.5 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2011.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2012.csv">disruptions-2012.csv</a>                <span class="text-sm text-gray-700">
+                    (464.1 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2012.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2013.csv">disruptions-2013.csv</a>                <span class="text-sm text-gray-700">
+                    (498.5 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2013.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2014.csv">disruptions-2014.csv</a>                <span class="text-sm text-gray-700">
+                    (530.6 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2014.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2015.csv">disruptions-2015.csv</a>                <span class="text-sm text-gray-700">
+                    (638.6 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2015.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2016.csv">disruptions-2016.csv</a>                <span class="text-sm text-gray-700">
+                    (659.2 KiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2016.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2017.csv">disruptions-2017.csv</a>                <span class="text-sm text-gray-700">
+                    (1.2 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2017.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2018.csv">disruptions-2018.csv</a>                <span class="text-sm text-gray-700">
+                    (1.5 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2018.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2019.csv">disruptions-2019.csv</a>                <span class="text-sm text-gray-700">
+                    (1.8 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2019.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2020.csv">disruptions-2020.csv</a>                <span class="text-sm text-gray-700">
+                    (1.3 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2020.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2021.csv">disruptions-2021.csv</a>                <span class="text-sm text-gray-700">
+                    (1.4 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2021.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2022.csv">disruptions-2022.csv</a>                <span class="text-sm text-gray-700">
+                    (1.6 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2022.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2023.csv">disruptions-2023.csv</a>                <span class="text-sm text-gray-700">
+                    (1.6 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2023.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2024.csv">disruptions-2024.csv</a>                <span class="text-sm text-gray-700">
+                    (1.8 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2024.                </div>
+            </li>
+                    <li class="mb-2">
+                <a class="text-sky-600 font-medium hover:underline" href="https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2025.csv">disruptions-2025.csv</a>                <span class="text-sm text-gray-700">
+                    (2.0 MiB)
+                </span>
+                <br>
+                <div class="text-gray-700">
+                    All train disruptions in 2025.                </div>
+            </li>
+            </ul>
+
+    <h2 id="license"
+        class="mt-16 mb-4 text-xl font-extrabold tracking-tight leading-none text-gray-900 md:text-2xl lg:text-3xl">
+        License and attribution    </h2>
+
+    <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="license"
+       target="_blank" class="mb-2 inline-block">
+        <img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0">
+    </a>
+
+    <p class="mb-4">
+        This dataset is released under the <a class="text-sky-600 font-medium hover:underline" href="https://creativecommons.org/licenses/by/4.0/deed.en" target="_blank">Creative Commons Attribution 4.0 license</a>.
+        This means that you can use the data for any purpose, as long as you mention Rijden de Treinen as the source.
+        If you have any questions about the data, please <a class="text-sky-600 font-medium hover:underline" href="/en/contact">contact us</a>.    </p>
+
+    <p class="mb-4">
+        The data is updated yearly.
+        For media outlets and professional users, it's possible to get a more up-to-date version of this dataset or a custom selection. Please <a class="text-sky-600 font-medium hover:underline" href="/en/contact">contact us</a> for more information.    </p>
+
+    <h2 id="related"
+        class="mt-16 mb-4 text-xl font-extrabold tracking-tight leading-none text-gray-900 md:text-2xl lg:text-3xl">
+        Related data    </h2>
+
+    <p class="mb-4">
+        Rijden de Treinen also offers <a class="text-sky-600 font-medium hover:underline" href="/en/open-data">open data</a> about:    </p>
+
+    <ul class="mb-4 list-disc text-gray-400 pl-8">
+        <li class="mb-2">
+            <a class="text-sky-600 font-medium hover:underline" href="/en/open-data/train-archive">Train archive</a>        </li>
+        <li class="mb-2">
+            <a class="text-sky-600 font-medium hover:underline" href="/en/open-data/stations">Railway stations</a>        </li>
+    </ul>
+</div>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Train disruptions in the Netherlands","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","url":"https://www.rijdendetreinen.nl/en/open-data/disruptions","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2011.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2012.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2013.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2014.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2015.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2016.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2017.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2018.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2019.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2020.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2021.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2022.csv","dateModified":"2023-09-05"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2023.csv","dateModified":"2024-02-22"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2024.csv","dateModified":"2025-03-09"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://opendata.rijdendetreinen.nl/public/disruptions/disruptions-2025.csv","dateModified":"2026-01-04"}],"hasPart":[{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2011","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2011-01-01/2011-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2012","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2012-01-01/2012-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2013","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2013-01-01/2013-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2014","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2014-01-01/2014-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2015","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2015-01-01/2015-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2016","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2016-01-01/2016-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2017","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2017-01-01/2017-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2018","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2018-01-01/2018-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2019","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2019-01-01/2019-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2020","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2020-01-01/2020-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2021","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2021-01-01/2021-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2022","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2022-01-01/2022-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2023","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2023-01-01/2023-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2024","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2024-01-01/2024-12-31","spatialCoverage":"The Netherlands"},{"@type":"Dataset","name":"Train disruptions in the Netherlands in 2025","description":"Rijden de Treinen collects all train disruptions since 2011 in the archive with train disruptions. Do you want to use this data for research purposes, a journalistic report, an innovative application or a study assignment? Then you can download this data for free as open data.","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Rijden de Treinen","url":"https://www.rijdendetreinen.nl/"},"temporalCoverage":"2025-01-01/2025-12-31","spatialCoverage":"The Netherlands"}],"isAccessibleForFree":true,"temporalCoverage":"2011-01-01/...","spatialCoverage":"The Netherlands"}</script>
+    </main>
+
+    <!-- footer -->
+    
+<footer class="bg-sky-100 mt-12 border-t border-t-sky-200 print:hidden">
+    <div class="container max-w-screen-xl mx-auto px-4">
+        <div class="grid grid-cols-2 gap-8 pb-4 pt-6 md:py-8 md:grid-cols-4">
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-sky-800 uppercase">
+                    Real-time travel information                </h2>
+                <ul class="text-sky-800">
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/app">Mobile app</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/departures">Departures</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/disruptions">Disruptions</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/engineering-works">Engineering works</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/departures">Departures</a>                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-sky-800 uppercase">
+                    Plan your trip                </h2>
+                <ul class="text-sky-800">
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/journey-planner">Journey planner</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/international">International trains</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/engineering-works/upcoming">Upcoming engineering works</a>                    </li>
+                    <li class="mb-3">
+                        <a class="hover:underline" href="/en/tickets">Train tickets</a>                    </li>
+                                    </ul>
+            </div>
+            <div class="col-span-2">
+                <h2 class="mb-6 text-sm font-semibold text-sky-800 uppercase">
+                    <a class="hover:underline" href="/en/tickets/popular-destinations">Popular train destinations</a>                </h2>
+                <div class="grid grid-cols-2 gap-8">
+                    
+<ul class="text-sky-800">
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/international/train-belgium-netherlands">Belgium to the Netherlands</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/international/train-germany-netherlands">Germany to the Netherlands</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/international/train-france-netherlands">France to the Netherlands</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/international/train-london-amsterdam">Eurostar London - Amsterdam</a>    </li>
+</ul>
+<ul class="text-sky-800">
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/tickets/brussel-centraal/den-haag-centraal">Brussels - The Hague</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/tickets/berlin-hbf/amsterdam-centraal">Berlin - Amsterdam</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/tickets/munchen-hbf/amsterdam-centraal">Munich - Amsterdam</a>    </li>
+    <li class="mb-3">
+        <a class="hover:underline" href="/en/tickets/frankfurt-m-hbf/amsterdam-centraal">Frankfurt - Amsterdam</a>    </li>
+</ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="py-6 px-4 bg-sky-900 pb-32 lg:pb-6">
+        <div class="container max-w-screen-xl mx-auto px-4">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="text-sm text-gray-50">
+                    <div>
+                        © 2010–2026                        <a href="https://www.rijdendetreinen.nl/" class="font-semibold hover:underline">
+                            Rijden de Treinen
+                        </a>
+                    </div>
+                    <div class="mt-0.5">
+                        <a class="hover:underline" href="/en/about">About</a>                        &bull;
+                        <a class="hover:underline" href="/en/open-data">Open data</a>                        &bull;
+                        <a class="hover:underline" href="/en/privacy">Privacy</a>                        &bull;
+                        <a class="hover:underline" href="#" onclick="__cmp('showScreen'); return false">
+                            Cookie preferences                        </a>
+                    </div>
+                </div>
+
+                <div class="flex mt-4 space-x-6 sm:justify-center md:mt-0">
+                    <a rel="me" href="https://twitter.com/rijdendetreinen" target="_blank"
+                       title="Twitter"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/>
+                        </svg>
+                        <span class="sr-only">Twitter @rijdendetreinen</span>
+                    </a>
+                    <a rel="me" href="https://facebook.com/rijdendetreinen" target="_blank"
+                       title="Facebook"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd"
+                                  d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                  clip-rule="evenodd"/>
+                        </svg>
+                        <span class="sr-only">Facebook rijdendetreinen</span>
+                    </a>
+                                        <a rel="me" href="https://bsky.app/profile/english.rijdendetreinen.nl" target="_blank"
+                       title="Bluesky"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg fill="currentColor" viewBox="0 0 64 57" class="w-5 h-4 mt-0.5"><path d="M13.9 3.8A75.1 75.1 0 0 1 32 26.6v15.8c0-.3-.1 0-.4.9-1.5 4.5-7.4 21.8-21 8-7-7.4-3.8-14.7 9.2-17-7.4 1.4-15.7-.7-18-9A193 193 0 0 1 0 6.6C0-3.3 8.6-.1 13.9 3.9Zm36.2 0A75.1 75.1 0 0 0 32 26.6v15.8c0-.3.1 0 .4.9 1.5 4.5 7.4 21.8 21 8 7-7.4 3.8-14.7-9.2-17 7.4 1.4 15.7-.7 18-9A193 193 0 0 0 64 6.6c0-9.8-8.6-6.7-13.9-2.7Z"/></svg>
+                        <span class="sr-only">Bluesky @english.rijdendetreinen.nl</span>
+                    </a>
+                    <a rel="me" href="https://www.threads.net/@rijdendetreinen" target="_blank"
+                       title="Threads"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-5 h-4 mt-0.5"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg>
+                        <span class="sr-only">Threads @rijdendetreinen</span>
+                    </a>
+                    <a rel="me" href="https://mastodon.nl/@rijdendetreinen" target="_blank"
+                       title="Mastodon"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg class="w-5 h-4 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                             fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M11.19 12.195c2.016-.24 3.77-1.475 3.99-2.603.348-1.778.32-4.339.32-4.339 0-3.47-2.286-4.488-2.286-4.488C12.062.238 10.083.017 8.027 0h-.05C5.92.017 3.942.238 2.79.765c0 0-2.285 1.017-2.285 4.488l-.002.662c-.004.64-.007 1.35.011 2.091.083 3.394.626 6.74 3.78 7.57 1.454.383 2.703.463 3.709.408 1.823-.1 2.847-.647 2.847-.647l-.06-1.317s-1.303.41-2.767.36c-1.45-.05-2.98-.156-3.215-1.928a3.614 3.614 0 0 1-.033-.496s1.424.346 3.228.428c1.103.05 2.137-.064 3.188-.189zm1.613-2.47H11.13v-4.08c0-.859-.364-1.295-1.091-1.295-.804 0-1.207.517-1.207 1.541v2.233H7.168V5.89c0-1.024-.403-1.541-1.207-1.541-.727 0-1.091.436-1.091 1.296v4.079H3.197V5.522c0-.859.22-1.541.66-2.046.456-.505 1.052-.764 1.793-.764.856 0 1.504.328 1.933.983L8 4.39l.417-.695c.429-.655 1.077-.983 1.934-.983.74 0 1.336.259 1.791.764.442.505.661 1.187.661 2.046v4.203z"></path>
+                        </svg>
+                        <span class="sr-only">Mastodon @rijdendetreinen@mastodon.nl</span>
+                    </a>
+                    <a rel="me" href="https://github.com/rijdendetreinen/" target="_blank"
+                       title="GitHub"
+                       class="text-sky-200 hover:text-sky-100">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd"
+                                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                  clip-rule="evenodd"/>
+                        </svg>
+                        <span class="sr-only">GitHub rijdendetreinen</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</div>
+
+<script type="application/ld+json">[{"@context":"http:\/\/schema.org","@type":"WebSite","name":"Rijden de Treinen","url":"https:\/\/www.rijdendetreinen.nl\/"},{"@context":"http:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https:\/\/www.rijdendetreinen.nl\/en\/open-data","name":"Open data"},{"@type":"ListItem","position":2,"item":"https:\/\/www.rijdendetreinen.nl\/en\/open-data\/disruptions","name":"Disruptions"}]}]</script>
+<script type="module" src="/dist/assets/app-BqiJ9F1n.js" crossorigin onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;app.ts&#039;}});document.dispatchEvent(e);"></script></body>
+</html>

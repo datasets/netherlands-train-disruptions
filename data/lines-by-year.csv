@@ -1,0 +1,1590 @@
+year,line,disruptions,median_minutes
+2011,'s-Hertogenbosch - Eindhoven,38,108
+2011,'s-Hertogenbosch - Nijmegen,22,175.5
+2011,'s-Hertogenbosch - Tilburg,31,115
+2011,'s-Hertogenbosch - Utrecht Centraal,53,100
+2011,Aachen Hbf - Heerlen,6,78
+2011,Alkmaar - Amsterdam Centraal,32,95
+2011,Alkmaar - Den Helder,19,95
+2011,Alkmaar - Hoorn,7,126
+2011,Almelo - Deventer,21,140
+2011,Almelo - Hengelo,22,102
+2011,Almelo - Mariënberg,8,60
+2011,Almelo - Zwolle,28,108
+2011,Almere Oostvaarders - Utrecht Centraal,47,130
+2011,Alphen a/d Rijn - Gouda,14,123
+2011,Amersfoort - Amsterdam Centraal,49,142
+2011,Amersfoort - Apeldoorn,30,134
+2011,Amersfoort - Ede-Wageningen,30,124
+2011,Amersfoort - Schiphol Airport,62,115.5
+2011,Amersfoort - Utrecht Centraal,40,134
+2011,Amersfoort - Zwolle,56,133
+2011,Amsterdam Centraal - Haarlem,19,125
+2011,Amsterdam Centraal - Hoorn,31,142
+2011,Amsterdam Centraal - Lelystad Centrum,29,136
+2011,Amsterdam Centraal - Schiphol Airport,57,110
+2011,Amsterdam Centraal - Utrecht Centraal,40,109
+2011,Amsterdam Centraal - Woerden,16,88
+2011,Antwerpen-Centraal - Roosendaal,6,382
+2011,Apeldoorn - Deventer,20,117.5
+2011,Apeldoorn - Zutphen,17,108
+2011,Arnhem Centraal - Frankfurt (M) Hbf,20,94
+2011,Arnhem Centraal - Nijmegen,45,124
+2011,Arnhem Centraal - Tiel,17,104
+2011,Arnhem Centraal - Utrecht Centraal,75,135
+2011,Arnhem Centraal - Winterswijk,99,105
+2011,Arnhem Centraal - Zutphen,31,84
+2011,Baarn - Utrecht Centraal,15,120
+2011,Berlin Ostbahnhof - Hengelo,14,177
+2011,Breda - Dordrecht,40,138
+2011,Breda - Roosendaal,29,136
+2011,Breda - Rotterdam Centraal (HSL),8,93.5
+2011,Breda - Tilburg,36,125
+2011,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),1,14
+2011,Delfzijl - Groningen,17,100
+2011,Den Haag Centraal - Den Haag HS,19,140
+2011,Den Haag Centraal - Leiden Centraal,12,80.5
+2011,Den Haag Centraal - Utrecht Centraal,43,100
+2011,Den Haag HS - Leiden Centraal,12,145
+2011,Den Haag HS - Rotterdam Centraal,60,148.5
+2011,Deventer - Zutphen,8,209
+2011,Deventer - Zwolle,14,73
+2011,Dordrecht - Geldermalsen,46,118
+2011,Dordrecht - Roosendaal,35,152
+2011,Dordrecht - Rotterdam Centraal,55,140
+2011,Dortmund Hbf - Enschede,1,395
+2011,Eindhoven - Roermond,21,130
+2011,Eindhoven - Tilburg,28,124.5
+2011,Eindhoven - Venlo,44,137
+2011,Emmen - Zwolle,22,117
+2011,Enkhuizen - Hoorn,11,174
+2011,Enschede - Gronau (Westf.),1,395
+2011,Enschede - Hengelo,15,102
+2011,Enschede - Münster (Westf.) Hbf,1,395
+2011,Groningen - Bad Nieuweschans,23,88
+2011,Groningen - Eemshaven,23,124
+2011,Groningen - Leer (Ostfriesland),24,90
+2011,Groningen - Leeuwarden,20,70
+2011,Groningen - Veendam,5,92
+2011,Groningen - Zwolle,32,168
+2011,Haarlem - Leiden Centraal,24,119
+2011,Haarlem - Uitgeest,12,83
+2011,Haarlem - Zandvoort aan Zee,5,136
+2011,Hamm (Westf.) - Venlo,23,366
+2011,Harlingen Haven - Leeuwarden,9,70
+2011,Heerlen - Kerkrade Centrum,10,79
+2011,Heerlen - Maastricht,19,96
+2011,Heerlen - Sittard,14,112
+2011,Hengelo - Oldenzaal,11,192
+2011,Hengelo - Zutphen,15,110
+2011,Hilversum - Utrecht Centraal,20,125
+2011,Hoek van Holland Strand - Rotterdam Centraal,24,106
+2011,Kampen - Zwolle,13,74
+2011,Leeuwarden - Stavoren,19,102
+2011,Leeuwarden - Zwolle,27,165
+2011,Leiden Centraal - Schiphol Airport,48,110
+2011,Leiden Centraal - Utrecht Centraal,45,136
+2011,Lelystad Centrum - Schiphol Airport,65,115
+2011,Lelystad Centrum - Zwolle,4,119
+2011,Liège-Guillemins - Maastricht,23,160
+2011,Maastricht - Maastricht Randwyck,17,200
+2011,Maastricht - Sittard,9,122
+2011,Nijmegen - Venlo,40,93
+2011,Paris-Nord - Rotterdam Centraal (HSL),1,14
+2011,Rhenen - Utrecht Centraal,37,120
+2011,Roermond - Sittard,11,175
+2011,Roermond - Venlo,13,88
+2011,Roosendaal - Vlissingen,21,162
+2011,Rotterdam Centraal - Schiphol Airport (HSL),25,100
+2011,Rotterdam Centraal - Utrecht Centraal,49,100
+2011,Schiphol Airport - Utrecht Centraal,72,110
+2011,Schiphol Airport - Zaandam,22,118
+2011,Tiel - Utrecht Centraal,17,120
+2011,Utrecht Centraal - Utrecht Maliebaan,4,190
+2011,Winterswijk - Zutphen,22,100
+2012,'s-Hertogenbosch - Eindhoven,51,96
+2012,'s-Hertogenbosch - Nijmegen,43,74
+2012,'s-Hertogenbosch - Tilburg,17,74
+2012,'s-Hertogenbosch - Utrecht Centraal,51,94
+2012,Aachen Hbf - Heerlen,4,55
+2012,Alkmaar - Amsterdam Centraal,44,87
+2012,Alkmaar - Den Helder,25,83
+2012,Alkmaar - Hoorn,21,66
+2012,Almelo - Deventer,17,84
+2012,Almelo - Hengelo,15,77
+2012,Almelo - Mariënberg,8,85.5
+2012,Almelo - Zwolle,21,99
+2012,Almere Oostvaarders - Utrecht Centraal,55,93
+2012,Alphen a/d Rijn - Gouda,14,127
+2012,Amersfoort - Amsterdam Centraal,44,77
+2012,Amersfoort - Apeldoorn,31,76
+2012,Amersfoort - Ede-Wageningen,38,125.5
+2012,Amersfoort - Schiphol Airport,95,64
+2012,Amersfoort - Utrecht Centraal,53,136
+2012,Amersfoort - Zwolle,39,124
+2012,Amsterdam Centraal - Haarlem,28,95
+2012,Amsterdam Centraal - Hoorn,25,86
+2012,Amsterdam Centraal - Lelystad Centrum,41,129
+2012,Amsterdam Centraal - Schiphol Airport,131,92
+2012,Amsterdam Centraal - Utrecht Centraal,40,150
+2012,Amsterdam Centraal - Woerden,20,127
+2012,Antwerpen-Centraal - Roosendaal,6,140
+2012,Apeldoorn - Deventer,32,70
+2012,Apeldoorn - Zutphen,24,80.5
+2012,Arnhem Centraal - Frankfurt (M) Hbf,11,74
+2012,Arnhem Centraal - Nijmegen,35,90
+2012,Arnhem Centraal - Tiel,25,114
+2012,Arnhem Centraal - Utrecht Centraal,60,120
+2012,Arnhem Centraal - Winterswijk,75,97
+2012,Arnhem Centraal - Zutphen,35,79
+2012,Baarn - Utrecht Centraal,22,70.5
+2012,Berlin Ostbahnhof - Hengelo,9,72
+2012,Breda - Dordrecht,29,126
+2012,Breda - Roosendaal,20,121.5
+2012,Breda - Rotterdam Centraal (HSL),45,117
+2012,Breda - Tilburg,34,123.5
+2012,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),4,329
+2012,Delfzijl - Groningen,16,80
+2012,Den Haag Centraal - Den Haag HS,27,123
+2012,Den Haag Centraal - Leiden Centraal,37,108
+2012,Den Haag Centraal - Utrecht Centraal,73,140
+2012,Den Haag HS - Leiden Centraal,19,100
+2012,Den Haag HS - Rotterdam Centraal,56,81
+2012,Deventer - Zutphen,16,115.5
+2012,Deventer - Zwolle,17,102
+2012,Dordrecht - Geldermalsen,71,120
+2012,Dordrecht - Roosendaal,23,102
+2012,Dordrecht - Rotterdam Centraal,47,88
+2012,Dortmund Hbf - Enschede,3,135
+2012,Eindhoven - Roermond,34,102.5
+2012,Eindhoven - Tilburg,24,148.5
+2012,Eindhoven - Venlo,44,90.5
+2012,Emmen - Zwolle,28,56
+2012,Enkhuizen - Hoorn,7,96
+2012,Enschede - Gronau (Westf.),3,135
+2012,Enschede - Hengelo,21,68
+2012,Enschede - Münster (Westf.) Hbf,3,135
+2012,Groningen - Bad Nieuweschans,13,101
+2012,Groningen - Eemshaven,18,88.5
+2012,Groningen - Leer (Ostfriesland),19,111
+2012,Groningen - Leeuwarden,14,109
+2012,Groningen - Veendam,8,99
+2012,Groningen - Zwolle,32,100
+2012,Haarlem - Leiden Centraal,30,105
+2012,Haarlem - Uitgeest,18,67.5
+2012,Haarlem - Zandvoort aan Zee,6,93.5
+2012,Hamm (Westf.) - Venlo,11,90
+2012,Harlingen Haven - Leeuwarden,10,64
+2012,Heerlen - Kerkrade Centrum,10,85
+2012,Heerlen - Maastricht,36,171
+2012,Heerlen - Sittard,14,58.5
+2012,Hengelo - Oldenzaal,7,72
+2012,Hengelo - Zutphen,22,58.5
+2012,Hilversum - Utrecht Centraal,28,91.5
+2012,Hoek van Holland Strand - Rotterdam Centraal,30,112
+2012,Kampen - Zwolle,7,52
+2012,Leeuwarden - Stavoren,7,73
+2012,Leeuwarden - Zwolle,30,74.5
+2012,Leiden Centraal - Schiphol Airport,104,70
+2012,Leiden Centraal - Utrecht Centraal,71,122
+2012,Lelystad Centrum - Schiphol Airport,95,76
+2012,Lelystad Centrum - Zwolle,3,156
+2012,Liège-Guillemins - Maastricht,11,260
+2012,Maastricht - Maastricht Randwyck,8,258
+2012,Maastricht - Sittard,21,118
+2012,Nijmegen - Venlo,30,68.5
+2012,Paris-Nord - Rotterdam Centraal (HSL),4,329
+2012,Rhenen - Utrecht Centraal,36,136
+2012,Roermond - Sittard,15,78
+2012,Roermond - Venlo,16,37.5
+2012,Roosendaal - Vlissingen,22,119
+2012,Rotterdam Centraal - Schiphol Airport (HSL),88,77
+2012,Rotterdam Centraal - Utrecht Centraal,87,123
+2012,Schiphol Airport - Utrecht Centraal,130,99
+2012,Schiphol Airport - Zaandam,55,51
+2012,Tiel - Utrecht Centraal,23,120
+2012,Utrecht Centraal - Utrecht Maliebaan,7,170
+2012,Winterswijk - Zutphen,37,127
+2013,'s-Hertogenbosch - Eindhoven,40,71.5
+2013,'s-Hertogenbosch - Nijmegen,55,76
+2013,'s-Hertogenbosch - Tilburg,38,68.5
+2013,'s-Hertogenbosch - Utrecht Centraal,55,78
+2013,Aachen Hbf - Heerlen,10,91
+2013,Alkmaar - Amsterdam Centraal,42,86
+2013,Alkmaar - Den Helder,16,58
+2013,Alkmaar - Hoorn,21,58
+2013,Almelo - Deventer,34,68.5
+2013,Almelo - Hengelo,23,179
+2013,Almelo - Mariënberg,17,137
+2013,Almelo - Zwolle,27,77
+2013,Almere Oostvaarders - Utrecht Centraal,66,94.5
+2013,Alphen a/d Rijn - Gouda,26,111
+2013,Amersfoort - Amsterdam Centraal,51,95
+2013,Amersfoort - Apeldoorn,27,142
+2013,Amersfoort - Ede-Wageningen,39,113
+2013,Amersfoort - Schiphol Airport,110,105
+2013,Amersfoort - Utrecht Centraal,38,136
+2013,Amersfoort - Zwolle,55,112
+2013,Amsterdam Centraal - Haarlem,16,96.5
+2013,Amsterdam Centraal - Hoorn,23,124
+2013,Amsterdam Centraal - Lelystad Centrum,41,78
+2013,Amsterdam Centraal - Schiphol Airport,51,73
+2013,Amsterdam Centraal - Utrecht Centraal,31,91
+2013,Amsterdam Centraal - Woerden,19,109
+2013,Antwerpen-Centraal - Roosendaal,6,146
+2013,Apeldoorn - Deventer,27,92
+2013,Apeldoorn - Zutphen,15,87
+2013,Arnhem Centraal - Frankfurt (M) Hbf,12,69
+2013,Arnhem Centraal - Nijmegen,48,88.5
+2013,Arnhem Centraal - Tiel,20,63
+2013,Arnhem Centraal - Utrecht Centraal,55,66
+2013,Arnhem Centraal - Winterswijk,81,92
+2013,Arnhem Centraal - Zutphen,35,53
+2013,Baarn - Utrecht Centraal,28,82
+2013,Berlin Ostbahnhof - Hengelo,22,256.5
+2013,Breda - Dordrecht,33,94
+2013,Breda - Roosendaal,19,127
+2013,Breda - Rotterdam Centraal (HSL),22,129
+2013,Breda - Tilburg,44,115
+2013,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),5,166
+2013,Delfzijl - Groningen,14,69
+2013,Den Haag Centraal - Den Haag HS,32,105
+2013,Den Haag Centraal - Leiden Centraal,29,104
+2013,Den Haag Centraal - Utrecht Centraal,84,96.5
+2013,Den Haag HS - Leiden Centraal,9,83
+2013,Den Haag HS - Rotterdam Centraal,84,109
+2013,Deventer - Zutphen,15,55
+2013,Deventer - Zwolle,22,59
+2013,Dordrecht - Geldermalsen,42,106.5
+2013,Dordrecht - Roosendaal,19,66
+2013,Dordrecht - Rotterdam Centraal,41,66
+2013,Dortmund Hbf - Enschede,3,274
+2013,Eindhoven - Roermond,34,61
+2013,Eindhoven - Tilburg,33,95
+2013,Eindhoven - Venlo,40,72.5
+2013,Emmen - Zwolle,37,77
+2013,Enkhuizen - Hoorn,16,114
+2013,Enschede - Gronau (Westf.),3,274
+2013,Enschede - Hengelo,29,73
+2013,Enschede - Münster (Westf.) Hbf,3,274
+2013,Groningen - Bad Nieuweschans,28,78.5
+2013,Groningen - Eemshaven,15,82
+2013,Groningen - Leer (Ostfriesland),31,71
+2013,Groningen - Leeuwarden,26,157.5
+2013,Groningen - Veendam,13,140
+2013,Groningen - Zwolle,56,112
+2013,Haarlem - Leiden Centraal,24,75
+2013,Haarlem - Uitgeest,20,67.5
+2013,Haarlem - Zandvoort aan Zee,9,175
+2013,Hamm (Westf.) - Venlo,13,59
+2013,Harlingen Haven - Leeuwarden,12,89
+2013,Heerlen - Kerkrade Centrum,11,110
+2013,Heerlen - Maastricht,26,69
+2013,Heerlen - Sittard,15,65
+2013,Hengelo - Oldenzaal,15,183
+2013,Hengelo - Zutphen,30,69
+2013,Hilversum - Utrecht Centraal,29,102
+2013,Hoek van Holland Strand - Rotterdam Centraal,48,126.5
+2013,Kampen - Zwolle,11,72
+2013,Leeuwarden - Stavoren,16,126.5
+2013,Leeuwarden - Zwolle,53,116
+2013,Leiden Centraal - Schiphol Airport,58,88.5
+2013,Leiden Centraal - Utrecht Centraal,63,116
+2013,Lelystad Centrum - Schiphol Airport,90,93.5
+2013,Lelystad Centrum - Zwolle,19,103
+2013,Liège-Guillemins - Maastricht,10,105
+2013,Maastricht - Maastricht Randwyck,9,94
+2013,Maastricht - Sittard,14,68.5
+2013,Nijmegen - Venlo,35,75
+2013,Paris-Nord - Rotterdam Centraal (HSL),5,166
+2013,Rhenen - Utrecht Centraal,33,66
+2013,Roermond - Sittard,18,61
+2013,Roermond - Venlo,23,47
+2013,Roosendaal - Vlissingen,15,127
+2013,Rotterdam Centraal - Schiphol Airport (HSL),38,87
+2013,Rotterdam Centraal - Utrecht Centraal,91,119
+2013,Schiphol Airport - Utrecht Centraal,96,93.5
+2013,Schiphol Airport - Zaandam,43,68
+2013,Tiel - Utrecht Centraal,21,98
+2013,Utrecht Centraal - Utrecht Maliebaan,4,86
+2013,Winterswijk - Zutphen,24,84
+2014,'s-Hertogenbosch - Eindhoven,47,82
+2014,'s-Hertogenbosch - Nijmegen,48,76.5
+2014,'s-Hertogenbosch - Tilburg,46,83
+2014,'s-Hertogenbosch - Utrecht Centraal,68,96
+2014,Aachen Hbf - Heerlen,7,147
+2014,Alkmaar - Amsterdam Centraal,42,68
+2014,Alkmaar - Den Helder,26,121
+2014,Alkmaar - Hoorn,13,70
+2014,Almelo - Deventer,34,74.5
+2014,Almelo - Hengelo,24,63
+2014,Almelo - Mariënberg,28,100.5
+2014,Almelo - Zwolle,29,97
+2014,Almere Oostvaarders - Utrecht Centraal,43,72
+2014,Alphen a/d Rijn - Gouda,17,136
+2014,Amersfoort - Amsterdam Centraal,37,67
+2014,Amersfoort - Apeldoorn,18,85
+2014,Amersfoort - Ede-Wageningen,38,68
+2014,Amersfoort - Schiphol Airport,90,94
+2014,Amersfoort - Utrecht Centraal,44,70.5
+2014,Amersfoort - Zwolle,40,90.5
+2014,Amsterdam Centraal - Haarlem,12,127
+2014,Amsterdam Centraal - Hoorn,26,103.5
+2014,Amsterdam Centraal - Lelystad Centrum,33,76
+2014,Amsterdam Centraal - Schiphol Airport,38,98.5
+2014,Amsterdam Centraal - Utrecht Centraal,37,117
+2014,Amsterdam Centraal - Woerden,15,152
+2014,Antwerpen-Centraal - Roosendaal,3,137
+2014,Apeldoorn - Deventer,30,64.5
+2014,Apeldoorn - Zutphen,15,96
+2014,Arnhem Centraal - Frankfurt (M) Hbf,17,73
+2014,Arnhem Centraal - Nijmegen,36,82
+2014,Arnhem Centraal - Tiel,16,118
+2014,Arnhem Centraal - Utrecht Centraal,76,75.5
+2014,Arnhem Centraal - Winterswijk,61,76
+2014,Arnhem Centraal - Zutphen,35,60
+2014,Baarn - Utrecht Centraal,31,73
+2014,Berlin Ostbahnhof - Hengelo,6,126
+2014,Breda - Dordrecht,44,64
+2014,Breda - Roosendaal,31,101
+2014,Breda - Rotterdam Centraal (HSL),29,112
+2014,Breda - Tilburg,56,95
+2014,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),8,130
+2014,Delfzijl - Groningen,26,94
+2014,Den Haag Centraal - Den Haag HS,45,94
+2014,Den Haag Centraal - Leiden Centraal,26,110.5
+2014,Den Haag Centraal - Utrecht Centraal,96,101.5
+2014,Den Haag HS - Leiden Centraal,16,112.5
+2014,Den Haag HS - Rotterdam Centraal,62,107
+2014,Deventer - Zutphen,14,92
+2014,Deventer - Zwolle,11,42
+2014,Dordrecht - Geldermalsen,41,132
+2014,Dordrecht - Roosendaal,38,121.5
+2014,Dordrecht - Rotterdam Centraal,48,104
+2014,Dortmund Hbf - Enschede,1,140
+2014,Eindhoven - Roermond,53,76
+2014,Eindhoven - Tilburg,52,79.5
+2014,Eindhoven - Venlo,54,84
+2014,Emmen - Zwolle,34,104.5
+2014,Enkhuizen - Hoorn,10,73.5
+2014,Enschede - Gronau (Westf.),1,140
+2014,Enschede - Hengelo,28,67
+2014,Enschede - Münster (Westf.) Hbf,1,140
+2014,Groningen - Bad Nieuweschans,27,65
+2014,Groningen - Eemshaven,34,98.5
+2014,Groningen - Leer (Ostfriesland),32,72.5
+2014,Groningen - Leeuwarden,22,88
+2014,Groningen - Veendam,13,80
+2014,Groningen - Zwolle,57,121
+2014,Haarlem - Leiden Centraal,28,141
+2014,Haarlem - Uitgeest,16,85.5
+2014,Haarlem - Zandvoort aan Zee,12,84
+2014,Hamm (Westf.) - Venlo,15,92
+2014,Harlingen Haven - Leeuwarden,12,139
+2014,Heerlen - Kerkrade Centrum,11,123
+2014,Heerlen - Maastricht,18,92
+2014,Heerlen - Sittard,13,72
+2014,Hengelo - Oldenzaal,6,126
+2014,Hengelo - Zutphen,15,64
+2014,Hilversum - Utrecht Centraal,22,73
+2014,Hoek van Holland Strand - Rotterdam Centraal,79,143
+2014,Kampen - Zwolle,9,84
+2014,Leeuwarden - Stavoren,5,47
+2014,Leeuwarden - Zwolle,32,105
+2014,Leiden Centraal - Schiphol Airport,57,102
+2014,Leiden Centraal - Utrecht Centraal,73,89
+2014,Lelystad Centrum - Schiphol Airport,81,86
+2014,Lelystad Centrum - Zwolle,19,108
+2014,Liège-Guillemins - Maastricht,12,149.5
+2014,Maastricht - Maastricht Randwyck,9,156
+2014,Maastricht - Sittard,10,138
+2014,Nijmegen - Venlo,31,67
+2014,Paris-Nord - Rotterdam Centraal (HSL),8,130
+2014,Rhenen - Utrecht Centraal,49,81
+2014,Roermond - Sittard,21,113
+2014,Roermond - Venlo,33,91
+2014,Roosendaal - Vlissingen,33,132
+2014,Rotterdam Centraal - Schiphol Airport (HSL),22,73.5
+2014,Rotterdam Centraal - Utrecht Centraal,110,91.5
+2014,Schiphol Airport - Utrecht Centraal,96,102.5
+2014,Schiphol Airport - Zaandam,48,94
+2014,Tiel - Utrecht Centraal,26,48.5
+2014,Utrecht Centraal - Utrecht Maliebaan,4,188
+2014,Winterswijk - Zutphen,29,106
+2015,'s-Hertogenbosch - Eindhoven,39,104
+2015,'s-Hertogenbosch - Nijmegen,60,86
+2015,'s-Hertogenbosch - Tilburg,28,72.5
+2015,'s-Hertogenbosch - Utrecht Centraal,75,73
+2015,Aachen Hbf - Heerlen,9,104
+2015,Alkmaar - Amsterdam Centraal,52,51.5
+2015,Alkmaar - Den Helder,35,75
+2015,Alkmaar - Hoorn,24,63
+2015,Almelo - Deventer,23,61
+2015,Almelo - Hengelo,27,71
+2015,Almelo - Mariënberg,23,181
+2015,Almelo - Zwolle,29,70
+2015,Almere Oostvaarders - Utrecht Centraal,74,88
+2015,Alphen a/d Rijn - Gouda,31,98
+2015,Amersfoort - Amsterdam Centraal,56,68.5
+2015,Amersfoort - Apeldoorn,33,155
+2015,Amersfoort - Ede-Wageningen,55,102
+2015,Amersfoort - Schiphol Airport,160,68.5
+2015,Amersfoort - Utrecht Centraal,56,96.5
+2015,Amersfoort - Zwolle,51,65
+2015,Amsterdam Centraal - Haarlem,17,38
+2015,Amsterdam Centraal - Hoorn,28,71.5
+2015,Amsterdam Centraal - Lelystad Centrum,51,73
+2015,Amsterdam Centraal - Schiphol Airport,38,70.5
+2015,Amsterdam Centraal - Utrecht Centraal,66,121.5
+2015,Amsterdam Centraal - Woerden,24,55.5
+2015,Antwerpen-Centraal - Roosendaal,3,83
+2015,Apeldoorn - Deventer,35,128
+2015,Apeldoorn - Zutphen,12,57
+2015,Arnhem Centraal - Frankfurt (M) Hbf,35,51
+2015,Arnhem Centraal - Nijmegen,36,85.5
+2015,Arnhem Centraal - Tiel,7,29
+2015,Arnhem Centraal - Utrecht Centraal,87,90
+2015,Arnhem Centraal - Winterswijk,82,61.5
+2015,Arnhem Centraal - Zutphen,38,70.5
+2015,Baarn - Utrecht Centraal,30,69
+2015,Berlin Ostbahnhof - Hengelo,7,33
+2015,Breda - Dordrecht,69,79
+2015,Breda - Roosendaal,30,61.5
+2015,Breda - Rotterdam Centraal (HSL),59,94
+2015,Breda - Tilburg,72,53.5
+2015,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),6,61
+2015,Delfzijl - Groningen,18,67
+2015,Den Haag Centraal - Den Haag HS,51,50
+2015,Den Haag Centraal - Leiden Centraal,37,67
+2015,Den Haag Centraal - Utrecht Centraal,115,74
+2015,Den Haag HS - Leiden Centraal,26,59
+2015,Den Haag HS - Rotterdam Centraal,115,65
+2015,Deventer - Zutphen,18,109
+2015,Deventer - Zwolle,9,49
+2015,Dordrecht - Geldermalsen,41,72
+2015,Dordrecht - Roosendaal,52,80.5
+2015,Dordrecht - Rotterdam Centraal,65,70
+2015,Dortmund Hbf - Enschede,2,53.5
+2015,Eindhoven - Roermond,52,75.5
+2015,Eindhoven - Tilburg,39,104
+2015,Eindhoven - Venlo,69,107
+2015,Emmen - Zwolle,42,137
+2015,Enkhuizen - Hoorn,15,48
+2015,Enschede - Gronau (Westf.),2,53.5
+2015,Enschede - Hengelo,16,81
+2015,Enschede - Münster (Westf.) Hbf,2,53.5
+2015,Groningen - Bad Nieuweschans,24,93.5
+2015,Groningen - Eemshaven,20,76
+2015,Groningen - Leer (Ostfriesland),32,93.5
+2015,Groningen - Leeuwarden,16,103.5
+2015,Groningen - Veendam,11,58
+2015,Groningen - Zwolle,52,58.5
+2015,Haarlem - Leiden Centraal,32,109.5
+2015,Haarlem - Uitgeest,24,43.5
+2015,Haarlem - Zandvoort aan Zee,9,46
+2015,Hamm (Westf.) - Venlo,10,39.5
+2015,Harlingen Haven - Leeuwarden,14,90
+2015,Heerlen - Kerkrade Centrum,12,122.5
+2015,Heerlen - Maastricht,19,75
+2015,Heerlen - Sittard,16,63
+2015,Hengelo - Oldenzaal,7,33
+2015,Hengelo - Zutphen,25,94
+2015,Hilversum - Utrecht Centraal,30,109
+2015,Hoek van Holland Strand - Rotterdam Centraal,90,92.5
+2015,Kampen - Zwolle,9,92
+2015,Leeuwarden - Stavoren,16,70
+2015,Leeuwarden - Zwolle,40,72
+2015,Leiden Centraal - Schiphol Airport,91,74
+2015,Leiden Centraal - Utrecht Centraal,75,78
+2015,Lelystad Centrum - Schiphol Airport,130,61.5
+2015,Lelystad Centrum - Zwolle,17,76
+2015,Liège-Guillemins - Maastricht,14,102.5
+2015,Maastricht - Maastricht Randwyck,9,83
+2015,Maastricht - Sittard,21,133
+2015,Nijmegen - Venlo,40,74
+2015,Paris-Nord - Rotterdam Centraal (HSL),6,61
+2015,Rhenen - Utrecht Centraal,79,124
+2015,Roermond - Sittard,21,141
+2015,Roermond - Venlo,29,46
+2015,Roosendaal - Vlissingen,33,71
+2015,Rotterdam Centraal - Schiphol Airport (HSL),2,505.5
+2015,Rotterdam Centraal - Utrecht Centraal,119,88
+2015,Schiphol Airport - Utrecht Centraal,174,92.5
+2015,Schiphol Airport - Zaandam,41,61
+2015,Tiel - Utrecht Centraal,33,55
+2015,Utrecht Centraal - Utrecht Maliebaan,1,205
+2015,Winterswijk - Zutphen,26,147.5
+2016,'s-Hertogenbosch - Eindhoven,50,103
+2016,'s-Hertogenbosch - Nijmegen,53,41
+2016,'s-Hertogenbosch - Tilburg,30,115
+2016,'s-Hertogenbosch - Utrecht Centraal,79,95
+2016,Aachen Hbf - Heerlen,23,101
+2016,Alkmaar - Amsterdam Centraal,44,66
+2016,Alkmaar - Den Helder,17,39
+2016,Alkmaar - Hoorn,19,36
+2016,Almelo - Deventer,39,73
+2016,Almelo - Hengelo,34,54.5
+2016,Almelo - Mariënberg,33,123
+2016,Almelo - Zwolle,32,61.5
+2016,Almere Oostvaarders - Utrecht Centraal,92,64
+2016,Alphen a/d Rijn - Gouda,25,102
+2016,Amersfoort - Amsterdam Centraal,55,73
+2016,Amersfoort - Apeldoorn,41,78
+2016,Amersfoort - Ede-Wageningen,64,117
+2016,Amersfoort - Schiphol Airport,122,70
+2016,Amersfoort - Utrecht Centraal,73,45
+2016,Amersfoort - Zwolle,56,74.5
+2016,Amsterdam Centraal - Haarlem,24,62.5
+2016,Amsterdam Centraal - Hoorn,39,64
+2016,Amsterdam Centraal - Lelystad Centrum,57,48
+2016,Amsterdam Centraal - Schiphol Airport,79,54
+2016,Amsterdam Centraal - Utrecht Centraal,52,80.5
+2016,Amsterdam Centraal - Woerden,28,79.5
+2016,Antwerpen-Centraal - Roosendaal,18,119
+2016,Apeldoorn - Deventer,47,82
+2016,Apeldoorn - Zutphen,10,73
+2016,Arnhem Centraal - Frankfurt (M) Hbf,20,37
+2016,Arnhem Centraal - Nijmegen,54,61.5
+2016,Arnhem Centraal - Tiel,19,28
+2016,Arnhem Centraal - Utrecht Centraal,79,82
+2016,Arnhem Centraal - Winterswijk,76,83.5
+2016,Arnhem Centraal - Zutphen,27,60
+2016,Baarn - Utrecht Centraal,55,59
+2016,Berlin Ostbahnhof - Hengelo,13,58
+2016,Breda - Dordrecht,65,76
+2016,Breda - Roosendaal,23,51
+2016,Breda - Rotterdam Centraal (HSL),69,70
+2016,Breda - Tilburg,51,60
+2016,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),3,63
+2016,Delfzijl - Groningen,18,105
+2016,Den Haag Centraal - Den Haag HS,40,64.5
+2016,Den Haag Centraal - Leiden Centraal,20,86
+2016,Den Haag Centraal - Utrecht Centraal,119,82
+2016,Den Haag HS - Leiden Centraal,19,90
+2016,Den Haag HS - Rotterdam Centraal,73,90
+2016,Deventer - Zutphen,5,62
+2016,Deventer - Zwolle,11,46
+2016,Dordrecht - Geldermalsen,33,88
+2016,Dordrecht - Roosendaal,59,82
+2016,Dordrecht - Rotterdam Centraal,56,126
+2016,Dortmund Hbf - Enschede,1,479
+2016,Eindhoven - Roermond,45,90
+2016,Eindhoven - Tilburg,52,78
+2016,Eindhoven - Venlo,72,53
+2016,Emmen - Zwolle,60,116
+2016,Enkhuizen - Hoorn,14,98.5
+2016,Enschede - Gronau (Westf.),1,479
+2016,Enschede - Hengelo,38,60
+2016,Enschede - Münster (Westf.) Hbf,1,479
+2016,Groningen - Bad Nieuweschans,36,68
+2016,Groningen - Eemshaven,24,141
+2016,Groningen - Leer (Ostfriesland),36,68
+2016,Groningen - Leeuwarden,31,60
+2016,Groningen - Veendam,23,86
+2016,Groningen - Zwolle,64,89
+2016,Haarlem - Leiden Centraal,31,71
+2016,Haarlem - Uitgeest,12,70
+2016,Haarlem - Zandvoort aan Zee,12,57
+2016,Hamm (Westf.) - Venlo,23,88
+2016,Harlingen Haven - Leeuwarden,13,111
+2016,Heerlen - Kerkrade Centrum,15,123
+2016,Heerlen - Maastricht,25,104
+2016,Heerlen - Sittard,17,131
+2016,Hengelo - Oldenzaal,12,58.5
+2016,Hengelo - Zutphen,20,64.5
+2016,Hilversum - Utrecht Centraal,45,82
+2016,Hoek van Holland Strand - Rotterdam Centraal,67,78
+2016,Kampen - Zwolle,17,46
+2016,Leeuwarden - Stavoren,20,59
+2016,Leeuwarden - Zwolle,49,105
+2016,Leiden Centraal - Schiphol Airport,74,61.5
+2016,Leiden Centraal - Utrecht Centraal,101,79
+2016,Lelystad Centrum - Schiphol Airport,105,49
+2016,Lelystad Centrum - Zwolle,16,44
+2016,Liège-Guillemins - Maastricht,26,162.5
+2016,Maastricht - Maastricht Randwyck,24,177
+2016,Maastricht - Sittard,26,126.5
+2016,Nijmegen - Venlo,48,76
+2016,Paris-Nord - Rotterdam Centraal (HSL),3,63
+2016,Rhenen - Utrecht Centraal,72,77
+2016,Roermond - Sittard,22,53.5
+2016,Roermond - Venlo,22,46.5
+2016,Roosendaal - Vlissingen,32,70
+2016,Rotterdam Centraal - Schiphol Airport (HSL),38,66
+2016,Rotterdam Centraal - Utrecht Centraal,121,82
+2016,Schiphol Airport - Utrecht Centraal,119,113
+2016,Schiphol Airport - Zaandam,40,42.5
+2016,Tiel - Utrecht Centraal,34,74.5
+2016,Utrecht Centraal - Utrecht Maliebaan,6,71.5
+2016,Winterswijk - Zutphen,13,85
+2017,'s-Hertogenbosch - Eindhoven,74,58.5
+2017,'s-Hertogenbosch - Nijmegen,119,30
+2017,'s-Hertogenbosch - Tilburg,45,113
+2017,'s-Hertogenbosch - Utrecht Centraal,96,64
+2017,Aachen Hbf - Heerlen,16,94
+2017,Alkmaar - Amsterdam Centraal,103,52
+2017,Alkmaar - Den Helder,39,75
+2017,Alkmaar - Hoorn,36,71.5
+2017,Almelo - Deventer,62,107
+2017,Almelo - Hengelo,41,75
+2017,Almelo - Mariënberg,31,111
+2017,Almelo - Zwolle,45,74
+2017,Almere Oostvaarders - Utrecht Centraal,88,46.5
+2017,Alphen a/d Rijn - Gouda,61,142
+2017,Amersfoort - Amsterdam Centraal,96,51
+2017,Amersfoort - Apeldoorn,46,102
+2017,Amersfoort - Ede-Wageningen,96,116.5
+2017,Amersfoort - Schiphol Airport,127,65
+2017,Amersfoort - Utrecht Centraal,51,42
+2017,Amersfoort - Zwolle,67,43
+2017,Amsterdam Centraal - Haarlem,70,38.5
+2017,Amsterdam Centraal - Hoorn,63,71
+2017,Amsterdam Centraal - Lelystad Centrum,99,42
+2017,Amsterdam Centraal - Schiphol Airport,209,85
+2017,Amsterdam Centraal - Utrecht Centraal,130,63
+2017,Amsterdam Centraal - Woerden,82,46.5
+2017,Antwerpen-Centraal - Brussels Airport-Zaventem,3,729
+2017,Antwerpen-Centraal - Roosendaal,37,102
+2017,Apeldoorn - Deventer,31,42
+2017,Apeldoorn - Zutphen,15,81
+2017,Arnhem Centraal - Basel SBB,18,69
+2017,Arnhem Centraal - Düsseldorf Hbf,57,81
+2017,Arnhem Centraal - Frankfurt (M) Hbf,62,77.5
+2017,Arnhem Centraal - Nijmegen,73,45
+2017,Arnhem Centraal - Tiel,35,64
+2017,Arnhem Centraal - Utrecht Centraal,86,83.5
+2017,Arnhem Centraal - Winterswijk,74,73
+2017,Arnhem Centraal - Zutphen,49,33
+2017,Baarn - Utrecht Centraal,53,49
+2017,Berlin Ostbahnhof - Hengelo,17,53
+2017,Breda - Dordrecht,115,51
+2017,Breda - Roosendaal,36,62.5
+2017,Breda - Rotterdam Centraal (HSL),201,74
+2017,Breda - Tilburg,107,81
+2017,Brussel-Zuid/Midi - Brussels Airport-Zaventem,3,729
+2017,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),2,35.5
+2017,Delfzijl - Groningen,33,113
+2017,Den Haag Centraal - Den Haag HS,142,81.5
+2017,Den Haag Centraal - Leiden Centraal,52,79
+2017,Den Haag Centraal - Utrecht Centraal,137,80
+2017,Den Haag HS - Leiden Centraal,26,35.5
+2017,Den Haag HS - Rotterdam Centraal,192,75
+2017,Deventer - Zutphen,21,90
+2017,Deventer - Zwolle,35,53
+2017,Dordrecht - Geldermalsen,63,78
+2017,Dordrecht - Roosendaal,80,61
+2017,Dordrecht - Rotterdam Centraal,69,66
+2017,Dortmund Hbf - Enschede,2,90
+2017,Eindhoven - Roermond,69,90
+2017,Eindhoven - Tilburg,88,63.5
+2017,Eindhoven - Venlo,100,74.5
+2017,Emmen - Zwolle,61,119
+2017,Enkhuizen - Hoorn,31,68
+2017,Enschede - Gronau (Westf.),2,90
+2017,Enschede - Hengelo,35,86
+2017,Enschede - Münster (Westf.) Hbf,2,90
+2017,Groningen - Bad Nieuweschans,25,88
+2017,Groningen - Eemshaven,35,108
+2017,Groningen - Leer (Ostfriesland),26,80
+2017,Groningen - Leeuwarden,26,86.5
+2017,Groningen - Veendam,20,65.5
+2017,Groningen - Zwolle,84,99.5
+2017,Haarlem - Leiden Centraal,60,89.5
+2017,Haarlem - Uitgeest,20,44.5
+2017,Haarlem - Zandvoort aan Zee,19,117
+2017,Hamm (Westf.) - Venlo,27,128
+2017,Harlingen Haven - Leeuwarden,13,103
+2017,Heerlen - Kerkrade Centrum,12,131.5
+2017,Heerlen - Maastricht,46,59
+2017,Heerlen - Sittard,15,114
+2017,Hengelo - Oldenzaal,17,53
+2017,Hengelo - Zutphen,22,68.5
+2017,Hilversum - Utrecht Centraal,33,40
+2017,Hoek van Holland Strand - Rotterdam Centraal,18,74.5
+2017,Kampen - Zwolle,24,104
+2017,Leeuwarden - Stavoren,22,115
+2017,Leeuwarden - Zwolle,48,56
+2017,Leiden Centraal - Schiphol Airport,149,70
+2017,Leiden Centraal - Utrecht Centraal,101,111
+2017,Lelystad Centrum - Schiphol Airport,125,57
+2017,Lelystad Centrum - Zwolle,24,82
+2017,Liège-Guillemins - Maastricht,38,106.5
+2017,Maastricht - Maastricht Randwyck,36,106.5
+2017,Maastricht - Sittard,29,51
+2017,Nijmegen - Venlo,65,72
+2017,Paris-Nord - Rotterdam Centraal (HSL),2,35.5
+2017,Rhenen - Utrecht Centraal,72,77.5
+2017,Roermond - Sittard,35,128
+2017,Roermond - Venlo,36,71
+2017,Roosendaal - Vlissingen,60,103
+2017,Rotterdam Centraal - Schiphol Airport (HSL),149,91
+2017,Rotterdam Centraal - Utrecht Centraal,143,84
+2017,Schiphol Airport - Utrecht Centraal,125,71
+2017,Schiphol Airport - Zaandam,52,79
+2017,Tiel - Utrecht Centraal,59,55
+2017,Utrecht Centraal - Utrecht Maliebaan,3,16
+2017,Winterswijk - Zutphen,20,127.5
+2018,'s-Hertogenbosch - Eindhoven,100,52
+2018,'s-Hertogenbosch - Nijmegen,108,40
+2018,'s-Hertogenbosch - Tilburg,48,74.5
+2018,'s-Hertogenbosch - Utrecht Centraal,136,61.5
+2018,Aachen Hbf - Heerlen,27,101
+2018,Alkmaar - Amsterdam Centraal,89,39
+2018,Alkmaar - Den Helder,45,61
+2018,Alkmaar - Hoorn,28,45.5
+2018,Almelo - Deventer,59,70
+2018,Almelo - Hengelo,49,59
+2018,Almelo - Mariënberg,25,95
+2018,Almelo - Zwolle,39,93
+2018,Almere Oostvaarders - Utrecht Centraal,119,38
+2018,Alphen a/d Rijn - Gouda,51,60
+2018,Amersfoort - Amsterdam Centraal,126,39.5
+2018,Amersfoort - Apeldoorn,67,70
+2018,Amersfoort - Ede-Wageningen,73,75
+2018,Amersfoort - Schiphol Airport,188,40
+2018,Amersfoort - Utrecht Centraal,56,28
+2018,Amersfoort - Zwolle,106,67
+2018,Amsterdam Centraal - Haarlem,91,42
+2018,Amsterdam Centraal - Hoorn,80,49
+2018,Amsterdam Centraal - Lelystad Centrum,115,40
+2018,Amsterdam Centraal - Schiphol Airport,268,43.5
+2018,Amsterdam Centraal - Utrecht Centraal,178,61.5
+2018,Amsterdam Centraal - Woerden,103,56
+2018,Antwerpen-Centraal - Breda (HSL),23,17
+2018,Antwerpen-Centraal - Brussels Airport-Zaventem,1,135
+2018,Antwerpen-Centraal - Roosendaal,39,54
+2018,Apeldoorn - Deventer,33,78
+2018,Apeldoorn - Zutphen,18,82
+2018,Arnhem Centraal - Basel SBB,13,18
+2018,Arnhem Centraal - Düsseldorf Hbf,69,89
+2018,Arnhem Centraal - Frankfurt (M) Hbf,70,91.5
+2018,Arnhem Centraal - Nijmegen,87,54
+2018,Arnhem Centraal - Tiel,38,38.5
+2018,Arnhem Centraal - Utrecht Centraal,91,60
+2018,Arnhem Centraal - Winterswijk,72,104.5
+2018,Arnhem Centraal - Zutphen,71,64
+2018,Baarn - Utrecht Centraal,51,30
+2018,Berlin Ostbahnhof - Hengelo,86,149.5
+2018,Bielefeld Hbf - Hengelo,87,150
+2018,Breda - Dordrecht,249,46
+2018,Breda - Roosendaal,56,42
+2018,Breda - Rotterdam Centraal (HSL),355,42
+2018,Breda - Tilburg,143,35
+2018,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),21,86
+2018,Delfzijl - Groningen,30,108
+2018,Den Haag Centraal - Den Haag HS,181,50
+2018,Den Haag Centraal - Leiden Centraal,94,43
+2018,Den Haag Centraal - Utrecht Centraal,135,59
+2018,Den Haag HS - Leiden Centraal,78,42
+2018,Den Haag HS - Rotterdam Centraal,241,51
+2018,Deventer - Zutphen,29,66
+2018,Deventer - Zwolle,30,91
+2018,Dordrecht - Geldermalsen,49,83
+2018,Dordrecht - Roosendaal,100,59
+2018,Dordrecht - Rotterdam Centraal,103,41
+2018,Eindhoven - Roermond,86,78
+2018,Eindhoven - Tilburg,99,43
+2018,Eindhoven - Venlo,122,43
+2018,Emmen - Zwolle,70,104.5
+2018,Enkhuizen - Hoorn,34,31
+2018,Enschede - Hengelo,38,49.5
+2018,Groningen - Bad Nieuweschans,41,89
+2018,Groningen - Eemshaven,28,75.5
+2018,Groningen - Leer (Ostfriesland),45,89
+2018,Groningen - Leeuwarden,40,70
+2018,Groningen - Veendam,32,84.5
+2018,Groningen - Zwolle,112,57.5
+2018,Haarlem - Leiden Centraal,69,66
+2018,Haarlem - Uitgeest,37,70
+2018,Haarlem - Zandvoort aan Zee,23,31
+2018,Hamm (Westf.) - Venlo,28,101.5
+2018,Harlingen Haven - Leeuwarden,12,89
+2018,Heerlen - Kerkrade Centrum,14,223
+2018,Heerlen - Maastricht,32,58
+2018,Heerlen - Sittard,21,177
+2018,Hengelo - Oldenzaal,87,150
+2018,Hengelo - Zutphen,37,75
+2018,Hilversum - Utrecht Centraal,44,34
+2018,Kampen - Zwolle,30,80.5
+2018,Leeuwarden - Stavoren,9,107
+2018,Leeuwarden - Zwolle,60,54
+2018,Leiden Centraal - Schiphol Airport,205,37
+2018,Leiden Centraal - Utrecht Centraal,96,52.5
+2018,Lelystad Centrum - Schiphol Airport,196,43.5
+2018,Lelystad Centrum - Zwolle,39,85
+2018,Liège-Guillemins - Maastricht,40,212
+2018,Maastricht - Maastricht Randwyck,38,225.5
+2018,Maastricht - Sittard,35,73
+2018,Nijmegen - Venlo,123,88
+2018,Paris-Nord - Rotterdam Centraal (HSL),21,86
+2018,Rhenen - Utrecht Centraal,85,51
+2018,Roermond - Sittard,52,67.5
+2018,Roermond - Venlo,59,62
+2018,Roosendaal - Vlissingen,51,56
+2018,Rotterdam Centraal - Schiphol Airport (HSL),313,45
+2018,Rotterdam Centraal - Utrecht Centraal,142,60
+2018,Schiphol Airport - Utrecht Centraal,156,63
+2018,Schiphol Airport - Zaandam,96,37
+2018,Tiel - Utrecht Centraal,88,71
+2018,Utrecht Centraal - Utrecht Maliebaan,5,13
+2018,Winterswijk - Zutphen,17,137
+2019,'s-Hertogenbosch - Eindhoven,123,31
+2019,'s-Hertogenbosch - Nijmegen,134,36
+2019,'s-Hertogenbosch - Tilburg,48,56.5
+2019,'s-Hertogenbosch - Utrecht Centraal,150,44
+2019,Aachen Hbf - Heerlen,24,127.5
+2019,Alkmaar - Amsterdam Centraal,136,22.5
+2019,Alkmaar - Den Helder,44,45.5
+2019,Alkmaar - Hoorn,32,34
+2019,Almelo - Deventer,86,45.5
+2019,Almelo - Hengelo,64,54
+2019,Almelo - Mariënberg,24,42
+2019,Almelo - Zwolle,52,60.5
+2019,Almere Oostvaarders - Utrecht Centraal,136,43.5
+2019,Alphen a/d Rijn - Gouda,66,60
+2019,Amersfoort - Amsterdam Centraal,172,45.5
+2019,Amersfoort - Apeldoorn,96,58.5
+2019,Amersfoort - Ede-Wageningen,58,85.5
+2019,Amersfoort - Schiphol Airport,246,39
+2019,Amersfoort - Utrecht Centraal,65,35
+2019,Amersfoort - Zwolle,118,52.5
+2019,Amsterdam Centraal - Haarlem,100,40
+2019,Amsterdam Centraal - Hoorn,107,24
+2019,Amsterdam Centraal - Lelystad Centrum,109,36
+2019,Amsterdam Centraal - Schiphol Airport,431,39
+2019,Amsterdam Centraal - Utrecht Centraal,174,45.5
+2019,Amsterdam Centraal - Woerden,94,29
+2019,Antwerpen-Centraal - Breda (HSL),72,27.5
+2019,Antwerpen-Centraal - Brussels Airport-Zaventem,1,12
+2019,Antwerpen-Centraal - Roosendaal,31,55
+2019,Apeldoorn - Deventer,102,53
+2019,Apeldoorn - Zutphen,26,66
+2019,Arnhem Centraal - Basel SBB,17,20
+2019,Arnhem Centraal - Düsseldorf Hbf,89,39
+2019,Arnhem Centraal - Frankfurt (M) Hbf,87,38
+2019,Arnhem Centraal - Nijmegen,81,29
+2019,Arnhem Centraal - Tiel,26,37.5
+2019,Arnhem Centraal - Utrecht Centraal,140,43
+2019,Arnhem Centraal - Winterswijk,99,72
+2019,Arnhem Centraal - Zutphen,46,49
+2019,Baarn - Utrecht Centraal,54,21.5
+2019,Berlin Ostbahnhof - Hengelo,76,86
+2019,Bielefeld Hbf - Hengelo,82,86
+2019,Breda - Dordrecht,237,27
+2019,Breda - Roosendaal,101,29
+2019,Breda - Rotterdam Centraal (HSL),382,34
+2019,Breda - Tilburg,169,36
+2019,Brussel-Zuid/Midi - Brussels Airport-Zaventem,1,12
+2019,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),77,36
+2019,Delfzijl - Groningen,20,96
+2019,Den Haag Centraal - Den Haag HS,140,25.5
+2019,Den Haag Centraal - Leiden Centraal,133,35
+2019,Den Haag Centraal - Utrecht Centraal,157,40
+2019,Den Haag HS - Leiden Centraal,65,27
+2019,Den Haag HS - Rotterdam Centraal,200,25
+2019,Deventer - Zutphen,23,39
+2019,Deventer - Zwolle,34,33
+2019,Dordrecht - Geldermalsen,65,82
+2019,Dordrecht - Roosendaal,71,36
+2019,Dordrecht - Rotterdam Centraal,123,18
+2019,Dortmund Hbf - Enschede,6,176.5
+2019,Eindhoven - Roermond,77,45
+2019,Eindhoven - Tilburg,113,25
+2019,Eindhoven - Venlo,110,26
+2019,Emmen - Zwolle,62,58.5
+2019,Enkhuizen - Hoorn,67,15
+2019,Enschede - Gronau (Westf.),6,176.5
+2019,Enschede - Hengelo,30,84.5
+2019,Enschede - Münster (Westf.) Hbf,6,176.5
+2019,Groningen - Bad Nieuweschans,28,73
+2019,Groningen - Eemshaven,37,81
+2019,Groningen - Leer (Ostfriesland),33,71
+2019,Groningen - Leeuwarden,56,97
+2019,Groningen - Veendam,20,56.5
+2019,Groningen - Zwolle,112,31
+2019,Haarlem - Leiden Centraal,95,43
+2019,Haarlem - Uitgeest,40,57.5
+2019,Haarlem - Zandvoort aan Zee,27,50
+2019,Hamm (Westf.) - Venlo,39,74
+2019,Harlingen Haven - Leeuwarden,7,20
+2019,Heerlen - Kerkrade Centrum,22,113
+2019,Heerlen - Maastricht,28,57
+2019,Heerlen - Sittard,33,43
+2019,Hengelo - Oldenzaal,72,81.5
+2019,Hengelo - Zutphen,46,79
+2019,Hilversum - Utrecht Centraal,38,72
+2019,Kampen - Zwolle,25,60
+2019,Leeuwarden - Stavoren,12,76.5
+2019,Leeuwarden - Zwolle,103,39
+2019,Leiden Centraal - Schiphol Airport,252,31
+2019,Leiden Centraal - Utrecht Centraal,140,66.5
+2019,Lelystad Centrum - Schiphol Airport,235,36
+2019,Lelystad Centrum - Zwolle,42,44.5
+2019,Liège-Guillemins - Maastricht,20,65
+2019,Maastricht - Maastricht Randwyck,16,52
+2019,Maastricht - Sittard,30,29.5
+2019,Nijmegen - Venlo,122,50
+2019,Paris-Nord - Rotterdam Centraal (HSL),78,37.5
+2019,Rhenen - Utrecht Centraal,73,42
+2019,Roermond - Sittard,48,114
+2019,Roermond - Venlo,71,41
+2019,Roosendaal - Vlissingen,63,23
+2019,Rotterdam Centraal - Schiphol Airport (HSL),470,38.5
+2019,Rotterdam Centraal - Utrecht Centraal,143,39
+2019,Schiphol Airport - Utrecht Centraal,179,33
+2019,Schiphol Airport - Zaandam,136,30.5
+2019,Tiel - Utrecht Centraal,92,35.5
+2019,Utrecht Centraal - Utrecht Maliebaan,4,2
+2019,Winterswijk - Zutphen,21,75
+2020,'s-Hertogenbosch - Eindhoven,85,39
+2020,'s-Hertogenbosch - Nijmegen,96,39
+2020,'s-Hertogenbosch - Tilburg,29,56
+2020,'s-Hertogenbosch - Utrecht Centraal,139,37.5
+2020,Aachen Hbf - Heerlen,12,139.5
+2020,Alkmaar - Amsterdam Centraal,111,30.5
+2020,Alkmaar - Den Helder,40,67
+2020,Alkmaar - Hoorn,31,63
+2020,Almelo - Deventer,56,50.5
+2020,Almelo - Hengelo,49,35
+2020,Almelo - Mariënberg,16,28.5
+2020,Almelo - Zwolle,29,43
+2020,Almere Oostvaarders - Utrecht Centraal,118,41
+2020,Alphen a/d Rijn - Gouda,60,112
+2020,Amersfoort - Amsterdam Centraal,148,40
+2020,Amersfoort - Apeldoorn,76,64.5
+2020,Amersfoort - Ede-Wageningen,47,64
+2020,Amersfoort - Schiphol Airport,187,37
+2020,Amersfoort - Utrecht Centraal,74,42
+2020,Amersfoort - Zwolle,111,40.5
+2020,Amsterdam Centraal - Haarlem,81,31.5
+2020,Amsterdam Centraal - Hoorn,94,68
+2020,Amsterdam Centraal - Lelystad Centrum,136,32
+2020,Amsterdam Centraal - Schiphol Airport,238,37
+2020,Amsterdam Centraal - Utrecht Centraal,195,41
+2020,Amsterdam Centraal - Woerden,118,41.5
+2020,Antwerpen-Centraal - Breda (HSL),40,42.5
+2020,Antwerpen-Centraal - Roosendaal,23,51
+2020,Apeldoorn - Deventer,34,66
+2020,Apeldoorn - Zutphen,13,57
+2020,Arnhem Centraal - Basel SBB,1,2
+2020,Arnhem Centraal - Düsseldorf Hbf,48,33
+2020,Arnhem Centraal - Frankfurt (M) Hbf,46,33
+2020,Arnhem Centraal - Nijmegen,70,28
+2020,Arnhem Centraal - Tiel,28,36
+2020,Arnhem Centraal - Utrecht Centraal,106,44
+2020,Arnhem Centraal - Winterswijk,78,55
+2020,Arnhem Centraal - Zutphen,40,27.5
+2020,Baarn - Utrecht Centraal,38,33
+2020,Berlin Ostbahnhof - Hengelo,69,100
+2020,Bielefeld Hbf - Hengelo,76,111
+2020,Breda - Dordrecht,143,25.5
+2020,Breda - Roosendaal,63,40
+2020,Breda - Rotterdam Centraal (HSL),224,47
+2020,Breda - Tilburg,138,53.5
+2020,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),22,51
+2020,Delfzijl - Groningen,10,76
+2020,Den Haag Centraal - Den Haag HS,68,39
+2020,Den Haag Centraal - Leiden Centraal,86,40
+2020,Den Haag Centraal - Utrecht Centraal,135,45
+2020,Den Haag HS - Leiden Centraal,41,15
+2020,Den Haag HS - Rotterdam Centraal,123,38
+2020,Deventer - Zutphen,20,27
+2020,Deventer - Zwolle,25,18
+2020,Dordrecht - Geldermalsen,40,94
+2020,Dordrecht - Roosendaal,92,33
+2020,Dordrecht - Rotterdam Centraal,113,24
+2020,Dortmund Hbf - Enschede,5,64
+2020,Eindhoven - Roermond,64,44.5
+2020,Eindhoven - Tilburg,86,43.5
+2020,Eindhoven - Venlo,94,41
+2020,Emmen - Zwolle,50,47.5
+2020,Enkhuizen - Hoorn,62,39
+2020,Enschede - Gronau (Westf.),5,64
+2020,Enschede - Hengelo,20,38.5
+2020,Enschede - Münster (Westf.) Hbf,5,64
+2020,Groningen - Bad Nieuweschans,16,54
+2020,Groningen - Eemshaven,22,64
+2020,Groningen - Leer (Ostfriesland),19,57
+2020,Groningen - Leeuwarden,34,66
+2020,Groningen - Veendam,15,29
+2020,Groningen - Zwolle,95,74.5
+2020,Haarlem - Leiden Centraal,39,31
+2020,Haarlem - Uitgeest,24,45
+2020,Haarlem - Zandvoort aan Zee,22,48
+2020,Hamm (Westf.) - Venlo,27,132
+2020,Harlingen Haven - Leeuwarden,9,34
+2020,Heerlen - Kerkrade Centrum,15,72
+2020,Heerlen - Maastricht,32,32
+2020,Heerlen - Sittard,28,29
+2020,Hengelo - Oldenzaal,64,115
+2020,Hengelo - Zutphen,34,55
+2020,Hilversum - Utrecht Centraal,27,46
+2020,Kampen - Zwolle,15,30
+2020,Leeuwarden - Stavoren,20,54
+2020,Leeuwarden - Zwolle,80,46.5
+2020,Leiden Centraal - Schiphol Airport,141,30
+2020,Leiden Centraal - Utrecht Centraal,105,49
+2020,Lelystad Centrum - Schiphol Airport,187,35
+2020,Lelystad Centrum - Zwolle,26,24
+2020,Liège-Guillemins - Maastricht,27,85
+2020,Maastricht - Maastricht Randwyck,19,72
+2020,Maastricht - Sittard,27,33
+2020,Nijmegen - Venlo,67,75
+2020,Paris-Nord - Rotterdam Centraal (HSL),22,51
+2020,Rhenen - Utrecht Centraal,73,42
+2020,Roermond - Sittard,46,51
+2020,Roermond - Venlo,39,73
+2020,Roosendaal - Vlissingen,60,33.5
+2020,Rotterdam Centraal - Schiphol Airport (HSL),235,41
+2020,Rotterdam Centraal - Utrecht Centraal,129,46
+2020,Schiphol Airport - Utrecht Centraal,161,40.5
+2020,Schiphol Airport - Zaandam,90,30
+2020,Tiel - Utrecht Centraal,117,31
+2020,Utrecht Centraal - Utrecht Maliebaan,7,53
+2020,Winterswijk - Zutphen,23,31.5
+2021,'s-Hertogenbosch - Eindhoven,100,47
+2021,'s-Hertogenbosch - Nijmegen,140,32.5
+2021,'s-Hertogenbosch - Tilburg,31,34
+2021,'s-Hertogenbosch - Utrecht Centraal,117,35
+2021,Aachen Hbf - Heerlen,31,154
+2021,Alkmaar - Amsterdam Centraal,105,30
+2021,Alkmaar - Den Helder,40,94
+2021,Alkmaar - Hoorn,29,55
+2021,Almelo - Deventer,44,60
+2021,Almelo - Hengelo,29,45
+2021,Almelo - Mariënberg,16,92.5
+2021,Almelo - Zwolle,36,101.5
+2021,Almere Oostvaarders - Utrecht Centraal,154,32
+2021,Alphen a/d Rijn - Gouda,65,73.5
+2021,Amersfoort - Amsterdam Centraal,166,51
+2021,Amersfoort - Apeldoorn,65,109
+2021,Amersfoort - Ede-Wageningen,90,92
+2021,Amersfoort - Schiphol Airport,246,47
+2021,Amersfoort - Utrecht Centraal,114,46
+2021,Amersfoort - Zwolle,115,58
+2021,Amsterdam Centraal - Haarlem,99,31
+2021,Amsterdam Centraal - Hoorn,58,28.5
+2021,Amsterdam Centraal - Lelystad Centrum,126,37
+2021,Amsterdam Centraal - Schiphol Airport,187,45
+2021,Amsterdam Centraal - Utrecht Centraal,124,40
+2021,Amsterdam Centraal - Woerden,86,33
+2021,Antwerpen-Centraal - Breda (HSL),19,23
+2021,Antwerpen-Centraal - Roosendaal,12,83
+2021,Apeldoorn - Deventer,41,50
+2021,Apeldoorn - Zutphen,19,67
+2021,Arnhem Centraal - Basel SBB,19,22
+2021,Arnhem Centraal - Düsseldorf Hbf,86,70
+2021,Arnhem Centraal - Frankfurt (M) Hbf,84,70
+2021,Arnhem Centraal - Nijmegen,122,35
+2021,Arnhem Centraal - Tiel,56,31.5
+2021,Arnhem Centraal - Utrecht Centraal,120,65
+2021,Arnhem Centraal - Winterswijk,80,63.5
+2021,Arnhem Centraal - Zutphen,75,34
+2021,Baarn - Utrecht Centraal,61,29
+2021,Berlin Ostbahnhof - Hengelo,82,169.5
+2021,Bielefeld Hbf - Hengelo,85,170
+2021,Breda - Dordrecht,123,30
+2021,Breda - Roosendaal,38,42
+2021,Breda - Rotterdam Centraal (HSL),198,44.5
+2021,Breda - Tilburg,95,35
+2021,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),12,97.5
+2021,Delfzijl - Groningen,15,55
+2021,Den Haag Centraal - Den Haag HS,45,39
+2021,Den Haag Centraal - Leiden Centraal,113,39
+2021,Den Haag Centraal - Utrecht Centraal,127,43
+2021,Den Haag HS - Leiden Centraal,33,22
+2021,Den Haag HS - Rotterdam Centraal,111,51
+2021,Deventer - Zutphen,21,56
+2021,Deventer - Zwolle,26,55
+2021,Dordrecht - Geldermalsen,48,60.5
+2021,Dordrecht - Roosendaal,130,34
+2021,Dordrecht - Rotterdam Centraal,128,37
+2021,Dortmund Hbf - Enschede,2,58
+2021,Eindhoven - Roermond,65,45
+2021,Eindhoven - Tilburg,105,45
+2021,Eindhoven - Venlo,107,28
+2021,Emmen - Zwolle,63,90
+2021,Enkhuizen - Hoorn,35,31
+2021,Enschede - Gronau (Westf.),2,58
+2021,Enschede - Hengelo,29,60
+2021,Enschede - Münster (Westf.) Hbf,2,58
+2021,Groningen - Bad Nieuweschans,18,76
+2021,Groningen - Eemshaven,32,62
+2021,Groningen - Leer (Ostfriesland),19,78
+2021,Groningen - Leeuwarden,52,63
+2021,Groningen - Veendam,12,55.5
+2021,Groningen - Zwolle,96,42
+2021,Haarlem - Leiden Centraal,72,49
+2021,Haarlem - Uitgeest,33,61
+2021,Haarlem - Zandvoort aan Zee,47,111
+2021,Hamm (Westf.) - Venlo,31,76
+2021,Harlingen Haven - Leeuwarden,28,66.5
+2021,Heerlen - Kerkrade Centrum,20,122
+2021,Heerlen - Maastricht,30,54
+2021,Heerlen - Sittard,28,47.5
+2021,Hengelo - Oldenzaal,75,249
+2021,Hengelo - Zutphen,42,92.5
+2021,Hilversum - Utrecht Centraal,39,31
+2021,Kampen - Zwolle,14,84
+2021,Leeuwarden - Stavoren,50,59
+2021,Leeuwarden - Zwolle,91,63.5
+2021,Leiden Centraal - Schiphol Airport,168,43
+2021,Leiden Centraal - Utrecht Centraal,114,43
+2021,Lelystad Centrum - Schiphol Airport,205,40
+2021,Lelystad Centrum - Zwolle,41,52
+2021,Liège-Guillemins - Maastricht,11,121
+2021,Maastricht - Maastricht Randwyck,11,121
+2021,Maastricht - Sittard,32,73
+2021,Nijmegen - Venlo,79,32
+2021,Paris-Nord - Rotterdam Centraal (HSL),12,97.5
+2021,Rhenen - Utrecht Centraal,88,81
+2021,Roermond - Sittard,40,49.5
+2021,Roermond - Venlo,57,41
+2021,Roosendaal - Vlissingen,59,39.5
+2021,Rotterdam Centraal - Schiphol Airport (HSL),194,47
+2021,Rotterdam Centraal - Utrecht Centraal,123,45
+2021,Schiphol Airport - Utrecht Centraal,154,46.5
+2021,Schiphol Airport - Zaandam,77,43
+2021,Tiel - Utrecht Centraal,85,30
+2021,Utrecht Centraal - Utrecht Maliebaan,5,279
+2021,Winterswijk - Zutphen,13,96
+2022,'s-Hertogenbosch - Eindhoven,106,40
+2022,'s-Hertogenbosch - Nijmegen,100,46.5
+2022,'s-Hertogenbosch - Tilburg,55,63
+2022,'s-Hertogenbosch - Utrecht Centraal,164,39
+2022,Aachen Hbf - Heerlen,35,158
+2022,Alkmaar - Amsterdam Centraal,123,33
+2022,Alkmaar - Den Helder,47,24
+2022,Alkmaar - Hoorn,42,37.5
+2022,Almelo - Deventer,65,37
+2022,Almelo - Hengelo,42,98
+2022,Almelo - Mariënberg,22,96.5
+2022,Almelo - Zwolle,38,62.5
+2022,Almere Oostvaarders - Utrecht Centraal,153,28.5
+2022,Alphen a/d Rijn - Gouda,53,70.5
+2022,Amersfoort - Amsterdam Centraal,144,37.5
+2022,Amersfoort - Apeldoorn,51,60.5
+2022,Amersfoort - Ede-Wageningen,74,92
+2022,Amersfoort - Schiphol Airport,229,42
+2022,Amersfoort - Utrecht Centraal,97,67.5
+2022,Amersfoort - Zwolle,121,53
+2022,Amsterdam Centraal - Haarlem,97,52
+2022,Amsterdam Centraal - Hoorn,80,24
+2022,Amsterdam Centraal - Lelystad Centrum,153,26
+2022,Amsterdam Centraal - Schiphol Airport,261,49
+2022,Amsterdam Centraal - Utrecht Centraal,185,42.5
+2022,Amsterdam Centraal - Woerden,102,31.5
+2022,Antwerpen-Centraal - Breda (HSL),12,16
+2022,Antwerpen-Centraal - Roosendaal,30,64.5
+2022,Apeldoorn - Deventer,46,91.5
+2022,Apeldoorn - Zutphen,15,80
+2022,Arnhem Centraal - Basel SBB,12,16
+2022,Arnhem Centraal - Düsseldorf Hbf,102,68
+2022,Arnhem Centraal - Frankfurt (M) Hbf,102,68
+2022,Arnhem Centraal - Innsbruck Hbf,7,423
+2022,Arnhem Centraal - Nijmegen,102,40
+2022,Arnhem Centraal - Tiel,56,38.5
+2022,Arnhem Centraal - Utrecht Centraal,146,38
+2022,Arnhem Centraal - Wien Hbf,7,423
+2022,Arnhem Centraal - Winterswijk,101,66.5
+2022,Arnhem Centraal - Zutphen,81,34.5
+2022,Arnhem Centraal - Zürich HB,7,423
+2022,Baarn - Utrecht Centraal,48,43
+2022,Berlin Ostbahnhof - Hengelo,112,296
+2022,Bielefeld Hbf - Hengelo,124,302
+2022,Breda - Dordrecht,98,22
+2022,Breda - Roosendaal,62,43
+2022,Breda - Rotterdam Centraal (HSL),176,27.5
+2022,Breda - Tilburg,114,34
+2022,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),12,437
+2022,Delfzijl - Groningen,36,134.5
+2022,Den Haag Centraal - Den Haag HS,95,36
+2022,Den Haag Centraal - Leiden Centraal,141,62
+2022,Den Haag Centraal - Utrecht Centraal,196,38.5
+2022,Den Haag HS - Leiden Centraal,63,36
+2022,Den Haag HS - Rotterdam Centraal,155,36
+2022,Deventer - Zutphen,29,73
+2022,Deventer - Zwolle,37,47
+2022,Dordrecht - Geldermalsen,75,52
+2022,Dordrecht - Roosendaal,122,39
+2022,Dordrecht - Rotterdam Centraal,156,42
+2022,Dortmund Hbf - Enschede,1,66
+2022,Eindhoven - Roermond,78,36
+2022,Eindhoven - Tilburg,113,35
+2022,Eindhoven - Venlo,102,30
+2022,Emmen - Zwolle,56,103
+2022,Enkhuizen - Hoorn,59,22
+2022,Enschede - Gronau (Westf.),1,66
+2022,Enschede - Hengelo,43,53
+2022,Enschede - Münster (Westf.) Hbf,1,66
+2022,Groningen - Bad Nieuweschans,34,52
+2022,Groningen - Eemshaven,42,101.5
+2022,Groningen - Leer (Ostfriesland),40,73
+2022,Groningen - Leeuwarden,62,90
+2022,Groningen - Veendam,21,46
+2022,Groningen - Zwolle,117,58
+2022,Haarlem - Leiden Centraal,79,62
+2022,Haarlem - Uitgeest,53,37
+2022,Haarlem - Zandvoort aan Zee,36,67
+2022,Hamm (Westf.) - Venlo,45,351
+2022,Harlingen Haven - Leeuwarden,21,87
+2022,Heerlen - Kerkrade Centrum,17,237
+2022,Heerlen - Maastricht,32,59.5
+2022,Heerlen - Sittard,44,106
+2022,Hengelo - Oldenzaal,115,314
+2022,Hengelo - Zutphen,51,88
+2022,Hilversum - Utrecht Centraal,50,42
+2022,Kampen - Zwolle,50,152
+2022,Leeuwarden - Stavoren,39,34
+2022,Leeuwarden - Zwolle,117,85
+2022,Leiden Centraal - Schiphol Airport,272,43
+2022,Leiden Centraal - Utrecht Centraal,142,45.5
+2022,Lelystad Centrum - Schiphol Airport,227,32
+2022,Lelystad Centrum - Zwolle,30,40.5
+2022,Liège-Guillemins - Maastricht,17,100
+2022,Maastricht - Maastricht Randwyck,14,407.5
+2022,Maastricht - Sittard,35,107
+2022,Nijmegen - Venlo,66,39
+2022,Paris-Nord - Rotterdam Centraal (HSL),12,437
+2022,Rhenen - Utrecht Centraal,86,42
+2022,Roermond - Sittard,36,62.5
+2022,Roermond - Venlo,76,57.5
+2022,Roosendaal - Vlissingen,81,45
+2022,Rotterdam Centraal - Schiphol Airport (HSL),229,47
+2022,Rotterdam Centraal - Utrecht Centraal,183,41
+2022,Schiphol Airport - Utrecht Centraal,202,54
+2022,Schiphol Airport - Zaandam,106,27.5
+2022,Tiel - Utrecht Centraal,104,35
+2022,Utrecht Centraal - Utrecht Maliebaan,16,133.5
+2022,Winterswijk - Zutphen,14,56
+2023,'s-Hertogenbosch - Eindhoven,115,43
+2023,'s-Hertogenbosch - Nijmegen,109,34
+2023,'s-Hertogenbosch - Tilburg,47,82
+2023,'s-Hertogenbosch - Utrecht Centraal,137,49
+2023,Aachen Hbf - Heerlen,87,344
+2023,Alkmaar - Amsterdam Centraal,119,37
+2023,Alkmaar - Den Helder,40,66
+2023,Alkmaar - Hoorn,39,41
+2023,Almelo - Deventer,57,45
+2023,Almelo - Hengelo,71,130
+2023,Almelo - Mariënberg,29,83
+2023,Almelo - Zwolle,78,131
+2023,Almere Oostvaarders - Utrecht Centraal,124,34
+2023,Alphen a/d Rijn - Gouda,59,76
+2023,Amersfoort - Amsterdam Centraal,120,44
+2023,Amersfoort - Apeldoorn,36,53
+2023,Amersfoort - Ede-Wageningen,65,151
+2023,Amersfoort - Schiphol Airport,209,46
+2023,Amersfoort - Utrecht Centraal,94,52
+2023,Amersfoort - Zwolle,108,55
+2023,Amsterdam Centraal - Haarlem,137,67
+2023,Amsterdam Centraal - Hoorn,99,47
+2023,Amsterdam Centraal - Lelystad Centrum,132,46.5
+2023,Amsterdam Centraal - Schiphol Airport,258,65.5
+2023,Amsterdam Centraal - Utrecht Centraal,149,62
+2023,Amsterdam Centraal - Woerden,98,53.5
+2023,Antwerpen-Centraal - Breda (HSL),33,15
+2023,Antwerpen-Centraal - Roosendaal,30,59
+2023,Apeldoorn - Deventer,47,39
+2023,Apeldoorn - Zutphen,25,155
+2023,Arnhem Centraal - Basel SBB,82,67
+2023,Arnhem Centraal - Düsseldorf Hbf,97,56
+2023,Arnhem Centraal - Frankfurt (M) Hbf,97,56
+2023,Arnhem Centraal - Innsbruck Hbf,2,35
+2023,Arnhem Centraal - Nijmegen,91,44
+2023,Arnhem Centraal - Tiel,49,54
+2023,Arnhem Centraal - Utrecht Centraal,102,51
+2023,Arnhem Centraal - Wien Hbf,1,13
+2023,Arnhem Centraal - Winterswijk,92,65
+2023,Arnhem Centraal - Zutphen,61,37
+2023,Arnhem Centraal - Zürich HB,2,35
+2023,Baarn - Utrecht Centraal,50,35.5
+2023,Berlin Ostbahnhof - Hengelo,79,316
+2023,Bielefeld Hbf - Hengelo,101,410
+2023,Breda - Dordrecht,68,53.5
+2023,Breda - Roosendaal,25,44
+2023,Breda - Rotterdam Centraal (HSL),166,35
+2023,Breda - Tilburg,91,51
+2023,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),12,48
+2023,Delfzijl - Groningen,21,76
+2023,Den Haag Centraal - Den Haag HS,50,64.5
+2023,Den Haag Centraal - Leiden Centraal,88,49.5
+2023,Den Haag Centraal - Utrecht Centraal,128,46
+2023,Den Haag HS - Leiden Centraal,35,42
+2023,Den Haag HS - Rotterdam Centraal,166,56
+2023,Deventer - Zutphen,20,48
+2023,Deventer - Zwolle,39,64
+2023,Dordrecht - Geldermalsen,52,96
+2023,Dordrecht - Roosendaal,103,50
+2023,Dordrecht - Rotterdam Centraal,147,49
+2023,Dortmund Hbf - Enschede,5,189
+2023,Eindhoven - Roermond,88,40
+2023,Eindhoven - Tilburg,112,37.5
+2023,Eindhoven - Venlo,98,31
+2023,Emmen - Zwolle,58,138.5
+2023,Enkhuizen - Hoorn,21,37
+2023,Enschede - Gronau (Westf.),5,189
+2023,Enschede - Hengelo,52,223
+2023,Enschede - Münster (Westf.) Hbf,5,189
+2023,Groningen - Bad Nieuweschans,33,83
+2023,Groningen - Eemshaven,29,127
+2023,Groningen - Leer (Ostfriesland),37,101
+2023,Groningen - Leeuwarden,51,65
+2023,Groningen - Veendam,25,89
+2023,Groningen - Zwolle,93,58
+2023,Haarlem - Leiden Centraal,96,59.5
+2023,Haarlem - Uitgeest,32,41.5
+2023,Haarlem - Zandvoort aan Zee,24,22
+2023,Hamm (Westf.) - Venlo,59,60
+2023,Harlingen Haven - Leeuwarden,27,100
+2023,Heerlen - Kerkrade Centrum,25,156
+2023,Heerlen - Maastricht,60,482
+2023,Heerlen - Sittard,49,204
+2023,Hengelo - Oldenzaal,98,429
+2023,Hengelo - Zutphen,78,176.5
+2023,Hilversum - Utrecht Centraal,48,30
+2023,Kampen - Zwolle,68,257
+2023,Leeuwarden - Stavoren,44,81
+2023,Leeuwarden - Zwolle,112,68
+2023,Leiden Centraal - Schiphol Airport,200,48
+2023,Leiden Centraal - Utrecht Centraal,106,48
+2023,Lelystad Centrum - Schiphol Airport,194,40
+2023,Lelystad Centrum - Zwolle,37,61
+2023,Liège-Guillemins - Maastricht,38,342.5
+2023,Maastricht - Maastricht Randwyck,38,342.5
+2023,Maastricht - Sittard,43,97
+2023,Nijmegen - Venlo,70,55
+2023,Paris-Nord - Rotterdam Centraal (HSL),12,48
+2023,Rhenen - Utrecht Centraal,54,59.5
+2023,Roermond - Sittard,54,118.5
+2023,Roermond - Venlo,82,50
+2023,Roosendaal - Vlissingen,82,97.5
+2023,Rotterdam Centraal - Schiphol Airport (HSL),249,50
+2023,Rotterdam Centraal - Utrecht Centraal,147,41
+2023,Schiphol Airport - Utrecht Centraal,160,45.5
+2023,Schiphol Airport - Zaandam,83,45
+2023,Tiel - Utrecht Centraal,75,34
+2023,Utrecht Centraal - Utrecht Maliebaan,8,108.5
+2023,Winterswijk - Zutphen,43,155
+2024,'s-Hertogenbosch - Eindhoven,130,58.5
+2024,'s-Hertogenbosch - Nijmegen,79,48
+2024,'s-Hertogenbosch - Tilburg,56,51.5
+2024,'s-Hertogenbosch - Utrecht Centraal,173,49
+2024,Aachen Hbf - Heerlen,113,316
+2024,Alkmaar - Amsterdam Centraal,123,40
+2024,Alkmaar - Den Helder,48,54.5
+2024,Alkmaar - Hoorn,48,56.5
+2024,Almelo - Deventer,77,51
+2024,Almelo - Hengelo,33,108
+2024,Almelo - Mariënberg,24,115
+2024,Almelo - Zwolle,56,43.5
+2024,Almere Oostvaarders - Utrecht Centraal,155,33
+2024,Alphen a/d Rijn - Gouda,46,47
+2024,Amersfoort - Amsterdam Centraal,133,53
+2024,Amersfoort - Apeldoorn,76,66.5
+2024,Amersfoort - Ede-Wageningen,95,96
+2024,Amersfoort - Schiphol Airport,263,57
+2024,Amersfoort - Utrecht Centraal,79,61
+2024,Amersfoort - Zwolle,135,52.5
+2024,Amsterdam Centraal - Haarlem,117,38
+2024,Amsterdam Centraal - Hoorn,86,36
+2024,Amsterdam Centraal - Lelystad Centrum,148,32
+2024,Amsterdam Centraal - Schiphol Airport,307,51
+2024,Amsterdam Centraal - Utrecht Centraal,217,53
+2024,Amsterdam Centraal - Woerden,141,47
+2024,Antwerpen-Centraal - Breda (HSL),44,17.5
+2024,Antwerpen-Centraal - Brussels Airport-Zaventem,1,93
+2024,Antwerpen-Centraal - Roosendaal,30,68.5
+2024,Apeldoorn - Deventer,43,88
+2024,Apeldoorn - Zutphen,31,77
+2024,Arnhem Centraal - Basel SBB,128,100.5
+2024,Arnhem Centraal - Düsseldorf Hbf,130,104.5
+2024,Arnhem Centraal - Frankfurt (M) Hbf,129,102
+2024,Arnhem Centraal - Innsbruck Hbf,10,352.5
+2024,Arnhem Centraal - Nijmegen,82,43.5
+2024,Arnhem Centraal - Tiel,35,69
+2024,Arnhem Centraal - Utrecht Centraal,121,60
+2024,Arnhem Centraal - Wien Hbf,4,330
+2024,Arnhem Centraal - Winterswijk,85,54
+2024,Arnhem Centraal - Zutphen,84,51.5
+2024,Arnhem Centraal - Zürich HB,10,352.5
+2024,Baarn - Utrecht Centraal,48,32.5
+2024,Berlin Ostbahnhof - Hengelo,63,180
+2024,Bielefeld Hbf - Hengelo,84,298
+2024,Breda - Dordrecht,93,43.5
+2024,Breda - Roosendaal,54,41.5
+2024,Breda - Rotterdam Centraal (HSL),250,43
+2024,Breda - Tilburg,111,44
+2024,Brussel-Zuid/Midi - Brussels Airport-Zaventem,1,93
+2024,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),12,98.5
+2024,Delfzijl - Groningen,27,83
+2024,Den Haag Centraal - Den Haag HS,52,55.5
+2024,Den Haag Centraal - Leiden Centraal,121,60
+2024,Den Haag Centraal - Utrecht Centraal,171,50
+2024,Den Haag HS - Leiden Centraal,42,44.5
+2024,Den Haag HS - Rotterdam Centraal,156,38.5
+2024,Deventer - Zutphen,28,56
+2024,Deventer - Zwolle,45,64
+2024,Dordrecht - Geldermalsen,68,54
+2024,Dordrecht - Roosendaal,146,63
+2024,Dordrecht - Rotterdam Centraal,176,54.5
+2024,Dortmund Hbf - Enschede,4,130.5
+2024,Eindhoven - Roermond,102,25
+2024,Eindhoven - Tilburg,108,42
+2024,Eindhoven - Venlo,118,43.5
+2024,Emmen - Zwolle,47,87
+2024,Enkhuizen - Hoorn,45,27
+2024,Enschede - Gronau (Westf.),4,130.5
+2024,Enschede - Hengelo,25,41
+2024,Enschede - Münster (Westf.) Hbf,4,130.5
+2024,Groningen - Bad Nieuweschans,49,63.5
+2024,Groningen - Eemshaven,28,83
+2024,Groningen - Leer (Ostfriesland),49,63.5
+2024,Groningen - Leeuwarden,63,59.5
+2024,Groningen - Veendam,33,56
+2024,Groningen - Zwolle,136,56.5
+2024,Haarlem - Leiden Centraal,71,76
+2024,Haarlem - Uitgeest,26,35.5
+2024,Haarlem - Zandvoort aan Zee,21,136
+2024,Hamm (Westf.) - Venlo,74,315
+2024,Harlingen Haven - Leeuwarden,29,65
+2024,Heerlen - Kerkrade Centrum,25,61
+2024,Heerlen - Maastricht,63,83
+2024,Heerlen - Sittard,67,89.5
+2024,Hengelo - Oldenzaal,82,298
+2024,Hengelo - Zutphen,59,90
+2024,Hilversum - Utrecht Centraal,41,37
+2024,Kampen - Zwolle,19,87
+2024,Leeuwarden - Stavoren,41,51
+2024,Leeuwarden - Zwolle,134,51
+2024,Leiden Centraal - Schiphol Airport,254,52
+2024,Leiden Centraal - Utrecht Centraal,124,57.5
+2024,Lelystad Centrum - Schiphol Airport,258,42.5
+2024,Lelystad Centrum - Zwolle,52,39.5
+2024,Liège-Guillemins - Maastricht,44,65
+2024,Maastricht - Maastricht Randwyck,33,87.5
+2024,Maastricht - Sittard,37,105
+2024,Nijmegen - Venlo,90,67
+2024,Paris-Nord - Rotterdam Centraal (HSL),12,98.5
+2024,Rhenen - Utrecht Centraal,74,58.5
+2024,Roermond - Sittard,55,72
+2024,Roermond - Venlo,72,38
+2024,Roosendaal - Vlissingen,138,66.5
+2024,Rotterdam Centraal - Schiphol Airport (HSL),276,51
+2024,Rotterdam Centraal - Utrecht Centraal,204,50.5
+2024,Schiphol Airport - Utrecht Centraal,261,66
+2024,Schiphol Airport - Zaandam,119,45
+2024,Tiel - Utrecht Centraal,96,47.5
+2024,Utrecht Centraal - Utrecht Maliebaan,9,96
+2024,Winterswijk - Zutphen,28,77.5
+2025,'s-Hertogenbosch - Eindhoven,126,47
+2025,'s-Hertogenbosch - Nijmegen,126,34.5
+2025,'s-Hertogenbosch - Tilburg,89,50
+2025,'s-Hertogenbosch - Utrecht Centraal,186,55.5
+2025,Aachen Hbf - Heerlen,120,298.5
+2025,Alkmaar - Amsterdam Centraal,129,35
+2025,Alkmaar - Den Helder,47,83
+2025,Alkmaar - Hoorn,35,83
+2025,Almelo - Deventer,75,64
+2025,Almelo - Hengelo,54,78
+2025,Almelo - Mariënberg,38,113
+2025,Almelo - Zwolle,52,69
+2025,Almere Oostvaarders - Utrecht Centraal,238,30
+2025,Alphen a/d Rijn - Gouda,50,61.5
+2025,Amersfoort - Amsterdam Centraal,190,36
+2025,Amersfoort - Apeldoorn,72,71.5
+2025,Amersfoort - Ede-Wageningen,82,68.5
+2025,Amersfoort - Schiphol Airport,398,42
+2025,Amersfoort - Utrecht Centraal,84,29.5
+2025,Amersfoort - Zwolle,152,46
+2025,Amsterdam Centraal - Haarlem,99,48
+2025,Amsterdam Centraal - Hoorn,79,42
+2025,Amsterdam Centraal - Lelystad Centrum,250,38
+2025,Amsterdam Centraal - Schiphol Airport,184,51
+2025,Amsterdam Centraal - Utrecht Centraal,256,83
+2025,Amsterdam Centraal - Woerden,144,67
+2025,Antwerpen-Centraal - Breda (HSL),36,14
+2025,Antwerpen-Centraal - Brussels Airport-Zaventem,2,201.5
+2025,Antwerpen-Centraal - Roosendaal,43,68
+2025,Apeldoorn - Deventer,80,74.5
+2025,Apeldoorn - Zutphen,29,82
+2025,Arnhem Centraal - Basel SBB,125,74
+2025,Arnhem Centraal - Düsseldorf Hbf,125,74
+2025,Arnhem Centraal - Frankfurt (M) Hbf,125,74
+2025,Arnhem Centraal - Innsbruck Hbf,6,780.5
+2025,Arnhem Centraal - Nijmegen,113,42
+2025,Arnhem Centraal - Tiel,46,34.5
+2025,Arnhem Centraal - Utrecht Centraal,134,57
+2025,Arnhem Centraal - Wien Hbf,6,780.5
+2025,Arnhem Centraal - Winterswijk,91,33
+2025,Arnhem Centraal - Zutphen,87,55
+2025,Arnhem Centraal - Zürich HB,6,780.5
+2025,Baarn - Utrecht Centraal,65,28
+2025,Berlin Ostbahnhof - Hengelo,66,258
+2025,Bielefeld Hbf - Hengelo,90,378.5
+2025,Breda - Dordrecht,150,44
+2025,Breda - Roosendaal,62,50.5
+2025,Breda - Rotterdam Centraal (HSL),307,40
+2025,Breda - Tilburg,132,42.5
+2025,Brussel-Zuid/Midi - Brussels Airport-Zaventem,1,172
+2025,Brussel-Zuid/Midi - Rotterdam Centraal (HSL),17,172
+2025,Delfzijl - Groningen,28,43.5
+2025,Den Haag Centraal - Den Haag HS,209,53
+2025,Den Haag Centraal - Leiden Centraal,203,61
+2025,Den Haag Centraal - Utrecht Centraal,180,49
+2025,Den Haag HS - Leiden Centraal,115,46
+2025,Den Haag HS - Rotterdam Centraal,305,54
+2025,Deventer - Zutphen,29,79
+2025,Deventer - Zwolle,46,82.5
+2025,Dordrecht - Geldermalsen,46,67
+2025,Dordrecht - Roosendaal,165,48
+2025,Dordrecht - Rotterdam Centraal,180,57
+2025,Dortmund Hbf - Enschede,6,134.5
+2025,Eindhoven - Roermond,101,34
+2025,Eindhoven - Tilburg,128,44
+2025,Eindhoven - Venlo,130,31.5
+2025,Emmen - Zwolle,70,98.5
+2025,Enkhuizen - Hoorn,21,93
+2025,Enschede - Gronau (Westf.),6,134.5
+2025,Enschede - Hengelo,45,99
+2025,Enschede - Münster (Westf.) Hbf,6,134.5
+2025,Groningen - Bad Nieuweschans,49,61
+2025,Groningen - Eemshaven,39,36
+2025,Groningen - Leer (Ostfriesland),49,61
+2025,Groningen - Leeuwarden,60,45.5
+2025,Groningen - Veendam,34,48.5
+2025,Groningen - Zwolle,122,43.5
+2025,Haarlem - Leiden Centraal,72,47
+2025,Haarlem - Uitgeest,34,40.5
+2025,Haarlem - Zandvoort aan Zee,17,15
+2025,Hamm (Westf.) - Venlo,50,109.5
+2025,Harlingen Haven - Leeuwarden,23,92
+2025,Heerlen - Kerkrade Centrum,15,52
+2025,Heerlen - Maastricht,68,306.5
+2025,Heerlen - Sittard,60,97.5
+2025,Hengelo - Oldenzaal,84,383.5
+2025,Hengelo - Zutphen,46,108
+2025,Hilversum - Utrecht Centraal,40,19
+2025,Kampen - Zwolle,15,63
+2025,Leeuwarden - Stavoren,38,101
+2025,Leeuwarden - Zwolle,117,46
+2025,Leiden Centraal - Schiphol Airport,368,48
+2025,Leiden Centraal - Utrecht Centraal,154,42
+2025,Lelystad Centrum - Schiphol Airport,464,41.5
+2025,Lelystad Centrum - Zwolle,33,114
+2025,Liège-Guillemins - Maastricht,49,138
+2025,Maastricht - Maastricht Randwyck,36,168
+2025,Maastricht - Sittard,42,115
+2025,Nijmegen - Venlo,85,42
+2025,Paris-Nord - Rotterdam Centraal (HSL),17,172
+2025,Rhenen - Utrecht Centraal,78,54.5
+2025,Roermond - Sittard,67,64
+2025,Roermond - Venlo,82,34
+2025,Roosendaal - Vlissingen,91,51
+2025,Rotterdam Centraal - Schiphol Airport (HSL),243,41
+2025,Rotterdam Centraal - Utrecht Centraal,190,43
+2025,Schiphol Airport - Utrecht Centraal,361,52
+2025,Schiphol Airport - Zaandam,86,51.5
+2025,Tiel - Utrecht Centraal,97,40
+2025,Utrecht Centraal - Utrecht Maliebaan,13,47
+2025,Winterswijk - Zutphen,35,53

@@ -1,0 +1,657 @@
+{
+  "name": "netherlands-train-disruptions",
+  "title": "Netherlands Train Disruptions by Cause since 2011",
+  "description": "Broken-down trains caused 2,400 of the 6,700 disruptions announced on the Dutch railway in 2025, nearly five times as many as signal failures, the next cause. Every disruption since 2011, with its line, stations, cause, start, end and length.",
+  "keywords": [
+    "Dutch train disruptions",
+    "Netherlands railway delays",
+    "NS storingen",
+    "treinstoringen",
+    "train disruption causes",
+    "broken down trains",
+    "signal failures",
+    "Schiphol train disruptions",
+    "railway reliability"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0: free to use for any purpose with credit to Rijden de Treinen",
+      "path": "https://www.rijdendetreinen.nl/en/open-data/disruptions#license"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rijden de Treinen, Open data about train disruptions (yearly files, from NS disruption messages)",
+      "path": "https://www.rijdendetreinen.nl/en/open-data/disruptions"
+    }
+  ],
+  "status": "monitored",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 460,
+    "gate": {
+      "resources": {
+        "disruptions": {
+          "key": "disruption_id",
+          "dateField": "start_time",
+          "minRows": 62000,
+          "maxKeyLoss": 0.01
+        },
+        "disruptions-by-year": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "cause-groups-by-year": {
+          "key": [
+            "year",
+            "cause_group"
+          ],
+          "dateField": "year"
+        },
+        "causes-by-year": {
+          "key": [
+            "year",
+            "cause_group",
+            "cause"
+          ],
+          "dateField": "year"
+        },
+        "lines-by-year": {
+          "key": [
+            "year",
+            "line"
+          ],
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "disruptions",
+      "path": "data/disruptions.csv",
+      "title": "Every disruption announced on the Dutch railway since 2011",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "disruption_id"
+        ],
+        "fields": [
+          {
+            "name": "disruption_id",
+            "type": "integer",
+            "description": "Rijden de Treinen's number for the disruption; its page is rijdendetreinen.nl/en/disruptions/ followed by this number."
+          },
+          {
+            "name": "start_time",
+            "type": "datetime",
+            "description": "When the disruption started, Dutch local time."
+          },
+          {
+            "name": "end_time",
+            "type": "datetime",
+            "description": "When the disruption ended, Dutch local time. Blank where the source has none."
+          },
+          {
+            "name": "duration_minutes",
+            "type": "integer",
+            "description": "Length in minutes, as given by the source. Before 2017 it is often shorter than the time from start to end."
+          },
+          {
+            "name": "cause_group",
+            "type": "string",
+            "description": "The publisher's group for the cause. Engineering work is mostly unexpected or overrunning work.",
+            "constraints": {
+              "enum": [
+                "accidents",
+                "engineering work",
+                "external",
+                "infrastructure",
+                "logistical",
+                "rolling stock",
+                "staff",
+                "unknown",
+                "weather"
+              ]
+            }
+          },
+          {
+            "name": "cause",
+            "type": "string",
+            "description": "Cause used for statistics, in English: the last cause announced, or the more specific earlier one where the last was generic. Blank if none was given."
+          },
+          {
+            "name": "cause_dutch",
+            "type": "string",
+            "description": "The same cause in Dutch, as announced."
+          },
+          {
+            "name": "last_announced_cause",
+            "type": "string",
+            "description": "The last cause announced for the disruption, in English."
+          },
+          {
+            "name": "lines",
+            "type": "string",
+            "description": "Railway lines affected, from the publisher's fixed list, separated by semicolons. Blank for some disruptions, mostly 2012 to 2016."
+          },
+          {
+            "name": "stations",
+            "type": "string",
+            "description": "Stations affected, separated by semicolons. Given from 2017."
+          },
+          {
+            "name": "announced_lines",
+            "type": "string",
+            "description": "Lines as worded in the announcement. The wording is not standardised."
+          }
+        ]
+      }
+    },
+    {
+      "name": "disruptions-by-year",
+      "path": "data/disruptions-by-year.csv",
+      "title": "Disruptions each year, short and long, with the middle length",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the disruption started."
+          },
+          {
+            "name": "disruptions",
+            "type": "integer",
+            "description": "Number of disruptions announced."
+          },
+          {
+            "name": "under_one_hour",
+            "type": "integer",
+            "description": "Disruptions that lasted less than 60 minutes."
+          },
+          {
+            "name": "one_hour_or_more",
+            "type": "integer",
+            "description": "Disruptions that lasted 60 minutes or more."
+          },
+          {
+            "name": "length_unknown",
+            "type": "integer",
+            "description": "Disruptions with no length in the source."
+          },
+          {
+            "name": "median_minutes",
+            "type": "number",
+            "description": "Middle length in minutes: half were shorter, half longer. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "cause-groups-by-year",
+      "path": "data/cause-groups-by-year.csv",
+      "title": "Disruptions each year by group of causes",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "cause_group"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the disruption started."
+          },
+          {
+            "name": "cause_group",
+            "type": "string",
+            "description": "The publisher's group for the cause. Engineering work is mostly unexpected or overrunning work.",
+            "constraints": {
+              "enum": [
+                "accidents",
+                "engineering work",
+                "external",
+                "infrastructure",
+                "logistical",
+                "rolling stock",
+                "staff",
+                "unknown",
+                "weather"
+              ]
+            }
+          },
+          {
+            "name": "disruptions",
+            "type": "integer",
+            "description": "Number of disruptions announced."
+          },
+          {
+            "name": "median_minutes",
+            "type": "number",
+            "description": "Middle length in minutes: half were shorter, half longer. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "causes-by-year",
+      "path": "data/causes-by-year.csv",
+      "title": "Disruptions each year by cause",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "cause_group",
+          "cause"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the disruption started."
+          },
+          {
+            "name": "cause_group",
+            "type": "string",
+            "description": "The publisher's group for the cause. Engineering work is mostly unexpected or overrunning work.",
+            "constraints": {
+              "enum": [
+                "accidents",
+                "engineering work",
+                "external",
+                "infrastructure",
+                "logistical",
+                "rolling stock",
+                "staff",
+                "unknown",
+                "weather"
+              ]
+            }
+          },
+          {
+            "name": "cause",
+            "type": "string",
+            "description": "Cause in English, or 'not given' where the source has none."
+          },
+          {
+            "name": "disruptions",
+            "type": "integer",
+            "description": "Number of disruptions announced."
+          },
+          {
+            "name": "median_minutes",
+            "type": "number",
+            "description": "Middle length in minutes: half were shorter, half longer. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "lines-by-year",
+      "path": "data/lines-by-year.csv",
+      "title": "Disruptions each year by railway line",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "line"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the disruption started."
+          },
+          {
+            "name": "line",
+            "type": "string",
+            "description": "Railway line, from the publisher's fixed list."
+          },
+          {
+            "name": "disruptions",
+            "type": "integer",
+            "description": "Number of disruptions that affected the line. One disruption can count on several lines, so do not add lines together."
+          },
+          {
+            "name": "median_minutes",
+            "type": "number",
+            "description": "Middle length in minutes: half were shorter, half longer. Calculated by DataHub."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "causes-2025",
+      "title": "Broken-down trains caused 2,400 disruptions in 2025, far ahead of any other fault",
+      "description": "The ten most common faults with trains, track and signals on the Dutch railway in 2025. Other kinds of cause are in the data but not shown here.",
+      "resources": [
+        "causes-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr == 2025 && (datum.cause_group == 'rolling stock' || datum.cause_group == 'infrastructure')"
+          },
+          {
+            "calculate": "toNumber(datum.disruptions)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.median_minutes)",
+            "as": "mid"
+          },
+          {
+            "calculate": "upper(substring(datum.cause,0,1)) + substring(datum.cause,1)",
+            "as": "label"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "n",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "label",
+            "type": "nominal",
+            "sort": {
+              "field": "n",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelLimit": 240,
+              "ticks": false,
+              "domain": false
+            }
+          },
+          "x": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Disruptions announced in 2025",
+              "format": ",d",
+              "tickCount": 5
+            },
+            "scale": {
+              "domain": [
+                0,
+                2700
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "label",
+              "title": "Cause"
+            },
+            {
+              "field": "n",
+              "title": "Disruptions",
+              "format": ","
+            },
+            {
+              "field": "mid",
+              "title": "Middle length (minutes)",
+              "format": ".0f"
+            }
+          ]
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.rank == 1",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "short-and-long",
+      "title": "Short disruptions tripled from 1,200 in 2016 to 3,600 in 2019, after a new system announced them sooner",
+      "description": "Disruptions announced each year by how long they lasted. In 2017 the main train company, NS, brought in a system that announces trouble sooner and so catches more short ones: earlier and later years do not compare.",
+      "resources": [
+        "disruptions-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "fold": [
+                  "under_one_hour",
+                  "one_hour_or_more"
+                ],
+                "as": [
+                  "k",
+                  "v"
+                ]
+              },
+              {
+                "calculate": "datum.k == 'under_one_hour' ? 'Under an hour' : 'An hour or more'",
+                "as": "series"
+              },
+              {
+                "calculate": "toNumber(datum.v)",
+                "as": "n"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "n",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Disruptions announced in the year",
+                  "format": ",d",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Under an hour",
+                    "An hour or more"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "series",
+                  "title": "Length"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "n",
+                  "title": "Disruptions",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2017"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                4,
+                4
+              ],
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2017"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "datum": 3750
+              },
+              "text": {
+                "value": "2017: new announcement system"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2016 || datum.yr == 2019"
+              },
+              {
+                "calculate": "toNumber(datum.under_one_hour)",
+                "as": "n"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": {
+                "expr": "datum.yr == 2016 ? 16 : -10"
+              },
+              "color": "#111827",
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "n",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "n",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

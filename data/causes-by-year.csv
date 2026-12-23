@@ -1,0 +1,880 @@
+year,cause_group,cause,disruptions,median_minutes
+2011,accidents,collision,49,124
+2011,accidents,collision with a vehicle,8,244
+2011,accidents,damaged railway bridge,35,82
+2011,accidents,person hit by a train,233,160
+2011,engineering work,engineering works,19,144
+2011,engineering work,over-running engineering works,38,102
+2011,engineering work,repair works,45,178
+2011,external,an emergency call,9,46
+2011,external,copper theft,22,207
+2011,external,deployment of the fire department,20,94
+2011,external,dismantling a bomb from the Second World War,2,234
+2011,external,fire alarm,11,74
+2011,external,person on the railway track,2,43
+2011,external,police action,63,70
+2011,external,police investigation,1,32
+2011,external,tree on the track,4,39
+2011,external,vandalism,1,48
+2011,external,vehicle on the railway track,1,26
+2011,infrastructure,broken level crossing,6,121
+2011,infrastructure,damaged overhead wires,66,232
+2011,infrastructure,damaged railway bridge,37,100
+2011,infrastructure,defective point,4,57
+2011,infrastructure,defective railway track,21,146
+2011,infrastructure,level crossing failure,4,178
+2011,infrastructure,points failure,176,100
+2011,infrastructure,power failure,74,126
+2011,infrastructure,signal and level crossing failure,110,112
+2011,infrastructure,signal failure,228,112
+2011,infrastructure,signalling and points failure,70,130
+2011,logistical,an earlier disruption,32,133
+2011,logistical,railway problems abroad,6,397
+2011,rolling stock,broken down train,237,70
+2011,rolling stock,defective trains,1,60
+2011,rolling stock,problems with the rolling stock,2,105
+2011,rolling stock,stranded train,24,98
+2011,staff,strike,10,680
+2011,unknown,an obstruction on the line,54,109
+2011,unknown,cause yet unknown,77,220
+2011,unknown,multiple disruptions,3,76
+2011,unknown,not given,7,245
+2011,weather,lightning strike,23,268
+2011,weather,slippery railway tracks,3,242
+2011,weather,weather circumstances,8,248
+2012,accidents,collision,41,67
+2012,accidents,collision with a vehicle,14,166
+2012,accidents,damaged level crossing,1,114
+2012,accidents,damaged railway bridge,19,53
+2012,accidents,person hit by a train,252,140.5
+2012,engineering work,emergency repairs,3,780
+2012,engineering work,engineering works,7,1407
+2012,engineering work,over-running engineering works,44,79
+2012,engineering work,repair works,27,352
+2012,engineering work,unexpected engineering works,9,315
+2012,external,an animal on the railway track,4,36
+2012,external,an emergency call,14,16
+2012,external,an object in the overhead wires,3,44
+2012,external,copper theft,22,130
+2012,external,deployment of the fire department,40,50
+2012,external,dismantling a bomb from the Second World War,3,41
+2012,external,fire alarm,18,30
+2012,external,person on the railway track,12,27
+2012,external,police action,57,42
+2012,external,police investigation,3,106
+2012,external,tree on the track,17,90
+2012,external,vandalism,2,73.5
+2012,external,vehicle on the railway track,8,54.5
+2012,infrastructure,broken level crossing,4,54
+2012,infrastructure,damaged overhead wires,57,216
+2012,infrastructure,damaged railway bridge,56,71
+2012,infrastructure,defective point,19,340
+2012,infrastructure,defective railway track,23,159
+2012,infrastructure,level crossing failure,43,80
+2012,infrastructure,points failure,266,94
+2012,infrastructure,power failure,74,114
+2012,infrastructure,signal and level crossing failure,96,75.5
+2012,infrastructure,signal failure,239,105
+2012,infrastructure,signalling and points failure,46,76
+2012,logistical,an earlier disruption,59,116
+2012,logistical,excessive delays,2,215.5
+2012,logistical,railway problems abroad,2,304.5
+2012,rolling stock,broken down train,261,53
+2012,rolling stock,defective trains,37,246
+2012,rolling stock,problems with the rolling stock,11,285
+2012,rolling stock,stranded train,29,36
+2012,staff,strike,2,243.5
+2012,unknown,an obstruction on the line,19,54
+2012,unknown,cause yet unknown,1,127
+2012,unknown,multiple disruptions,38,138
+2012,unknown,not given,3,40
+2012,weather,an amended timetable,1,12267
+2012,weather,lightning strike,23,148
+2012,weather,weather circumstances,43,256
+2013,accidents,collision,39,58
+2013,accidents,collision with a vehicle,17,187
+2013,accidents,damaged level crossing,2,69
+2013,accidents,damaged railway bridge,19,55
+2013,accidents,person hit by a train,252,138.5
+2013,engineering work,emergency repairs,8,78.5
+2013,engineering work,engineering works,7,300
+2013,engineering work,over-running engineering works,55,72
+2013,engineering work,repair works,120,180
+2013,engineering work,unexpected engineering works,17,215
+2013,external,an animal on the railway track,4,45.5
+2013,external,an emergency call,13,12
+2013,external,an object in the overhead wires,4,93
+2013,external,copper theft,17,109
+2013,external,deployment of the fire department,39,48
+2013,external,dismantling a bomb from the Second World War,2,149
+2013,external,fire alarm,13,50
+2013,external,people along the railway,3,49
+2013,external,person on the railway track,21,12
+2013,external,police action,52,42
+2013,external,police investigation,6,28.5
+2013,external,tree on the track,17,99
+2013,external,vehicle on the railway track,2,129.5
+2013,infrastructure,broken level crossing,9,79
+2013,infrastructure,damaged overhead wires,56,278
+2013,infrastructure,damaged railway bridge,50,86.5
+2013,infrastructure,defective point,14,158
+2013,infrastructure,defective railway track,25,214
+2013,infrastructure,level crossing failure,58,65.5
+2013,infrastructure,points failure,343,91
+2013,infrastructure,power failure,63,80
+2013,infrastructure,problems with the signalling system,3,37
+2013,infrastructure,signal and level crossing failure,88,88.5
+2013,infrastructure,signal failure,230,97.5
+2013,infrastructure,signalling and points failure,47,72
+2013,logistical,an earlier disruption,60,165.5
+2013,logistical,disruption elsewhere,6,107.5
+2013,logistical,railway problems abroad,1,124
+2013,rolling stock,broken down train,301,41
+2013,rolling stock,defective trains,14,297
+2013,rolling stock,problems with the rolling stock,25,271
+2013,rolling stock,stranded train,26,40
+2013,unknown,an obstruction on the line,15,71
+2013,unknown,cause yet unknown,11,26
+2013,unknown,multiple disruptions,23,141
+2013,unknown,not given,33,315
+2013,unknown,technical investigation,3,99
+2013,weather,lightning strike,8,81
+2013,weather,slippery railway tracks,11,111
+2013,weather,weather circumstances,60,349
+2014,accidents,collision,20,59.5
+2014,accidents,collision with a vehicle,15,181
+2014,accidents,damaged level crossing,2,72.5
+2014,accidents,damaged railway bridge,19,52
+2014,accidents,person hit by a train,222,150
+2014,engineering work,emergency repairs,8,164.5
+2014,engineering work,engineering works,12,207
+2014,engineering work,over-running engineering works,49,92
+2014,engineering work,repair works,236,89.5
+2014,engineering work,unexpected engineering works,44,177.5
+2014,external,an animal on the railway track,8,46.5
+2014,external,an emergency call,40,28
+2014,external,an object in the overhead wires,2,40
+2014,external,copper theft,18,149
+2014,external,deployment of the fire department,31,57
+2014,external,dismantling a bomb from the Second World War,4,38.5
+2014,external,fire alarm,13,99
+2014,external,hindrance on the railway,2,81
+2014,external,people along the railway,1,22
+2014,external,person on the railway track,25,21
+2014,external,police action,30,48
+2014,external,tree on the track,13,118
+2014,external,vandalism,5,77
+2014,external,vehicle on the railway track,8,48.5
+2014,infrastructure,broken level crossing,6,92
+2014,infrastructure,damaged overhead wires,47,202
+2014,infrastructure,damaged railway bridge,39,61
+2014,infrastructure,defective point,14,684
+2014,infrastructure,defective railway track,39,95
+2014,infrastructure,level crossing failure,70,96
+2014,infrastructure,points failure,264,98.5
+2014,infrastructure,power failure,63,77
+2014,infrastructure,problem in a tunnel,1,273
+2014,infrastructure,signal and level crossing failure,55,97
+2014,infrastructure,signal failure,281,111
+2014,infrastructure,signalling and points failure,95,98
+2014,logistical,an earlier disruption,87,135
+2014,logistical,disruption elsewhere,19,120
+2014,logistical,railway problems abroad,1,1820
+2014,rolling stock,broken down train,307,44
+2014,rolling stock,defective trains,22,152.5
+2014,rolling stock,problems with the rolling stock,57,204
+2014,rolling stock,stranded train,24,40.5
+2014,staff,strike,8,781.5
+2014,unknown,an obstruction on the line,27,34
+2014,unknown,cause yet unknown,10,116
+2014,unknown,multiple disruptions,15,181
+2014,unknown,not given,60,157.5
+2014,unknown,technical investigation,3,63
+2014,weather,lightning strike,20,201
+2014,weather,slippery railway tracks,14,136.5
+2014,weather,weather circumstances,9,189
+2015,accidents,collision,44,51
+2015,accidents,collision with a vehicle,20,150.5
+2015,accidents,damaged level crossing,3,77
+2015,accidents,damaged railway bridge,16,35
+2015,accidents,person hit by a train,261,151
+2015,engineering work,engineering works,12,229
+2015,engineering work,over-running engineering works,49,58
+2015,engineering work,repair works,238,118.5
+2015,external,an animal on the railway track,12,48
+2015,external,an emergency call,158,28.5
+2015,external,an object in the overhead wires,6,67
+2015,external,copper theft,21,192
+2015,external,dismantling a bomb from the Second World War,4,157
+2015,external,fire alarm,28,44
+2015,external,people along the railway,1,12
+2015,external,person on the railway track,60,17.5
+2015,external,police investigation,10,14
+2015,external,tree on the track,38,120
+2015,external,vandalism,1,16
+2015,external,vehicle on the railway track,10,43.5
+2015,infrastructure,broken level crossing,11,132
+2015,infrastructure,damaged overhead wires,60,189.5
+2015,infrastructure,damaged railway bridge,45,77
+2015,infrastructure,defective point,13,70
+2015,infrastructure,defective railway track,45,155
+2015,infrastructure,level crossing failure,74,87
+2015,infrastructure,points failure,235,92
+2015,infrastructure,power failure,52,69.5
+2015,infrastructure,problem in a tunnel,16,76
+2015,infrastructure,signal and level crossing failure,54,106
+2015,infrastructure,signal failure,270,103
+2015,infrastructure,signalling and points failure,80,79.5
+2015,logistical,an earlier disruption,112,155
+2015,logistical,disruption elsewhere,28,117
+2015,logistical,excessive delays,1,103
+2015,logistical,railway problems abroad,14,121
+2015,rolling stock,broken down train,487,38
+2015,rolling stock,defective trains,23,139
+2015,rolling stock,problems with the rolling stock,44,165.5
+2015,rolling stock,stranded train,58,34
+2015,staff,strike,12,310
+2015,unknown,an obstruction on the line,31,37
+2015,unknown,cause yet unknown,11,34
+2015,unknown,multiple disruptions,26,219.5
+2015,unknown,not given,48,165.5
+2015,unknown,technical investigation,5,46
+2015,weather,lightning strike,7,137
+2015,weather,slippery railway tracks,31,122
+2015,weather,weather circumstances,62,195
+2016,accidents,collision,43,35
+2016,accidents,collision with a vehicle,22,172.5
+2016,accidents,damaged level crossing,4,112
+2016,accidents,damaged railway bridge,44,69
+2016,accidents,person hit by a train,249,147
+2016,engineering work,emergency repairs,6,569.5
+2016,engineering work,engineering works,31,226
+2016,engineering work,over-running engineering works,52,105
+2016,engineering work,repair works,76,176.5
+2016,engineering work,unexpected engineering works,87,119
+2016,external,an animal on the railway track,23,41
+2016,external,an emergency call,112,31
+2016,external,an object in the overhead wires,4,43
+2016,external,copper theft,10,285.5
+2016,external,fire alarm,16,43.5
+2016,external,garbage on the railway track,5,107
+2016,external,people along the railway,1,5
+2016,external,person on the railway track,55,15
+2016,external,police investigation,3,66
+2016,external,tree on the track,12,102.5
+2016,external,vandalism,2,69.5
+2016,external,vehicle on the railway track,4,23.5
+2016,infrastructure,broken level crossing,4,161.5
+2016,infrastructure,damaged overhead wires,81,198
+2016,infrastructure,damaged railway bridge,37,65
+2016,infrastructure,defective point,7,95
+2016,infrastructure,defective railway track,56,161.5
+2016,infrastructure,level crossing failure,102,70
+2016,infrastructure,points failure,255,91
+2016,infrastructure,power failure,53,108
+2016,infrastructure,problem in a tunnel,16,164
+2016,infrastructure,signal and level crossing failure,44,111.5
+2016,infrastructure,signal failure,366,101
+2016,infrastructure,signalling and points failure,50,97
+2016,logistical,an earlier disruption,151,83
+2016,logistical,disruption elsewhere,70,98.5
+2016,logistical,large delays abroad,1,36
+2016,logistical,railway problems abroad,6,104.5
+2016,rolling stock,broken down train,569,31
+2016,rolling stock,defective trains,9,168
+2016,rolling stock,problems with the rolling stock,61,209
+2016,rolling stock,stranded train,71,24
+2016,staff,strike,14,1003
+2016,unknown,an obstruction on the line,15,94
+2016,unknown,cause yet unknown,13,112
+2016,unknown,multiple disruptions,18,179
+2016,unknown,not given,34,124
+2016,unknown,technical investigation,11,34
+2016,weather,an amended timetable,2,1145.5
+2016,weather,lightning strike,11,269
+2016,weather,overhead wires covered with frost,6,63
+2016,weather,slippery railway tracks,23,113
+2016,weather,weather circumstances,14,372.5
+2017,accidents,collision,53,40
+2017,accidents,collision with a vehicle,28,185
+2017,accidents,damaged level crossing,1,50
+2017,accidents,damaged railway bridge,42,82
+2017,accidents,person hit by a train,257,188
+2017,engineering work,engineering works,16,295.5
+2017,engineering work,over-running engineering works,55,94
+2017,engineering work,repair works,77,154
+2017,engineering work,unexpected engineering works,44,80.5
+2017,external,an animal on the railway track,33,43
+2017,external,an emergency call,128,30
+2017,external,an object in the overhead wires,6,122.5
+2017,external,copper theft,6,132.5
+2017,external,deployment of the fire department,14,118
+2017,external,dismantling a bomb from the Second World War,2,179.5
+2017,external,fire alarm,9,122
+2017,external,for security reasons,1,29
+2017,external,garbage on the railway track,12,34
+2017,external,hindrance on the railway,1,4
+2017,external,ice skating in the Thialf stadium,1,0
+2017,external,lineside fire,1,7
+2017,external,people along the railway,1,3
+2017,external,people on the railway track,2,61.5
+2017,external,person along the track,26,28
+2017,external,person on the railway track,129,25
+2017,external,police action,22,27
+2017,external,police investigation,3,57
+2017,external,tree on the track,22,136.5
+2017,external,vandalism,1,68
+2017,external,vehicle on the railway track,8,63.5
+2017,infrastructure,broken level crossing,6,97
+2017,infrastructure,damaged overhead wires,118,139
+2017,infrastructure,damaged railway bridge,58,96
+2017,infrastructure,defective point,23,136
+2017,infrastructure,defective railway track,52,178.5
+2017,infrastructure,large signalling and points failure,2,589.5
+2017,infrastructure,level crossing failure,104,99
+2017,infrastructure,points failure,312,130
+2017,infrastructure,power failure,66,115
+2017,infrastructure,problem in a tunnel,12,51.5
+2017,infrastructure,problems with the signalling system,2,295.5
+2017,infrastructure,signal and level crossing failure,57,118
+2017,infrastructure,signal failure,320,123
+2017,infrastructure,signalling and points failure,44,130.5
+2017,logistical,an earlier disruption,59,90
+2017,logistical,disruption elsewhere,70,113
+2017,logistical,railway problems abroad,29,90
+2017,rolling stock,broken down train,1353,38
+2017,rolling stock,defective trains,2,110
+2017,rolling stock,fire in a train,1,255
+2017,rolling stock,problems with the rolling stock,98,202
+2017,rolling stock,stranded train,152,35.5
+2017,staff,staff strikes abroad,2,1467
+2017,staff,staffing problems,2,454
+2017,unknown,an obstruction on the line,2,60
+2017,unknown,cause yet unknown,62,14
+2017,unknown,multiple disruptions,6,133
+2017,unknown,technical investigation,6,84.5
+2017,weather,ice formation on the overhead wires,5,260
+2017,weather,lightning strike,8,405.5
+2017,weather,overhead wires covered with frost,8,146.5
+2017,weather,slippery railway tracks,23,153
+2017,weather,strong winds on the high speed line,2,398
+2017,weather,weather circumstances,18,359.5
+2018,accidents,collision,110,26
+2018,accidents,collision with a vehicle,24,157
+2018,accidents,collision with an animal,2,110.5
+2018,accidents,damaged level crossing,4,101.5
+2018,accidents,damaged railway bridge,33,73
+2018,accidents,derailed cargo train,2,244
+2018,accidents,person hit by a train,286,176.5
+2018,engineering work,emergency repairs,1,63
+2018,engineering work,engineering works,7,351
+2018,engineering work,engineering works elsewhere,2,572.5
+2018,engineering work,over-running engineering works,41,65
+2018,engineering work,repair works,89,86
+2018,engineering work,unexpected engineering works,7,64
+2018,external,an animal on the railway track,25,44
+2018,external,an emergency call,199,34
+2018,external,an event,1,20
+2018,external,an object in the overhead wires,8,41
+2018,external,copper theft,10,201.5
+2018,external,deployment of the fire department,18,67
+2018,external,dismantling a bomb from the Second World War,5,150
+2018,external,fire alarm,14,48
+2018,external,garbage on the railway track,6,157.5
+2018,external,hindrance on the railway,8,21.5
+2018,external,large crowds,2,96.5
+2018,external,lineside fire,29,41
+2018,external,people along the railway,4,20
+2018,external,people on the railway track,11,18
+2018,external,person along the track,14,32.5
+2018,external,person on the railway track,79,31
+2018,external,police action,27,60
+2018,external,tree on the track,9,95
+2018,external,vandalism,1,30
+2018,external,vehicle on the railway track,5,14
+2018,infrastructure,damaged overhead wires,137,137
+2018,infrastructure,damaged railway bridge,53,94
+2018,infrastructure,defective point,13,104
+2018,infrastructure,defective railway track,52,130
+2018,infrastructure,large signalling and points failure,4,232
+2018,infrastructure,level crossing failure,154,103.5
+2018,infrastructure,points failure,364,108
+2018,infrastructure,power failure,75,115
+2018,infrastructure,problem in a tunnel,17,71
+2018,infrastructure,signal and level crossing failure,68,105.5
+2018,infrastructure,signal failure,440,93
+2018,infrastructure,signalling and points failure,70,112.5
+2018,logistical,an earlier disruption,29,54
+2018,logistical,disruption elsewhere,170,89
+2018,logistical,excessive delays,2,182
+2018,logistical,railway problems abroad,17,116
+2018,rolling stock,broken down train,2088,29
+2018,rolling stock,defective trains,5,19
+2018,rolling stock,fire in a train,7,90
+2018,rolling stock,problems with the rolling stock,96,318.5
+2018,rolling stock,smoke in a train,1,24
+2018,rolling stock,stranded train,81,31
+2018,staff,staff strikes abroad,4,654
+2018,staff,staffing problems,7,248
+2018,staff,strike,57,1254
+2018,unknown,an obstruction on the line,2,18.5
+2018,unknown,cause yet unknown,40,11.5
+2018,unknown,multiple disruptions,2,51.5
+2018,unknown,service disruption,1,24
+2018,weather,an amended timetable,1,303
+2018,weather,flooding,4,686
+2018,weather,lightning strike,6,230.5
+2018,weather,overhead wires covered with frost,1,105
+2018,weather,slippery railway tracks,22,141
+2018,weather,storm damage,4,118
+2018,weather,weather circumstances,13,79
+2019,accidents,collision,138,28
+2019,accidents,collision with a vehicle,42,125.5
+2019,accidents,collision with an animal,26,33.5
+2019,accidents,damaged level crossing,2,61.5
+2019,accidents,damaged railway bridge,59,61
+2019,accidents,derailed train,1,193
+2019,accidents,person hit by a train,320,173
+2019,engineering work,engineering works,9,494
+2019,engineering work,over-running engineering works,70,83
+2019,engineering work,repair works,93,96
+2019,engineering work,the construction of a tunnel,1,2
+2019,engineering work,unexpected engineering works,2,122.5
+2019,external,an animal on the railway track,32,44
+2019,external,an emergency call,181,23
+2019,external,an object in the overhead wires,11,131
+2019,external,copper theft,3,100
+2019,external,deployment of the fire department,16,56.5
+2019,external,dismantling a bomb from the Second World War,4,452
+2019,external,fire alarm,8,34
+2019,external,garbage on the railway track,10,64.5
+2019,external,hindrance on the railway,4,6.5
+2019,external,lineside fire,15,19
+2019,external,people along the railway,5,45
+2019,external,people on the railway track,12,40
+2019,external,person along the track,24,20.5
+2019,external,person on the railway track,108,16.5
+2019,external,police action,24,26.5
+2019,external,police investigation,1,54
+2019,external,tree on the track,36,74.5
+2019,external,vandalism,2,129
+2019,external,vehicle on the railway track,10,45
+2019,infrastructure,damaged overhead wires,136,174.5
+2019,infrastructure,damaged railway bridge,67,72
+2019,infrastructure,defective point,16,153.5
+2019,infrastructure,defective railway track,68,97.5
+2019,infrastructure,large signalling and points failure,12,106.5
+2019,infrastructure,level crossing failure,90,88.5
+2019,infrastructure,points failure,343,83
+2019,infrastructure,power failure,69,80
+2019,infrastructure,problem in a tunnel,26,58.5
+2019,infrastructure,signal and level crossing failure,86,112
+2019,infrastructure,signal failure,435,93
+2019,infrastructure,signalling and points failure,35,75
+2019,logistical,an earlier disruption,41,56
+2019,logistical,disruption elsewhere,141,114
+2019,logistical,excessive delays,2,92
+2019,logistical,logistical limitations,4,213
+2019,logistical,railway problems abroad,30,82
+2019,rolling stock,broken down train,2326,23
+2019,rolling stock,fire in a train,1,87
+2019,rolling stock,problems with the rolling stock,103,323
+2019,rolling stock,smoke in a train,1,27
+2019,rolling stock,stranded train,535,18
+2019,rolling stock,the use of alternative train units,1,165
+2019,staff,staff strikes abroad,1,344
+2019,staff,staffing problems,11,250
+2019,staff,strike,5,1318
+2019,unknown,an obstruction on the line,2,51.5
+2019,unknown,cause yet unknown,20,2
+2019,unknown,multiple disruptions,2,62.5
+2019,unknown,technical investigation,1,132
+2019,weather,flooding,4,69
+2019,weather,lightning strike,13,100
+2019,weather,overhead wires covered with frost,1,138
+2019,weather,slippery railway tracks,10,138
+2019,weather,strong winds on the high speed line,12,115.5
+2019,weather,the expected weather conditions,6,228.5
+2019,weather,weather circumstances,15,216
+2020,accidents,collision,488,135
+2020,accidents,damaged level crossing,3,61
+2020,accidents,damaged railway bridge,38,75.5
+2020,engineering work,engineering works,3,689
+2020,engineering work,over-running engineering works,57,93
+2020,engineering work,repair works,92,57
+2020,engineering work,the construction of a new railway,2,1.5
+2020,engineering work,unexpected engineering works,1,526
+2020,external,an animal on the railway track,21,26
+2020,external,an emergency call,134,28
+2020,external,an event,1,64
+2020,external,an object in the overhead wires,16,93
+2020,external,copper theft,3,166
+2020,external,deployment of the fire department,10,40
+2020,external,fire alarm,12,29
+2020,external,garbage on the railway track,17,27
+2020,external,hindrance on the railway,19,48
+2020,external,large crowds,6,467
+2020,external,lineside fire,10,33.5
+2020,external,people along the railway,4,19
+2020,external,people on the railway track,27,15
+2020,external,person along the track,6,24.5
+2020,external,person on the railway track,91,33
+2020,external,pilgrimage,1,2
+2020,external,police action,29,26
+2020,external,tree on the track,32,103
+2020,external,vehicle on the railway track,6,19
+2020,infrastructure,damaged overhead wires,120,168
+2020,infrastructure,damaged railway bridge,48,85
+2020,infrastructure,defective point,2,110
+2020,infrastructure,defective railway track,46,181
+2020,infrastructure,large signalling and points failure,9,97
+2020,infrastructure,level crossing failure,37,65
+2020,infrastructure,points failure,231,104
+2020,infrastructure,power failure,38,82
+2020,infrastructure,problem in a tunnel,19,47
+2020,infrastructure,signal and level crossing failure,38,85
+2020,infrastructure,signal failure,354,85
+2020,infrastructure,signalling and points failure,37,92
+2020,logistical,an earlier disruption,17,56
+2020,logistical,disruption elsewhere,74,120
+2020,logistical,logistical limitations,116,271.5
+2020,logistical,railway problems abroad,25,145
+2020,rolling stock,broken down train,1618,21
+2020,rolling stock,problems with the rolling stock,45,229
+2020,rolling stock,stranded train,381,24
+2020,unknown,an obstruction on the line,3,34
+2020,unknown,cause yet unknown,10,16.5
+2020,unknown,multiple disruptions,1,32
+2020,unknown,technical investigation,7,34
+2020,weather,an amended timetable,3,300
+2020,weather,lightning strike,8,85.5
+2020,weather,overhead wires covered with frost,2,73.5
+2020,weather,slippery railway tracks,3,14
+2020,weather,strong winds on the high speed line,23,160
+2020,weather,weather circumstances,6,129.5
+2021,accidents,collision,472,131
+2021,accidents,damaged level crossing,4,87.5
+2021,accidents,damaged railway bridge,37,86
+2021,accidents,derailed train,2,2059.5
+2021,engineering work,engineering works,6,191.5
+2021,engineering work,over-running engineering works,49,67
+2021,engineering work,repair works,120,89
+2021,engineering work,unexpected engineering works,1,1
+2021,external,an animal on the railway track,32,29
+2021,external,an emergency call,223,27
+2021,external,an object in the overhead wires,11,109
+2021,external,copper theft,3,635
+2021,external,deployment of the fire department,19,58
+2021,external,dismantling a bomb from the Second World War,1,186
+2021,external,fire alarm,12,43.5
+2021,external,for security reasons,1,6
+2021,external,garbage on the railway track,13,67
+2021,external,hindrance on the railway,12,66
+2021,external,large crowds,3,26531
+2021,external,lineside fire,4,18.5
+2021,external,people along the railway,1,3
+2021,external,people on the railway track,19,28
+2021,external,person along the track,11,21
+2021,external,person on the railway track,107,25.5
+2021,external,police action,55,39
+2021,external,police investigation,2,138
+2021,external,tree on the track,24,102.5
+2021,external,vandalism,1,34
+2021,external,vehicle on the railway track,13,46
+2021,infrastructure,damaged overhead wires,81,165
+2021,infrastructure,damaged railway bridge,67,72
+2021,infrastructure,defective point,10,452
+2021,infrastructure,defective railway track,73,141
+2021,infrastructure,large signalling and points failure,25,243
+2021,infrastructure,level crossing failure,49,90
+2021,infrastructure,points failure,333,104
+2021,infrastructure,power failure,42,71
+2021,infrastructure,problem in a tunnel,18,52.5
+2021,infrastructure,signal and level crossing failure,39,92
+2021,infrastructure,signal failure,316,114.5
+2021,infrastructure,signalling and points failure,35,101
+2021,infrastructure,system failure,2,61
+2021,logistical,an earlier disruption,17,46
+2021,logistical,disruption elsewhere,91,113
+2021,logistical,excessive delays,1,1
+2021,logistical,logistical limitations,106,291
+2021,logistical,railway problems abroad,40,89
+2021,rolling stock,broken down train,1758,24
+2021,rolling stock,defective trains,2,76
+2021,rolling stock,problems with the rolling stock,49,495
+2021,rolling stock,stranded train,367,28
+2021,staff,staff strikes abroad,5,2486
+2021,staff,strike,8,350
+2021,unknown,cause yet unknown,7,9
+2021,unknown,multiple disruptions,2,129
+2021,unknown,technical investigation,7,31
+2021,weather,an amended timetable,15,1169
+2021,weather,flooding,6,1360
+2021,weather,lightning strike,9,76
+2021,weather,overhead wires covered with frost,8,169.5
+2021,weather,slippery railway tracks,9,110
+2021,weather,strong winds on the high speed line,7,132
+2021,weather,the expected weather conditions,1,12536
+2021,weather,weather circumstances,11,322
+2022,accidents,collision,565,108.5
+2022,accidents,damaged level crossing,4,77
+2022,accidents,damaged railway bridge,62,61
+2022,accidents,derailed train,1,866
+2022,engineering work,engineering works,20,112
+2022,engineering work,engineering works elsewhere,18,180
+2022,engineering work,over-running engineering works,49,100
+2022,engineering work,repair works,141,104
+2022,external,an animal on the railway track,34,35
+2022,external,an emergency call,358,18
+2022,external,an object in the overhead wires,14,88.5
+2022,external,copper theft,9,163
+2022,external,deployment of the fire department,17,62
+2022,external,dismantling a bomb from the Second World War,1,302
+2022,external,fire alarm,12,33.5
+2022,external,for security reasons,1,26
+2022,external,garbage on the railway track,18,29
+2022,external,hindrance on the railway,6,27
+2022,external,large crowds,8,437
+2022,external,lineside fire,17,32
+2022,external,people along the railway,5,16
+2022,external,people on the railway track,38,21
+2022,external,person along the track,17,22
+2022,external,person on the railway track,150,22
+2022,external,police action,50,26
+2022,external,police investigation,2,56
+2022,external,tree on the track,16,103
+2022,external,vandalism,4,39.5
+2022,external,vehicle on the railway track,4,104
+2022,infrastructure,damaged overhead wires,156,182.5
+2022,infrastructure,damaged railway bridge,50,112.5
+2022,infrastructure,defective point,6,345.5
+2022,infrastructure,defective railway track,70,114
+2022,infrastructure,large signalling and points failure,2,213
+2022,infrastructure,level crossing failure,61,73
+2022,infrastructure,points failure,265,101
+2022,infrastructure,power failure,55,84
+2022,infrastructure,problem in a tunnel,21,82
+2022,infrastructure,signal and level crossing failure,18,90
+2022,infrastructure,signal failure,358,107
+2022,infrastructure,signalling and points failure,74,94
+2022,infrastructure,system failure,40,61.5
+2022,logistical,an earlier disruption,17,53
+2022,logistical,disruption elsewhere,70,119.5
+2022,logistical,excessive delays,2,67.5
+2022,logistical,logistical limitations,123,250
+2022,logistical,railway problems abroad,33,189
+2022,rolling stock,broken down train,1707,20
+2022,rolling stock,defective trains,2,40
+2022,rolling stock,problems with the rolling stock,104,400
+2022,rolling stock,stranded train,295,23
+2022,staff,shortage of NS staff because of COVID-19,5,2587
+2022,staff,shortage of train traffic controllers,9,528
+2022,staff,staff strikes abroad,4,1138
+2022,staff,staffing problems,121,402
+2022,staff,strike,98,1277
+2022,staff,strike of Arriva staff,9,1265
+2022,unknown,cause yet unknown,3,1
+2022,unknown,multiple disruptions,2,165
+2022,unknown,technical investigation,33,48
+2022,weather,an amended timetable,16,1002
+2022,weather,lightning strike,4,230.5
+2022,weather,overhead wires covered with frost,4,41.5
+2022,weather,slippery railway tracks,7,138
+2022,weather,strong winds on the high speed line,6,215.5
+2022,weather,the expected weather conditions,1,258
+2022,weather,weather circumstances,7,634
+2023,accidents,collision,495,99
+2023,accidents,damaged level crossing,7,27
+2023,accidents,damaged railway bridge,37,81
+2023,engineering work,engineering works,9,291
+2023,engineering work,over-running engineering works,47,67
+2023,engineering work,repair works,146,195
+2023,external,an animal on the railway track,34,45.5
+2023,external,an emergency call,152,32
+2023,external,an object in the overhead wires,25,117
+2023,external,copper theft,5,139
+2023,external,deployment of the fire department,8,122.5
+2023,external,fire alarm,35,38
+2023,external,garbage on the railway track,32,44.5
+2023,external,hindrance on the railway,13,73
+2023,external,large crowds,3,194
+2023,external,lineside fire,8,62.5
+2023,external,people on the railway track,72,25.5
+2023,external,person along the track,7,63
+2023,external,person on the railway track,146,34.5
+2023,external,police action,46,29
+2023,external,police investigation,4,99
+2023,external,tree on the track,30,112.5
+2023,external,vandalism,2,61.5
+2023,external,vehicle on the railway track,9,49
+2023,infrastructure,damaged overhead wires,104,183.5
+2023,infrastructure,damaged railway bridge,65,89
+2023,infrastructure,defective point,8,260
+2023,infrastructure,defective railway track,87,225
+2023,infrastructure,large signalling and points failure,1,124
+2023,infrastructure,level crossing failure,52,90
+2023,infrastructure,points failure,231,108
+2023,infrastructure,power failure,72,83
+2023,infrastructure,problem in a tunnel,32,52.5
+2023,infrastructure,signal and level crossing failure,30,124.5
+2023,infrastructure,signal failure,163,126
+2023,infrastructure,signalling and points failure,289,107
+2023,infrastructure,system failure,43,122
+2023,logistical,an earlier disruption,14,64
+2023,logistical,disruption elsewhere,79,145
+2023,logistical,excessive delays,1,588
+2023,logistical,logistical limitations,99,137
+2023,logistical,railway problems abroad,39,102
+2023,rolling stock,broken down train,1705,27
+2023,rolling stock,defective trains,2,1110
+2023,rolling stock,problems with the rolling stock,81,444
+2023,rolling stock,stranded train,134,31
+2023,rolling stock,the use of alternative train units,1,24
+2023,staff,staff strikes abroad,24,512
+2023,staff,staffing problems,160,418
+2023,staff,strike,5,2683
+2023,staff,strike of Arriva staff,76,1291
+2023,staff,strike of Breng staff,10,872
+2023,staff,strike of Connexxion staff,11,474
+2023,staff,strike of Keolis staff,37,1267.5
+2023,staff,strike of Qbuzz staff,6,1246
+2023,unknown,multiple disruptions,7,116
+2023,unknown,technical investigation,70,58
+2023,weather,an amended timetable,3,425
+2023,weather,flooding,1,110
+2023,weather,ice formation on the overhead wires,1,215
+2023,weather,lightning strike,9,122
+2023,weather,overhead wires covered with frost,11,114
+2023,weather,slippery railway tracks,6,244.5
+2023,weather,strong winds on the high speed line,1,50
+2023,weather,the expected weather conditions,1,228
+2023,weather,weather circumstances,25,413
+2024,accidents,collision,515,105.5
+2024,accidents,damaged level crossing,8,76.5
+2024,accidents,damaged railway bridge,57,94
+2024,engineering work,engineering works,17,360
+2024,engineering work,over-running engineering works,46,91
+2024,engineering work,repair works,79,183
+2024,external,an animal on the railway track,49,40
+2024,external,an emergency call,208,28.5
+2024,external,an event,1,388
+2024,external,an object in the overhead wires,15,102
+2024,external,copper theft,12,198
+2024,external,deployment of security staff,2,39.5
+2024,external,deployment of the fire department,11,66
+2024,external,fire alarm,41,47
+2024,external,for security reasons,3,45
+2024,external,garbage on the railway track,57,37
+2024,external,hindrance on the railway,17,22
+2024,external,large crowds,1,81
+2024,external,people along the railway,2,42
+2024,external,people on the railway track,43,29
+2024,external,person along the track,9,25
+2024,external,person on the railway track,207,34
+2024,external,police action,78,28
+2024,external,police investigation,6,116.5
+2024,external,tree on the track,28,113.5
+2024,external,vandalism,7,36
+2024,external,vehicle on the railway track,9,33
+2024,infrastructure,damaged overhead wires,129,194
+2024,infrastructure,damaged railway bridge,71,87.5
+2024,infrastructure,defective point,10,220.5
+2024,infrastructure,defective railway track,114,156
+2024,infrastructure,large signalling and points failure,3,24
+2024,infrastructure,level crossing failure,61,84
+2024,infrastructure,points failure,286,117
+2024,infrastructure,power failure,79,85
+2024,infrastructure,problem in a tunnel,36,70.5
+2024,infrastructure,signal and level crossing failure,24,107.5
+2024,infrastructure,signal failure,452,120
+2024,infrastructure,signalling and points failure,83,98.5
+2024,infrastructure,system failure,46,103
+2024,logistical,an earlier disruption,14,53
+2024,logistical,because of a change in the timetable,7,8
+2024,logistical,disruption elsewhere,99,132
+2024,logistical,excessive delays,1,48
+2024,logistical,logistical limitations,3,492
+2024,logistical,necessary adjustment to the timetable,3,547
+2024,logistical,railway problems abroad,60,144.5
+2024,rolling stock,broken down train,2062,26
+2024,rolling stock,defective trains,1,9
+2024,rolling stock,problems with the rolling stock,66,582.5
+2024,rolling stock,stranded train,180,34
+2024,staff,shortage of train traffic controllers,1,237
+2024,staff,staff strikes abroad,8,674
+2024,staff,staffing problems,173,422
+2024,staff,strike,20,319
+2024,staff,strike at ProRail,66,325.5
+2024,unknown,cause yet unknown,3,14
+2024,unknown,multiple disruptions,3,32
+2024,unknown,technical investigation,246,55
+2024,weather,an amended timetable,3,394
+2024,weather,flooding,3,396
+2024,weather,lightning strike,1,169
+2024,weather,overhead wires covered with frost,3,67
+2024,weather,slippery railway tracks,2,68
+2024,weather,snow,1,1173
+2024,weather,strong winds on the high speed line,10,217
+2024,weather,the expected weather conditions,2,371
+2024,weather,weather circumstances,1,356
+2025,accidents,collision,404,164
+2025,accidents,damaged level crossing,2,85
+2025,accidents,damaged railway bridge,37,85
+2025,engineering work,emergency repairs,2,349
+2025,engineering work,engineering works,4,774
+2025,engineering work,engineering works elsewhere,1,31
+2025,engineering work,over-running engineering works,65,75
+2025,engineering work,repair works,77,233
+2025,external,an animal on the railway track,42,47.5
+2025,external,an emergency call,180,31
+2025,external,an object in the overhead wires,13,94
+2025,external,copper theft,15,756
+2025,external,deployment of security staff,2,13.5
+2025,external,deployment of the fire department,13,111
+2025,external,fire alarm,57,60
+2025,external,for security reasons,1,19
+2025,external,garbage on the railway track,94,37.5
+2025,external,hindrance on the railway,24,77
+2025,external,lineside fire,19,51
+2025,external,people along the railway,2,50
+2025,external,people on the railway track,21,35
+2025,external,person along the track,13,34
+2025,external,person on the railway track,222,33
+2025,external,police action,108,22.5
+2025,external,tree on the track,29,115
+2025,external,vandalism,8,43.5
+2025,external,vehicle on the railway track,3,45
+2025,infrastructure,damaged overhead wires,118,191
+2025,infrastructure,damaged railway bridge,92,97.5
+2025,infrastructure,defective point,8,759
+2025,infrastructure,defective railway track,141,208
+2025,infrastructure,level crossing failure,63,66
+2025,infrastructure,points failure,379,108
+2025,infrastructure,power failure,107,106
+2025,infrastructure,problem in a tunnel,29,38
+2025,infrastructure,signal and level crossing failure,25,129
+2025,infrastructure,signal failure,511,121.5
+2025,infrastructure,signalling and points failure,57,131
+2025,infrastructure,system failure,46,86.5
+2025,logistical,an earlier disruption,20,45.5
+2025,logistical,because of a change in the timetable,2,408.5
+2025,logistical,disruption elsewhere,45,171
+2025,logistical,railway problems abroad,68,158.5
+2025,rolling stock,broken down train,2424,28
+2025,rolling stock,defective trains,1,580
+2025,rolling stock,problems with the rolling stock,122,498
+2025,rolling stock,smoke in a train,5,41
+2025,rolling stock,stranded train,399,29
+2025,staff,shortage of train traffic controllers,5,174
+2025,staff,staff strikes abroad,18,1259.5
+2025,staff,staffing problems,107,439
+2025,staff,strike at NS,71,1425
+2025,unknown,multiple disruptions,2,85.5
+2025,unknown,technical investigation,302,56
+2025,weather,an amended timetable,4,186
+2025,weather,ice formation on the overhead wires,2,323.5
+2025,weather,lightning strike,3,252
+2025,weather,overhead wires covered with frost,29,122
+2025,weather,slippery railway tracks,5,71
+2025,weather,strong winds on the high speed line,4,74.5
+2025,weather,weather circumstances,4,138
