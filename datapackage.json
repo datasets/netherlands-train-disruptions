@@ -391,6 +391,7 @@
             "type": "nominal",
             "sort": {
               "field": "n",
+              "op": "max",
               "order": "descending"
             },
             "axis": {

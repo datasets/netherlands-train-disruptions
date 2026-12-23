@@ -1,4 +1,4 @@
-"""Build every disruption announced on the Dutch railway since 2011 from Rijden de Treinen's yearly open data files.
+"""Build the list of disruptions announced on the Dutch railway since 2011 from Rijden de Treinen's yearly open data files.
 
 Reads the list of yearly CSV files from the publisher's open data page, saves them in archive/, and writes:
   data/disruptions.csv           one row per disruption
