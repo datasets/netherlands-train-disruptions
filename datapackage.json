@@ -1,7 +1,7 @@
 {
   "name": "netherlands-train-disruptions",
   "title": "Netherlands Train Disruptions by Cause since 2011",
-  "description": "Broken-down trains caused 2,400 of the 6,700 disruptions announced on the Dutch railway in 2025, nearly five times as many as signal failures, the next cause. Every disruption since 2011, with its line, stations, cause, start, end and length.",
+  "description": "Broken-down trains caused 2,400 of the 6,700 disruptions announced on the Dutch railway in 2025, nearly five times as many as signal failures, the next cause. The 62,500 disruptions listed since 2011, each with its line, cause, start, end and length.",
   "keywords": [
     "Dutch train disruptions",
     "Netherlands railway delays",
@@ -74,7 +74,7 @@
     {
       "name": "disruptions",
       "path": "data/disruptions.csv",
-      "title": "Every disruption announced on the Dutch railway since 2011",
+      "title": "Disruptions announced on the Dutch railway since 2011, one row each",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -468,7 +468,7 @@
     {
       "name": "short-and-long",
       "title": "Short disruptions tripled from 1,200 in 2016 to 3,600 in 2019, after a new system announced them sooner",
-      "description": "Disruptions announced each year by how long they lasted. In 2017 the main train company, NS, brought in a system that announces trouble sooner and so catches more short ones: earlier and later years do not compare.",
+      "description": "Disruptions announced each year by how long they lasted. In 2017 the main train company, NS, brought in a system that announces trouble sooner and so catches more short ones: earlier and later years do not compare. Lengths before 2017 are also measured differently, often 14 to 27 minutes shorter than start to end.",
       "resources": [
         "disruptions-by-year"
       ],
