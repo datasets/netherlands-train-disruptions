@@ -962,7 +962,7 @@ disruption_id,start_time,end_time,duration_minutes,cause_group,cause,cause_dutch
 963,2011-07-11T18:36:01,2011-07-11T19:24:01,32,infrastructure,signal failure,seinstoring,signal failure,Berlin Ostbahnhof - Hengelo; Hengelo - Oldenzaal,,Hengelo-Bad Bentheim/Oldenzaal/Osnabrück
 964,2011-07-12T09:04:02,2011-07-12T09:46:02,30,infrastructure,signal and level crossing failure,sein-en overwegstoring,signal and level crossing failure,Breda - Roosendaal,,Roosendaal-Breda
 965,2011-07-12T20:58:02,2011-07-12T21:50:03,40,accidents,damaged railway bridge,beschadigd spoorviaduct,damaged railway bridge,Kampen - Zwolle,,Kampen-Zwolle
-966,2011-07-13T05:24:01,2011-07-13T14:12:02,514,unknown,cause yet unknown,nog onbekende oorzaak,cause yet unknown,Hamm (Westf.) - Venlo,,MÃ¶nchengladbach-Venlo
+966,2011-07-13T05:24:01,2011-07-13T14:12:02,514,unknown,cause yet unknown,nog onbekende oorzaak,cause yet unknown,Hamm (Westf.) - Venlo,,Mönchengladbach-Venlo
 967,2011-07-13T07:44:01,2011-07-13T11:04:02,186,infrastructure,signal failure,seinstoring,signal failure,Amsterdam Centraal - Hoorn,,Enkhuizen-Amsterdam C/Schiphol
 968,2011-07-13T12:58:02,2011-07-14T02:24:02,790,infrastructure,signalling and points failure,sein- en wisselstoring,signalling and points failure,Amersfoort - Amsterdam Centraal,,Amersfoort-Amsterdam C
 969,2011-07-13T13:34:01,2011-07-14T02:20:02,754,infrastructure,signalling and points failure,sein- en wisselstoring,signalling and points failure,Amersfoort - Ede-Wageningen,,Ede-Wageningen-Amersfoort
@@ -997,7 +997,7 @@ disruption_id,start_time,end_time,duration_minutes,cause_group,cause,cause_dutch
 998,2011-07-18T17:24:01,2011-07-18T17:58:01,16,infrastructure,points failure,wisselstoring,points failure,'s-Hertogenbosch - Tilburg,,Tilburg-'s-Hertogenbosch
 999,2011-07-18T17:24:04,2011-07-18T17:58:01,16,infrastructure,points failure,wisselstoring,points failure,'s-Hertogenbosch - Eindhoven,,'s-Hertogenbosch-Eindhoven
 1000,2011-07-19T02:10:03,2011-07-19T10:28:01,486,engineering work,engineering works,werkzaamheden,engineering works,Breda - Dordrecht,,Dordrecht-Breda
-1001,2011-07-19T05:54:01,2011-07-19T15:14:01,544,staff,strike,staking,strike,Hamm (Westf.) - Venlo,,MÃ¶nchengladbach-Venlo
+1001,2011-07-19T05:54:01,2011-07-19T15:14:01,544,staff,strike,staking,strike,Hamm (Westf.) - Venlo,,Mönchengladbach-Venlo
 1002,2011-07-19T10:12:01,2011-07-19T12:28:01,122,external,deployment of the fire department,inzet van de brandweer,deployment of the fire department,Amersfoort - Schiphol Airport; Amsterdam Centraal - Schiphol Airport; Leiden Centraal - Schiphol Airport; Lelystad Centrum - Schiphol Airport; Rotterdam Centraal - Schiphol Airport (HSL); Schiphol Airport - Utrecht Centraal; Schiphol Airport - Zaandam,,Schiphol
 1003,2011-07-19T11:28:02,2011-07-19T13:16:02,104,unknown,an obstruction on the line,versperring,an obstruction on the line,Roermond - Venlo,,Venlo-Roermond
 1004,2011-07-19T12:18:01,2011-07-19T14:20:01,110,logistical,an earlier disruption,eerdere verstoring,an earlier disruption,Schiphol Airport - Utrecht Centraal,,Schiphol-Utrecht Centraal
@@ -1050,9 +1050,9 @@ disruption_id,start_time,end_time,duration_minutes,cause_group,cause,cause_dutch
 1051,2011-07-28T17:12:01,2011-07-28T20:38:01,202,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Amersfoort - Apeldoorn,,Amersfoort-Deventer
 1052,2011-07-28T17:20:02,2011-07-28T21:30:03,236,infrastructure,power failure,stroomstoring,power failure,Groningen - Leeuwarden,,Leeuwarden-Groningen
 1053,2011-07-28T18:56:01,2011-07-28T21:30:03,140,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Heerlen - Sittard,,Sittard-Heerlen
-1054,2011-07-28T18:56:02,2011-07-28T20:30:02,84,infrastructure,points failure,wisselstoring,points failure,Almelo - Mariënberg,,MariÃ«nberg-Almelo
+1054,2011-07-28T18:56:02,2011-07-28T20:30:02,84,infrastructure,points failure,wisselstoring,points failure,Almelo - Mariënberg,,Mariënberg-Almelo
 1055,2011-07-28T19:12:01,2011-07-28T20:50:02,82,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Heerlen - Maastricht,,Maastricht-Heerlen
-1056,2011-07-28T20:20:06,2011-07-28T21:30:03,56,infrastructure,points failure,wisselstoring,points failure,Almelo - Mariënberg,,MariÃ«nberg-Almelo
+1056,2011-07-28T20:20:06,2011-07-28T21:30:03,56,infrastructure,points failure,wisselstoring,points failure,Almelo - Mariënberg,,Mariënberg-Almelo
 1057,2011-07-29T07:14:01,2011-07-29T10:06:01,160,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Breda - Roosendaal,,Roosendaal-Breda
 1058,2011-07-29T14:24:02,2011-07-29T17:24:02,162,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Groningen - Leeuwarden,,Leeuwarden-Groningen
 1059,2011-07-30T12:50:02,2011-07-30T16:28:01,204,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Eindhoven - Venlo,,Eindhoven-Venlo
@@ -1089,7 +1089,7 @@ disruption_id,start_time,end_time,duration_minutes,cause_group,cause,cause_dutch
 1090,2011-08-08T00:14:01,2011-08-08T02:14:02,110,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,Eindhoven - Roermond,,Roermond-Eindhoven
 1091,2011-08-08T05:46:02,2011-08-08T07:50:02,112,engineering work,over-running engineering works,uitloop van werkzaamheden,over-running engineering works,'s-Hertogenbosch - Utrecht Centraal,,Utrecht Centraal-'s-Hertogenbosch
 1092,2011-08-09T06:04:01,2011-08-09T06:54:01,36,engineering work,over-running engineering works,uitloop van werkzaamheden,over-running engineering works,Arnhem Centraal - Zutphen,,Arnhem-Zutphen
-1093,2011-08-09T06:04:03,2011-08-09T06:54:01,36,engineering work,over-running engineering works,uitloop van werkzaamheden,over-running engineering works,Arnhem Centraal - Frankfurt (M) Hbf; Arnhem Centraal - Winterswijk,,Arnhem-KÃ¶ln Hbf/Winterswijk
+1093,2011-08-09T06:04:03,2011-08-09T06:54:01,36,engineering work,over-running engineering works,uitloop van werkzaamheden,over-running engineering works,Arnhem Centraal - Frankfurt (M) Hbf; Arnhem Centraal - Winterswijk,,Arnhem-Köln Hbf/Winterswijk
 1094,2011-08-10T06:52:02,2011-08-10T09:18:02,132,accidents,person hit by a train,aanrijding met een persoon,person hit by a train,'s-Hertogenbosch - Tilburg,,Tilburg-'s-Hertogenbosch
 1095,2011-08-10T12:30:03,2011-08-10T13:48:02,64,rolling stock,stranded train,gestrande trein,stranded train,Eindhoven - Venlo,,Venlo-Eindhoven
 1096,2011-08-10T16:16:02,2011-08-11T00:24:01,472,infrastructure,signal failure,seinstoring,signal failure,Arnhem Centraal - Winterswijk,,Winterswijk-Arnhem

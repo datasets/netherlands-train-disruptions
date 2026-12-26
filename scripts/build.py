@@ -92,6 +92,8 @@ def main():
     # The publisher leaves cause_group empty on a couple of rows: use the group it gives the same Dutch cause elsewhere
     group_of = {r["statistical_cause_nl"]: r["cause_group"] for _, r in raw if r["cause_group"]}
     english = lambda s: TRANSLATE.get(s, s)
+    # A few announced lines arrive with accents encoded twice (MÃ¶nchengladbach): decode them once more
+    unmangle = lambda s: s.encode("cp1252").decode("utf-8") if "Ã" in s else s
     out, filled = [], 0
     for y, r in raw:
         lines, stations = split(r["rdt_lines"]), split(r["rdt_station_names"])
@@ -106,7 +108,7 @@ def main():
         out.append({"year": y, "disruption_id": int(r["rdt_id"]), "start_time": start, "end_time": end,
                     "duration_minutes": minutes, "cause_group": group, "cause": english(r["statistical_cause_en"]),
                     "cause_dutch": r["statistical_cause_nl"], "last_announced_cause": english(r["cause_en"]),
-                    "lines": lines, "stations": stations, "announced_lines": " ".join(r["ns_lines"].split())})
+                    "lines": lines, "stations": stations, "announced_lines": unmangle(" ".join(r["ns_lines"].split()))})
     out.sort(key=lambda r: (r["start_time"], r["disruption_id"]))
     assert len({r["disruption_id"] for r in out}) == len(out) >= 62000, "disruption ids repeat, or rows are missing"
     assert filled < 20, f"{filled} rows without a cause group"
